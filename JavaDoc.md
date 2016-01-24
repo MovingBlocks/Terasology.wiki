@@ -85,9 +85,7 @@ Treat @throws as an if clause. The @throws feature should normally be followed b
 
 ### @author
 
-The @author feature can be used to record the authors of the class. This should be avoided, as it is usually out of date, and it can promote code ownership by an individual. The source control system is in a much better position to record authors. 
-
-**To discuss:** allow for the tag in the form `@author John Doe (john.doe@mail.com)`
+By convention we avoid the @author tag. It'll generally go out of date, and can promote code ownership by an individual. The source control system is in a much better position to record authors. 
 
 ## Document All Public and Protected 
 
@@ -122,7 +120,3 @@ Other simple constraints may be added as well if applicable, for example "not em
 # Generating it
 
 To generate Javadoc for the project simply execute `gradle javadoc` at the root of the project. The actual `build.gradle` doesn't need to have any related scripting in it, the Javadoc Gradle plugin does it all!
-
-Javadoc will generate to `Terasology/out/docs/javadoc`
-
-**TODO**: We need to actually enable this in Jenkins and put it somewhere :-)

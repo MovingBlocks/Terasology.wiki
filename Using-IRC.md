@@ -18,7 +18,7 @@ For plain user signups and general info
 
 ## Gooey
 
-Our friendly local IRC bot. Lives at https://github.com/MovingBlocks/Gooey and is based on hubot - more details TODO
+Our friendly local IRC bot. Lives at https://github.com/MovingBlocks/Gooey and is based on hubot. For help with Gooey simply enter `.help` in `#terasology` on Freenode, or even open a private message with the bot and use plain `help` to interact more quietly.
 
 ## Admin stuff
 

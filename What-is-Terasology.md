@@ -1,7 +1,7 @@
 What Is Terasology
 ==================
 
-The what's what of Terasology - for the who's who see DevTeam.
+The what's what of Terasology
 
 Goals at a glance
 -----------------

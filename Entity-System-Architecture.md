@@ -14,7 +14,7 @@ At the core of the Entity System we have entities - these are identifiable "thin
 
 In Terasology entities are worked with through the EntityRef class. For the most part this just delegates requests to the Entity Manager - the central manager for the Entity System. The EntityRef itself does not store components, these are stored in the Entity Manager within a hashed table, to allow ease of iterating over all entities with a given type of component.
 
-EntityRef uses the Null Object Pattern - instead of using Java's null, EntityRef.NULL should be used. !ntityRef.NULL can be safely accessed with all its functions providing sensible default results - this removes the need to check whether an EntityRef is null in many cases. Where it is needed, the exists() method can be called to check whether an EntityRef is a valid reference.
+EntityRef uses the Null Object Pattern - instead of using Java's null, EntityRef.NULL should be used. EntityRef.NULL can be safely accessed with all its functions providing sensible default results - this removes the need to check whether an EntityRef is null in many cases. Where it is needed, the exists() method can be called to check whether an EntityRef is a valid reference.
 
 One particular feature of the EntityRef is that when an entity is deleted, all references to it are invalidated and act like EntityRef.NULL from then on. This allows EntityRef to be safely used in components, and Entity ids to be reused.
 
@@ -130,6 +130,7 @@ Prefabs are still an area for future development - at the moment they have a num
 ### Component Library
 
 The ComponentLibrary stores information about the components, which is used to handle persistence. When a component is registered with the ComponentLibrary, all of the properties of the component are enumerated, and a ComponentMetadata object is created with a list of those properties, their types, and methods to get and set that field in an object.
+
 ### Persistence
 
 ### Entities and Blocks
@@ -139,8 +140,12 @@ The ComponentLibrary stores information about the components, which is used to h
 ### Future Work
 
 ### See Also
-[Systems and Components in Practice](https://github.com/MovingBlocks/Terasology/wiki/Systems-and-Components-in-Practice) - a list of modules using the ES, in order of increasing complexity
+
+* [Block Entity Behavior](http://forum.terasology.org/threads/block-entity-behavior.792)
+* [Systems and Components in Practice](https://github.com/MovingBlocks/Terasology/wiki/Systems-and-Components-in-Practice) - a list of modules using the ES, in order of increasing complexity
+
 ### Further Reading
+
 * http://www.richardlord.net/blog/what-is-an-entity-framework
 * http://www.richardlord.net/blog/why-use-an-entity-framework
 * http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/

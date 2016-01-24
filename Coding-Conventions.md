@@ -21,7 +21,7 @@ The following snippet was created as a guideline on how to format code. It illus
 
 ```java
 /*
- * Copyright 2013 MovingBlocks
+ * Copyright 2016 MovingBlocks
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -41,7 +41,6 @@ import java.util.List;
 
 /**
  * An example for comment formatting.
- * @author John Doe
  */
 public abstract class Test {
     // This is a long comment with whitespace that should be split in multiple
@@ -63,24 +62,24 @@ public abstract class Test {
      * @return The result
      */
     int bar3(int a, int b) {
-	
-	if (a == 42) {
-	    b = 17;
-	}
+    
+    if (a == 42) {
+        b = 17;
+    }
 
-	do {
-	    bar3();
-	} while (true);
+    do {
+        bar3();
+    } while (true);
 
-	try {
-	    foo();
-	} catch (Exception e) {
-	    e.printStackTrace();
-	} finally {
-	    // ignore
-	}
+    try {
+        foo();
+    } catch (Exception e) {
+        e.printStackTrace();
+    } finally {
+        // ignore
+    }
 
-	return 42;
+    return 42;
     }
 }
 

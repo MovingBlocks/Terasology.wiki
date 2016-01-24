@@ -6,13 +6,12 @@ for most text rendering operations. The font was chosen, because:
 * The font is [open-source](https://github.com/googlei18n/noto-fonts)
 (SIL Open Font License, Version 1.1)
 * Supports many languages
-* Supports symbols through [Noto Sans
-Symbols](https://www.google.com/get/noto/#sans-zsym)
+* Supports symbols through [Noto Sans Symbols](https://www.google.com/get/noto/#sans-zsym)
 * Supports emojis - currently not used though
 * Supports italic and bold font styles
 * Looks good
 
-The font is sampled at font sizes 20 and 52 and converted into 2D
+The font is sampled at different sizes and converted into 2D
 textures using [BMFont 1.14
 beta](http://www.angelcode.com/products/bmfont/).
 The following Unicode groups are used:

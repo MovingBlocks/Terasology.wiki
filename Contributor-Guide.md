@@ -11,10 +11,10 @@ First steps - for those who want to learn
 If you aren't yet too comfortable with some of the technology we use then there are lots of external resources you can look at. Just hit up Google and go nuts! Here are a few links to get you started
 
    * Git for source control: http://www.vogella.de/articles/Git/article.html
-   * !IntelliJ for IDE: http://wiki.jetbrains.net/intellij/
+   * IntelliJ for IDE: http://wiki.jetbrains.net/intellij/
    * Java for core engine: http://docs.oracle.com/javase/tutorial/
    * JSON for config and properties: http://en.wikipedia.org/wiki/Json
-   * Blender for models: http://www.blender.org/education-help/tutorials/
+   * Blender for models: https://www.blender.org/support/tutorials/
    * [[Collada-Models]]: Import your models into Terasology in Collada format
    * Groovy: http://groovy.codehaus.org/Beginners+Tutorial
 

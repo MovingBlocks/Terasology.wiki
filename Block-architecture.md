@@ -1,4 +1,4 @@
-This page is a stub, help us expand it!
+_Note: This page may be out of date and should be moved/redone as a template/doc in code._
 
 Right now all that exists on the block architecture is this:
 
