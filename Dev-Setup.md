@@ -72,6 +72,7 @@ Extras:
 * Usually the project will find a 1.7 Java SDK and know about Java - if you get a massive amount of Java errors (or don't see the "Run" option on Terasology.java) you may have to check under File / Project Structure / Platform Settings / SDKs to see if you have a valid Java setup. 
    * Click [HERE](https://raw.github.com/CallMeAsher/TeraMisc/master/wiki/AddSdkGuide.jpg) to see how to add a 1.6 SDK if IntelliJ doesn't show it by default (update: we use Java 7 now)
 * You may have to set your JAVA_HOME also - such as on Linux with a command like this: `export JAVA_HOME="/usr/lib/jvm/java-7-sun"`
+* You may ALSO need to check your java alternatives to see if another version is overriding JAVA_HOME and PATH.
 * Outdated graphics card drivers can cause startup problems and some cards just seem quirky. Please post in the [Support Forum](http://forum.movingblocks.net/forums/support.20/) if you still have issues after installing your latest drivers and attach the log file from the /logs directory
 * You may have to re-run =gradlew idea= occasionally if new project library files (jars) or settings are added/changed. Any execution of =gradlew= will re-assess dependencies and download new stuff if needed but only running the IDE task will update project files
 * On Linux you may end up with a line-ending issue on the Gradle wrapper script. If you get an error like the following try to either just run `dos2unix` on `gradlew` or alternatively copy paste its content into a new file and overwrite the old file with it
