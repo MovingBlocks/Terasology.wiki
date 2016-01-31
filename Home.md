@@ -2,7 +2,7 @@ Welcome to the Terasology Wiki!
 ===============================
 This is the Terasology wiki, used for game documentation and other resources like how to get started as a contributor.
 
-As of late Jamuary 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
+As of late January 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
 
 Game Info
 ---------

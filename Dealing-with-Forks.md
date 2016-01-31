@@ -2,6 +2,8 @@ Alright, you have gone through [[Preparing an Engine Workspace]] and maybe looke
 
 There are two ways to submit changes back to GitHub, either gaining write ("push") access to any of our root repos or forking personal copies of any of them yourself.
 
+The examples below are fairly light and expect some minimal knowledge of Git or ability to surf Google to learn. You may also consider native clients like [GitHub Desktop](https://desktop.github.com) if available to you.
+
 
 ## Creating a fork
 
