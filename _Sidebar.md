@@ -1,7 +1,23 @@
 - [[Home]]
  - [[Project Overview]]
- - [[Codebase Structure]]
- - [[Dev Setup]]
- - [[Modding API]]
+ - [[What is Terasology|What-is-Terasology]]
+- Intro
+ - [[Quick Start|Dev-Setup]]
+ - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
+ - [[Develop Modules|Developing-Modules]]
+ - [[Deal with Forks|Dealing-with-Forks]]
+ - [[Depend on Modules|Module-Dependencies]]
+- Guides
+ - Art
+ - Code
+  - Architecture
+  - Conventions
+  - [[Structure|Codebase-Structure]] 
+  - Versioning
+ - Documentation
+  - [[Modding API]]
+  - [[JavaDoc]]
+  - What why where when?
+ - [[Modding|Modding-Guide]] 
  
 **Note:** Wiki overhaul in progress late January 2016.

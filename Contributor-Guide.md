@@ -18,7 +18,7 @@ If you aren't yet too comfortable with some of the technology we use then there 
    * [[Collada-Models]]: Import your models into Terasology in Collada format
    * Groovy: http://groovy.codehaus.org/Beginners+Tutorial
 
-Once done, set up your [enviroment.](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup)
+Once done, set up your [environment.](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup)
 
 Early project steps - learning the code
 ---------------------------------------

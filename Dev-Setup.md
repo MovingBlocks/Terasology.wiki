@@ -1,4 +1,6 @@
-# Developer Setup
+# Quick start
+
+(January 31st: Being split into multiple smaller pages, see sidebar. Will replace this page with quickstart shortly)
 
 How to get set up with IntelliJ, Git, and other related tools for contributing to Terasology. Technical details ahead! Refer to the relevant websites for the various tools to learn more, this setup should get you able to run from source and develop locally but won't teach you how all the supporting software works :)
 

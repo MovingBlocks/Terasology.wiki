@@ -1,4 +1,17 @@
-This is a quick overview of all the involved GitHub repositories and related projects that are involved with Terasology
+This is a overview of all the involved sites, GitHub repositories and related projects that are involved with Terasology
+
+Sites
+---------
+
+Our online presence covers:
+
+* [Portal / forum](http://forum.terasology.org) - main site for announcements and discussion
+* [Freenode IRC](https://webchat.freenode.net) - live chat and support, when somebody is available (please be patient!)
+ * If you're new to IRC please read [[Using IRC]] and understand it isn't quite like instant messaging, many lurk and only occasionally respond :-)
+* [Meta Server](http://meta.terasology.org) - shows a list of game servers, modules, and so on. Can be used via API and is used as such by the game and launcher.
+* [Splash Site](http://terasology.org) - a small GitHub Page (hosted [here](https://github.com/MovingBlocks/movingblocks.github.com) to intro the game, play via applet, or even run the soundtrack (top left - Flash)
+ * Note: Both applets and flash are aging as technologies and may not work in some browsers due to support and security. Goal is to eventually replace with Java Webstart and HTML5.
+* Social networks: [Reddit](https://www.reddit.com/r/Terasology) | [Facebook](https://www.facebook.com/Terasology) | [Twitter](https://twitter.com/Terasology) | [G+](https://plus.google.com/b/103835217961917018533/103835217961917018533/posts)
 
 Primary Repositories
 ---------
