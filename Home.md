@@ -1,11 +1,10 @@
+*Note:* As of February 1st 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
+
 Welcome to the Terasology Wiki!
-===============================
-This is the Terasology wiki, used for game documentation and other resources like how to get started as a contributor.
 
-As of late January 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
+This is used for those interested in participating in development on the project. It doesn't cover game content although we'll eventually link to places that do.
 
-Game Info
----------
+## Game Info
 
 _What is Terasology ?_ Founded by Benjamin 'begla' Glatzel as an open source tech demo to research procedural terrain
  generation a team is now taking it to the next level - a full fledged game. We're aiming for a survival and
@@ -13,33 +12,18 @@ _What is Terasology ?_ Founded by Benjamin 'begla' Glatzel as an open source tec
  will be building up an estate of some sort and managing specialized minions to climb up the ladder of discovery,
  while surviving in a world that might just be full of things that want to kill you.
 
-Contributing
-------------
 
-Interested in getting involved with working on the game? This section is for you!
+## Contributing
 
-* [[Contributor Guide]] - notes for general contributions to Terasology including links to help you learn the related
- technologies
-* [[Modding Guide]] - details on how to create mods for the game (quick guide making some assumptions of development
-familiarity)
-* [[Project Overview]] - a summary of the different GitHub projects involved and what libraries we use
-* [[GSOC]] - we keep a set of proposals ready for Google Summer of Code participation if we get accepted
+Interested in getting involved with working on the game? Check the Intro links in the sidebar :-) 
+ 
+There is a [[Quick Start | Dev Setup]] for those already familiar with development.
 
-### Programming
+We also apply for [[GSOC]] every year - [Google Summer of Code](https://developers.google.com/open-source/gsoc). So if you're a student and it is that time of the year maybe check it out!
 
-* [[Codebase Structure]] - reviews how the codebase is put together
-* [[Dev Setup]] - a more detailed set up guide for developing Terasology on your local machine
-* [[Fancy Git]] - more advanced Git topics that you don't _need_ to be able to run from source,
-but may need to submit source or maintain your source setup over time
-* [[Checkstyle]] - notes about our code conventions and how to automatically check them
-* [[Unit Testing]] - or the lack thereof, the most common developer sin!
-* [[JavaDoc]] - well-written code explains itself, but it doesn't help to have that in an exportable format!
-* [[Modding API]] - Information on the engine and how what features are available for modding
-* [[Developing Commands]] - instructions to create new console commands
-* [[Rendering]] - what you need to know to set up your own rendering code
 
-Architecture
-------------
+## Architecture
+
 
 These pages offer more advanced insight into how specific features of the game are architected and why.
 
@@ -49,8 +33,8 @@ These pages offer more advanced insight into how specific features of the game a
 * [[Entity System Architecture]] - describes the structure and usage of the entity system.
 * [[Events and Systems]] - describes how new game logic can be hooked in 
 
-Communication
--------------
+
+## Communication
 
 We have several ways to get the word out on updates, and likewise there are several ways to contact us.
 

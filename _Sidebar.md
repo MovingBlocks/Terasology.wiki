@@ -5,6 +5,7 @@
   - [[Players]]
   - [[Devs and Modders]]
   - [[Project Overview]]
+  - [[Common Issues]]
 - Dev / Modder Intro
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
@@ -17,7 +18,7 @@
     - Architecture
     - Conventions
     - [[Structure|Codebase-Structure]] 
-    - Versioning
+    - [[Versioning]]
   - Documentation
     - [[Modding API]]
     - [[JavaDoc]]

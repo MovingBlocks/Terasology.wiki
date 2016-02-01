@@ -3,7 +3,7 @@ Not everything succeeds on the first try. When that happens check this page to s
 If you encounter an issue not mentioned below try to check Google real quick, then consider asking in our [Support Forum](http://forum.terasology.org/forum/support.20) or on `#terasology` on Freenode IRC. Please read [[Using IRC]] for more and be patient as it can take a while to get a reply :-)
 
 
-# Game
+## Game
 
 * The most common cause for game crashes is older video cards, *especially* Intel HD Graphics on laptops. Make sure you have the very latest graphics drivers available.
 * You may run out of memory if your system doesn't have much available or you run the game with too little memory assigned and too high view distance. Especially with a 32-bit system or Java (has failed on even taking large screenshots in the past)

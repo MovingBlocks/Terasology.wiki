@@ -1,33 +1,36 @@
-It can be a little awkward getting set up for IRC fully - if you don't want to, just use the quick web chat option at http://webchat.freenode.net
+IRC can be a bit strange if you've never used it before. Somewhere in between email and instant messaging the most important tool is patience :-)
+
+Many users connect and let themselves idle in a *channel* like ours at `#terasology` on the [Freenode IRC network](https://freenode.net) - that doesn't mean they're watching the screen for new messages every moment. 
+
+You can join via webchat in a browser at https://webchat.freenode.net - just enter your desired nickname and `#terasology` for the channel to join.
+
 
 ### IRC User setup
 
-For plain user signups and general info
+If you want a more serious setup with IRC you need a dedicated client and to properly register an account.
 
-   * Pick a client - loads of these available, even as browser plugins for Firefox and Chrome
-   * Connect to irc.freenode.net - see http://freenode.net/using_the_network.shtml for more details
-   * IRC generally dumps you in a system channel and expects you to use slash commands or menus to get stuff done 
-      * Make sure any options in your client are set with your right name, nick, desired starting channel (#terasology), etc
-      * You can set / change your nick by simply entering =/nick [mynick]=
-      * If you want to safeguard your nickname / account register it by entering: =/msg nickserv register [pass] [email]= (while you're online with your preferred nick)
-      * This will send you an email with a verification command to enter to verify your account
-      * To then re-identify yourself to the server on each login you may have to enter a command like =/msg nickserv identify [pass]= - most clients will allow you to automatically issue that on startup
-   * For additional help enter =/msg nickserv help=
-   * Note that typical IRC usage involves people leaving their computers online and in channel without actually checking constantly, just catching up once in a while. Be patient - there is no intent to ignore you :-) 
-      * Still, forum is better for guaranteed response if needed - after all, computers lose connectivity or even power from time to time
+* Pick a client - loads of these available, even as browser plugins for Firefox and Chrome
+* Connect to chat.freenode.net - see http://freenode.net/using_the_network.shtml for more details
+* IRC generally dumps you in a system channel and expects you to use slash commands or menus to get stuff done 
+  * Make sure any options in your client are set with your right name, nick, desired starting channel (#terasology), etc
+  * You can set / change your nick by simply entering `/nick [mynick]`
+  * If you want to safeguard your nickname / account register it by entering: `/msg nickserv register [password] [email]`
+  * This will send you an email with a verification command to enter to verify your account
+  * To then re-identify yourself to the server on each login you may have to enter a command like `/msg nickserv identify [password]` - most clients will allow you to automatically issue that on startup
+* For additional help enter `/msg nickserv help`
+
+Please do not feel like people are ignoring you if you do not get a response right away. At times IRC is more like email and it may take a few hours before somebody looks for messages.
+ 
+Ultimately the forum is better for guaranteed response if needed.
+
 
 ## Gooey
 
-Our friendly local IRC bot. Lives at https://github.com/MovingBlocks/Gooey and is based on hubot. For help with Gooey simply enter `.help` in `#terasology` on Freenode, or even open a private message with the bot and use plain `help` to interact more quietly.
+Our friendly local IRC bot. Lives at https://github.com/MovingBlocks/Gooey and is based on [Hubot](https://hubot.github.com)
+ 
+For help with Gooey simply enter `.help` in `#terasology` on Freenode, or even open a private message with the bot and use plain `help` to interact more quietly.
 
-## Admin stuff
 
-More advanced stuff casual users shouldn't need
+## See also
 
-   * Add operator status automatically to core team (done by the !ChanServ bot): =/msg !ChanServ FLAGS #terasology [nick] +votriA=
-      * Which then may fall off if you relog, in that case just ask !ChanServ to share its omnipotence by entering: =/msg !ChanServ OP #terasology [nick]=
-   * Log out if you need to register a separate account (like for a robot): =/ns logout= (then change nick and do the nickserv register thing - you'll then have to do the identify thing for yourself again)
-
-## Helpful links
-
-   * Tutorial & terms: http://www.irchelp.org/irchelp/irctutorial.html
+* Tutorial & terms: http://www.irchelp.org/irchelp/irctutorial.html
