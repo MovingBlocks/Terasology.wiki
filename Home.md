@@ -1,16 +1,12 @@
-*Note:* As of February 1st 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
+*Note:* As of February 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
 
-Welcome to the Terasology Wiki!
+Welcome to the Terasology Dev Wiki!
 
 This is used for those interested in participating in development on the project. It doesn't cover game content although we'll eventually link to places that do.
 
-## Game Info
+Use the sidebar to arrive at the most central topics this wiki covers.
 
-_What is Terasology ?_ Founded by Benjamin 'begla' Glatzel as an open source tech demo to research procedural terrain
- generation a team is now taking it to the next level - a full fledged game. We're aiming for a survival and
- discovery game with a strong influence from Minecraft, Dwarf Fortress, and Dungeon Keeper. A key part of the game
- will be building up an estate of some sort and managing specialized minions to climb up the ladder of discovery,
- while surviving in a world that might just be full of things that want to kill you.
+See [[What is Terasology]] for some more background information.
 
 
 ## Contributing

@@ -2,8 +2,6 @@
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Minimum Requirements]]
-  - [[Players]]
-  - [[Devs and Modders]]
   - [[Project Overview]]
   - [[Common Issues]]
 - Dev / Modder Intro
@@ -25,4 +23,4 @@
     - What why where when?
   - [[Modding|Modding-Guide]] 
  
-**Note:** Wiki overhaul in progress late January 2016.
+**Note:** Wiki overhaul in progress February 2016.
