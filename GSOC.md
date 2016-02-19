@@ -42,15 +42,65 @@ Here is a more step-by-step guide:
 * Get familiar with what exactly GSOC is! We can provide you with some information to get started, and most of the time give you some feedback, but its still *you* working out an idea.
 * Post an introduction of yourself in our [intro forum](http://forum.terasology.org/forum/contributor-introductions.7) and of what your interests are, including what you might like to do for GSOC
 * After we know each other a bit and you've picked an item then write a draft proposal, posting updates in your intro thread.
-* The contact people listed below aren't necessarily going to be your mentor - although some will mentor - but during discussion we'll find out who can be yours. By keeping the discussion open we might even find that the best mentor isn't even listed yet :-)
+* The contact people listed below aren't necessarily going to mentor - although some will (several have volunteered) - but they have been involved with each idea or its general area. After acceptance and discussion we will identify the best available mentor for chosen tasks. By keeping the discussion open we might even find that the best mentor isn't even listed yet :-)
 
 # Project Ideas
+
+## Updated Oculus Rift support and/or alternative HMDs
+
+* https://github.com/MovingBlocks/Terasology/issues/2111
+* Difficulty: Advanced (requires access to an Oculus Rift or alternative HMD)
+* Contacts: [Cervator](http://forum.terasology.org/members/cervator.2), [Immortius](http://forum.terasology.org/members/immortius.35), [begla](http://forum.terasology.org/members/begla.1)
+* Helpful skills: Rendering, familiarity with VR, UX
+
+Our Oculus Rift support hasn't yet been updated from the DK1 model where it [worked quite well](https://www.youtube.com/watch?v=nNsN_konRbs). We have our own [wrapper](https://github.com/MovingBlocks/TeraOVR) but it needs to be updated with the latest Oculus SDK.
+
+Beyond the Oculus there are now several alternatives and in particular the [OSVR](http://www.osvr.org/) and [OpenVR](https://en.wikipedia.org/wiki/OpenVR) initiatives. Expanding our support in a generic fashion would be ideal so different headsets work.
+
+We should also take more advantage of what VR offers, beyond just enabling head turning, and highlight these for contributors that may be able to utilize extra features with their content.
+
+## Renovation for MasterOfOreon
+
+* https://github.com/MovingBlocks/Terasology/issues/2078
+* Difficulty: Intermediate
+* Contacts: [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215) 
+* Helpful skills: AI, UI
+
+The MOO module contains a basic command menu akin to how you manage your dwarves in Dwarf Fortress. While a few very basic functions work most of the menu options remain unimplemented (and somewhat awkward to use).
+
+We need somebody to help modernize it (replacing a dependency on the old Miniion module) and flesh it out further to arrive at some DF-inspired gameplay within Terasology, managing creatures in a sensible fashion.
+
+## Physics-based combat system
+
+* https://github.com/MovingBlocks/Terasology/issues/2072
+* Difficulty: Intermediate
+* Contacts: [Aherber](http://forum.terasology.org/members/aherber.57/), [glasz](http://forum.terasology.org/members/glasz.66), [nh_99](http://forum.terasology.org/members/nh_99.1095) 
+* Helpful skills: AI, physics, 3D modelling
+
+We had a nearly complete physics-based system back in the legacy days, see the linked issue for details. While that was never merged and may be too out of date at this point the concept was sound and neat, going especially well with the anatomy system mentioned below.
+
+While we can simulate basic combat purely on proximity and angles actual impacts with physics-enabled objects would be vastly more *impactful*, if such a pun could be excused. Especially with positional damage.
+
+In theory for somebody familiar with game physics this might not be terribly difficult, although with multiplayer in the mix that may make it a little more tricky (prediction, anti-lag, cheating)
+
+## Behavior tree renovation / documentation
+
+* https://github.com/MovingBlocks/Terasology/issues/2070
+* Difficulty: Intermediate
+* Contacts: [synopia](http://forum.terasology.org/members/synopia.1101), [florian](http://forum.terasology.org/members/florian.1335/), [oniatus](https://github.com/oniatus)
+* Helpful skills: AI, domain specific languages, Groovy
+
+We have a working behavior tree based AI system in the game complete with an editor UI! Very cool and powerful, with a [neat demo video](https://www.youtube.com/watch?v=gPwBSwq4_mg)
+
+However, it hasn't aged gracefully and lacks features. Synopia started a rewrite with trees defined in Groovy in modules rather than in the engine (preferred) and was nearly done before running out of time.
+
+The issue has a wealth of added details but in essence the system needs a nice overhaul with better documentation and tutorial work especially to make it more approachable for regular content developers needing AI.
 
 ## Game / saved world / module preview image content
 
 * https://github.com/MovingBlocks/Terasology/issues/1487
 * Difficulty: Easy
-* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
+* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [florian](http://forum.terasology.org/members/florian.1335/)
 * Helpful skills: resource loading/locating, web design, presentation
 
 This is a fairly straight forward addition to the create world / load game screens, and similar locations in the main menu. Currently we only use text to describe modules and worlds. But a picture is worth a thousand words!
@@ -60,6 +110,8 @@ When a player looks at an existing world we could present any screenshots the pl
 For viewing modules you could again have logos or preview screenshots associated with each module. These could also be used on a module browsing site on GitHub or elsewhere.
 
 For bonus points this could be extended into easy screenshot uploading (to imgur maybe?) or even in-game video recording made available along with the world as saved assets.
+
+*Update:* As of February 2016 there is a [pending PR](https://github.com/MovingBlocks/Terasology/pull/2074) with a first step to a newer create game approach. It is pending a solution to a game context issue (to what degree is what loaded during setup/preview). 
 
 ## Improve visibility of missing resource scenarios and general user reporting
 
@@ -151,8 +203,6 @@ Bonus features could involve expanding into non-traditional GUI elements like th
 
 Immortius in particular knows the architecture well, along with a few others getting used to the framework.
 
-*Update:* We have improved support for changing UI at runtime, reloading certain elements dynamically.
-
 ## Anatomy system
 
 * https://github.com/MovingBlocks/Terasology/issues/465
@@ -163,6 +213,7 @@ Immortius in particular knows the architecture well, along with a few others get
 This is a very open ended idea that could be approached in all sorts of ways:
 
 * Procedural generation of creatures with differing organs, limbs, etc
+  * There is a [basic Genome system available](github.com/Terasology/Genome)
 * Combat system targeting parts of the body (external and internal) instead of working on straight HP (Dwarf Fortress style)
 * Models with parts that can fall off when damaged
 * Indirect affects such as diseases and poisons that damage a creature over (possibly very long) time
@@ -170,8 +221,6 @@ This is a very open ended idea that could be approached in all sorts of ways:
 We actually had directional damage (physics-based) in the old combat system but its maintainer Aherber disappeared before it was committed :-(
 
 A start on this could simply be defining a range of body parts in prefabs and components, differing them by creatures, and letting damage and/or effects target them randomly. Perhaps a ragdoll type display in-game showing affected parts of the body. Maybe a relation to the existing hunger system.
-
-*Update:* Since this was suggested the engine has improved by leaps and bounds. We even have a system for procedurally generating flower textures, and another for handling plant genome/breeding.
 
 ## Android / OUYA compatibility
 
@@ -192,6 +241,8 @@ There are different pieces / stages to this implementation:
 * Basic Android implementation able to do something with the engine or worlds (not necessarily full 3D display - like starting with a 2D AWT style facade)
 * Game functional normally on Android
 * Expanded options on OUYA with its local multiplayer options and controllers (could also theoretically develop support for controllers on PC)
+
+*Update:* The OUYA is essentially dead as of February 2016, alas. There is a replacement/continuation by Razer (their Forge TV micro-console). Basic Android support would come first in any case.
 
 ## New rendering approach for very far distances
 
