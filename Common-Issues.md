@@ -24,6 +24,9 @@ If you encounter an issue not mentioned below try to check Google real quick, th
   * System `JAVA_HOME` environment variable
   * System `PATH` environment variable
   * The `update-alternatives` or `update-java-alternatives` commands available on some Linux systems can override what's set via `JAVA_HOME`. See [this Ask Ubuntu thread](http://askubuntu.com/questions/159575/how-do-i-make-java-default-to-a-manually-installed-jre-jdk) or check Google.
+* The Java installation picker (which download you get from https://www.java.com/en/download) may give you a 32-bit installer if you're using a 32-bit browser on a 64-bit system. Use 64-bit if you can!
+  * Use `java -version` to find out what you have. This in turn may also depend on your OS. For instance Windows may default a command prompt to `C:\Windows\System32` which will give you bad info. Try from `C:\` or anywhere else instead.
+  * The 64-bit version explicitly states it is 64-bit (like `64-Bit Server VM`) where 32-bit may call itself something like `Client VM`
   
 
 ## Linux
