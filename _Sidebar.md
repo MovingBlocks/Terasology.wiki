@@ -1,7 +1,6 @@
 - [[Home]]
   - [[What is Terasology]]
   - [[Why Terasology]]
-  - [[Minimum Requirements]]
   - [[Project Overview]]
   - [[Common Issues]]
 - Dev / Modder Intro
