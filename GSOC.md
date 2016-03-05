@@ -290,7 +290,7 @@ An actual study of the involved sciences is best left to surfing Wikipedia altho
 
 ## Improved particle systems
 
-* https://github.com/MovingBlocks/Terasology/issues/141
+* https://github.com/MovingBlocks/Terasology/issues/2208
 * Difficulty: Intermediate
 * Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [manu3d](http://forum.terasology.org/members/manu3d.1256)
 * Helpful skills: 3D graphics, LWJGL, OpenGL, rendering, mathematics, Java
