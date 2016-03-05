@@ -292,7 +292,7 @@ An actual study of the involved sciences is best left to surfing Wikipedia altho
 
 * https://github.com/MovingBlocks/Terasology/issues/141
 * Difficulty: Intermediate
-* Contacts: [Flo](http://forum.terasology.org/members/florian.1335/)
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [manu3d](http://forum.terasology.org/members/manu3d.1256)
 * Helpful skills: 3D graphics, LWJGL, OpenGL, rendering, mathematics, Java
 
 Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
