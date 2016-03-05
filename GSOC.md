@@ -288,3 +288,12 @@ This item is for generating a world based on plate tectonics such as provided by
 
 An actual study of the involved sciences is best left to surfing Wikipedia although a certain level of artistic creativity to enhance gameplay value would be welcome :-)
 
+## Improved particle systems
+
+Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
+
+Examples of ribbon like effects in other games/engines:
+* http://docs.runicgames.com/wiki/Missile_Particles_and_Ribbons
+* https://docs.unrealengine.com/latest/INT/Engine/Rendering/ParticleSystems/Reference/TypeData/Ribbon/index.html
+for an example. Those could be used to make spell like effects.
+
