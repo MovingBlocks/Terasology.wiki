@@ -292,8 +292,17 @@ An actual study of the involved sciences is best left to surfing Wikipedia altho
 
 Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
 
+### Ribbons
 Examples of ribbon like effects in other games/engines:
 * http://docs.runicgames.com/wiki/Missile_Particles_and_Ribbons
 * https://docs.unrealengine.com/latest/INT/Engine/Rendering/ParticleSystems/Reference/TypeData/Ribbon/index.html
-for an example. Those could be used to make spell like effects.
 
+Those could be used to make spell like effects.
+
+### Force fields
+Other advanced features could be force fields that change the direction of particles.
+Like for example force fields in blender:
+* https://www.blender.org/manual/de/physics/force_fields.html
+
+### Animated particles
+Particles could have an animation that is based on a tile map and that plays in a loop.
