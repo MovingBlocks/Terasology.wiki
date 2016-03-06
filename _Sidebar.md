@@ -19,6 +19,7 @@
       - [[JavaDoc]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
-    - [[Modding API]]  
- 
+    - [[How to make a interactable blocks]]
+    - [[Modding API]]
+
 **Note:** Wiki overhaul in progress February 2016.
