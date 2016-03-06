@@ -46,6 +46,34 @@ Here is a more step-by-step guide:
 
 # Project Ideas
 
+## Improved particle systems
+
+* https://github.com/MovingBlocks/Terasology/issues/2208
+* Difficulty: Intermediate
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: 3D graphics, LWJGL, OpenGL, rendering, mathematics, Java
+
+Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
+
+#### Ribbons
+
+Examples of ribbon like effects in other games/engines:
+
+* http://docs.runicgames.com/wiki/Missile_Particles_and_Ribbons
+* https://docs.unrealengine.com/latest/INT/Engine/Rendering/ParticleSystems/Reference/TypeData/Ribbon/index.html
+
+Those could be used to make spell like effects.
+
+#### Force fields
+
+Other advanced features could be force fields that change the direction of particles. Like for example force fields in blender:
+
+* https://www.blender.org/manual/de/physics/force_fields.html
+
+#### Animated particles
+
+Particles could have an animation that is based on a tile map and that plays in a loop.
+
 ## Updated Oculus Rift support and/or alternative HMDs
 
 * https://github.com/MovingBlocks/Terasology/issues/2111
@@ -287,27 +315,3 @@ This item is for generating a world based on plate tectonics such as provided by
 * Placement in the world of volcanic and other interesting biomes related to tectonics
 
 An actual study of the involved sciences is best left to surfing Wikipedia although a certain level of artistic creativity to enhance gameplay value would be welcome :-)
-
-## Improved particle systems
-
-* https://github.com/MovingBlocks/Terasology/issues/2208
-* Difficulty: Intermediate
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: 3D graphics, LWJGL, OpenGL, rendering, mathematics, Java
-
-Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
-
-### Ribbons
-Examples of ribbon like effects in other games/engines:
-* http://docs.runicgames.com/wiki/Missile_Particles_and_Ribbons
-* https://docs.unrealengine.com/latest/INT/Engine/Rendering/ParticleSystems/Reference/TypeData/Ribbon/index.html
-
-Those could be used to make spell like effects.
-
-### Force fields
-Other advanced features could be force fields that change the direction of particles.
-Like for example force fields in blender:
-* https://www.blender.org/manual/de/physics/force_fields.html
-
-### Animated particles
-Particles could have an animation that is based on a tile map and that plays in a loop.
