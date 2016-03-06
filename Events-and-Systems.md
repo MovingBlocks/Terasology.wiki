@@ -20,7 +20,7 @@ The signature determines when the method will be called
 * The `@ReceiveEvent` has an optional attribute called components which takes an array of component classes. The method will only be called if the entity has all those components.
 * If there are optional component arguments, then the method will only be called if the event receiving entity has all of those components (like with the components attribute of `@ReceiveEvent`).
 * The `@ReceiveEvent` annotation has also a priority attribute. It specifies the order in which this event will be processed by systems that have registered for the same event.
-* The `@ReceiveEvent` annotation has also a `netFilter` attribute, which simply spoken specifies whether the event should be processed only on the server, only on the client, or on both. See Javadoc for `RegisterMode` for how it actually works. The same attribute is also available in `@RegisterSystem` where it works class wide. 
+* The `@ReceiveEvent` annotation has also a `netFilter` attribute, which simply spoken specifies whether the event should be processed only on the server, only on the client, or on both. See Javadoc for `RegisterMode` for how it actually works. Usually this network mode gets set globally for the whole class via `@RegisterSystem` annotation. 
 
 All parameters will be filled when the event occurs:
 * The first argument will be filled with the event that occurred.
