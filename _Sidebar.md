@@ -19,9 +19,6 @@
       - [[JavaDoc]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
-  - Documentation
-    - [[Modding API]]
-    - What why where when?
-  
+    - [[Modding API]]  
  
 **Note:** Wiki overhaul in progress February 2016.
