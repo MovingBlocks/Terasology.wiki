@@ -13,6 +13,8 @@
   - Art
   - Code
     - Architecture
+      - [[Entity System Architecture]]
+      - [[Events and Systems]]
     - Conventions
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
