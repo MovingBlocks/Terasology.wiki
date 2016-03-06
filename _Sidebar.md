@@ -7,6 +7,7 @@
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
   - [[Develop Modules|Developing-Modules]]
+  - [[Modding|Modding-Guide]] 
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
 - Guides
@@ -16,12 +17,12 @@
       - [[Entity System Architecture]]
       - [[Events and Systems]]
     - Conventions
+      - [[JavaDoc]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
   - Documentation
     - [[Modding API]]
-    - [[JavaDoc]]
     - What why where when?
-  - [[Modding|Modding-Guide]] 
+  
  
 **Note:** Wiki overhaul in progress February 2016.
