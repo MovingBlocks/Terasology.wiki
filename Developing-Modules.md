@@ -63,6 +63,18 @@ All that means is that you treat the two pieces independently when it comes to s
 
 ![One local workspace, two separate repos on GitHub](DevelopingModules.png)
 
+## Structure of modules
+
+Out of date, please feel free to update it:
+
+
+   * `/assets` - place resources related to the module under here and our [[Asset System]] will find them. You can optionally introduce additional directory levels under each asset type to organize better
+      * `/blocks` - block definitions go here, which are simple JSON files holding any special instructions related to each block (or nothing at all). Each block may reference one or more textures for its faces. See [[Block System]] for more details
+      * `/blockTiles` - block textures go here and are usually matched by block definition files. However, if you place an `auto` directory under here any images there will automagically become basic blocks (same texture on all sides, no special traits)
+      * `/prefabs` - these JSON files describe entity recipes that can be used by the game engine to create objects in-game. This could for instance be a Portal describing what it is able to spawn, or a chest block able to hold items. See [[Entity system concepts]]
+      * `/sounds` - another asset type example. You can place an audio file here in the OGG format and then reference it using the mod's namespace, such as `portals:spawn`
+   * `/src` - actual source code for custom functionality goes under here. Usually this will be custom Components and Systems that make up the core content in our [[Entity System Architecture]]
+
 ## See also
 
 * [[Module Dependencies]] - how to deal with modules that depend on another
