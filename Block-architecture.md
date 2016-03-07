@@ -21,7 +21,7 @@ Block Attributes:
     "shapes" : ["engine:cube", "engine:stair", "engine:slope"]
  
     // The rotation type of the block. If horizontal or align to surface, then makes a block family combining the different rotations needed
-    "rotation" : "none/horizontal/alignToSurface",
+    "rotation" : "none/horizontal/attachedToSurface",
  
     "sides/top/bottom" : {
         // both which parts to have for align to surface, and what override settings they should have. Can override any of the other setting (allows torch to have a different shape when on the ground, for instance)
