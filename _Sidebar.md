@@ -21,5 +21,8 @@
     - [[Versioning]]
     - [[How to make a interactable blocks]]
     - [[Modding API]]
+  - Tutorial Modules
+    - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
+    - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
 
 **Note:** Wiki overhaul in progress February 2016.
