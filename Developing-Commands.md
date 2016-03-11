@@ -66,7 +66,7 @@ arguments are specified as method arguments. It is highly recommended to prefix 
 annotation, that is used for the command line help.
 <pre>
     @Command( shortDescription = "Echo-cho-cho-o-o", helpText = "Echoes the input text." )
-    public String echo(@CommandParam( name = "Message" ) String message){
+    public String echo(@CommandParam( value = "Message" ) String message){
         return message;
     }
 </pre>
