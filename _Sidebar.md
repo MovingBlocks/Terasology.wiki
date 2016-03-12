@@ -19,7 +19,7 @@
       - [[JavaDoc]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
-    - [[How to make a interactable blocks]]
+    - [[How to make interactable blocks]]
     - [[Modding API]]
   - Tutorial Modules
     - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
