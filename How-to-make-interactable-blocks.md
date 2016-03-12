@@ -1,5 +1,6 @@
 ## Introduction
 This is a tutorial on how to make a block which the user can interact with.
+
 ## Defining the block
 First of all, we need to define the actual block. A block is a text file ending with ".block". It needs to be placed in the assets/blocks directory. Example: To add a HiddenChest block to the module WoodAndStone you would put the file under:
 `modules/WoodAndStone/assets/blocks/HiddenChest.block`
@@ -123,3 +124,7 @@ The structure of the UI file is simple. The topmost "type" property specifies th
 The top base class should extend either CoreScreenLayer or BaseInteractionScreen. The latter is just an enhanced CoreScreenLayer with a simpler way of accessing the interaction target / the block entity.
 
 In the initialize method you can then access the sub components by using a find method to search the sub components by the id you specified in the ".ui" file.
+
+***
+
+Tutorial created by [@flo](https://github.com/flo) with additional contributions from [@skaldarnar](https://github.com/skaldarnar) and [@PrivateAlpha](https://github.com/PrivateAlpha).
