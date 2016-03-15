@@ -46,6 +46,28 @@ Here is a more step-by-step guide:
 
 # Project Ideas
 
+## Customizable characters
+* Difficulty: High
+* https://github.com/MovingBlocks/Terasology/issues/2239
+* Currently  of the players is just
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/),
+* Helpful skills: 3D graphics, Modelling, mathematics, Java, good machine that can run IDE, server and multiple clients
+
+While terasology already supports animated meshes, they don't get currently used for the player controlled character yet.
+
+Thus if you view another player in multiplayer you see just a place holder mesh.
+
+Since the character is something players identify themself with it should be made good looking and customizeable.
+
+Some brain storming in that area:
+
+*The armor of the player could be made of many small parts that can be idivually chosen and added
+* An item/NPC could allow the modification, form and color of the hair
+* The face could be based on many small parameters. e.g. one parameter controls the form of the mouth, the other the color and form of the eyes, etc. (even if it may just be a single pixle)
+
+Ideally of course the API for generating the customizable model should be separated from the ingame mechanism to activate it, so that alternative activation strategies are possible.
+
+
 ## Improved particle systems
 
 * https://github.com/MovingBlocks/Terasology/issues/2208
