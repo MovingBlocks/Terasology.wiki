@@ -14,7 +14,7 @@ All of the settings described below can be applied to a specific Eclipse project
 
 - In _Java Code Style → Formatter_, click _Import_ and import Terasology's formatting settings file ([Terasology/config/eclipse/formatting.xml](https://github.com/MovingBlocks/Terasology/blob/develop/config/eclipse/formatting.xml)). The _Terasology formatting conventions_ profile should be automatically selected.
 
-![screenshot of Formatter settings menu in Eclipse](http://i.imgur.com/k5VnOeS.png)
+![screenshot of Formatter settings menu in Eclipse](EclipseFormatterSettings.png)
 
 ### Import Order Setup
 
