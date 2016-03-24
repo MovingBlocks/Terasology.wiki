@@ -109,7 +109,7 @@ After the next Gradle execution (like "gradlew idea" to regenerate IntelliJ file
 
 For more on modules see:
 
-* [[Module.txt]] - the manifest for a module. Includes description stuff, author info, dependencies, etc.
+* Module.txt - (TODO: Renamed/deleted - link to the one in Sample instead? Or some tutorial?) the manifest for a module. Includes description stuff, author info, dependencies, etc.
 * [[Versioning]] - we follow [Semantic Versioning](http://semver.org) (SemVer).
 * [[Modding Guide]]
 * TODO: More links!
