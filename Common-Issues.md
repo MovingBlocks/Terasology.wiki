@@ -32,3 +32,14 @@ If you encounter an issue not mentioned below try to check Google real quick, th
 ## Linux
 
 * Watch out for line-ending issues. For instance the `gradlew` script might throw an error like `bash: ./gradlew: /bin/bash^M: bad interpreter: No such file or directory` if it somehow ends up with Windows-style line endings.
+
+
+
+## Arch/Gentoo random problems
+
+Both Arch and Gentoo do not include java jfx (needed for the launcher) by default when installing java.
+
+On Arch you need to install the `java-openjfx` package, and on Gentoo you need to use the `javafx` USE flag when compiling java.
+
+
+xrandr is a generic linux dependancy for terasology, but the cases where you have it uninstalled usually only happen on arch and gentoo. 
