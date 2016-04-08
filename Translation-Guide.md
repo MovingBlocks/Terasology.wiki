@@ -15,7 +15,7 @@ To start off, log in to [translate.terasology.org](http://translate.terasology.o
 
 All translations needed for Terasology can be found in the corresponding Weblate project - **[Weblate/Terasology](http://translate.terasology.org/projects/terasology/)**. The project contains a single subproject: *Menu*, where all of the strings, labels and error messages for the game's main menu can be translated. This sub-project is found under **[Weblate/Terasology/Menu](http://translate.terasology.org/projects/terasology/menu/)**.
 
-If your language doesn't exist in the round-up yet, you can request the addition of it using the **New translation** panel in the Menu sub-project. Otherwise, pick an existing language and translate away! Note that since English is the launcher's default language, English strings can only be modified using [manual translation](#manual-translation)).
+If your language doesn't exist in the round-up yet, you can request the addition of it using the **New translation** panel in the Menu sub-project. Otherwise, pick an existing language and translate away! Note that since English is the launcher's default language, English strings can only be modified using [manual translation](#manual-translation).
 
 For more information on how to use Weblate, see the official [Translator guide](http://weblate.readthedocs.org/en/weblate-2.1/user/translating.html) for Weblate 2.1.
 
