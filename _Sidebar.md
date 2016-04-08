@@ -22,7 +22,7 @@
     - [[How to make interactive blocks]]
     - [[Modding API]]
   - Translation
-    - [[Translation Guide|Translating-Terasology]]
+    - [[Translation Guide|Translation-Guide]]
   - Tutorial Modules
     - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
     - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
