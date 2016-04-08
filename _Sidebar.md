@@ -21,6 +21,8 @@
     - [[Versioning]]
     - [[How to make interactive blocks]]
     - [[Modding API]]
+  - Translation
+    - [[Translating Terasology|Translating-Terasology]]
   - Tutorial Modules
     - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
     - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
