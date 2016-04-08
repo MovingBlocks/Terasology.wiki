@@ -34,7 +34,7 @@ When your translation is finished, add a tiny flag to represent the language in 
 To submit the new translation,
   * `git commit ...`
   * `git push`
-  * [Open a new pull request](https://github.com/MovingBlocks/TerasologyLauncher/compare).
+  * [Open a new pull request](https://github.com/MovingBlocks/Terasology/compare).
 
 And while you're at it, feel free to add yourself to [Credits.md](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Credits.md) as a new contributor!
 
