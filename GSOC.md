@@ -146,6 +146,11 @@ However, it hasn't aged gracefully and lacks features. Synopia started a rewrite
 
 The issue has a wealth of added details but in essence the system needs a nice overhaul with better documentation and tutorial work especially to make it more approachable for regular content developers needing AI.
 
+## DAG-based Rendering Pipelines
+
+* https://github.com/MovingBlocks/Terasology/issues/1741
+* In progress for GSOC 2016!
+
 ## Game / saved world / module preview image content
 
 * https://github.com/MovingBlocks/Terasology/issues/1487
@@ -181,6 +186,7 @@ Frameworks exist for better reporting of errors, warnings, metrics, and so on, s
 ## Agent-based simulation of land usage
 
 * https://github.com/MovingBlocks/Terasology/issues/944
+* In progress for GSOC 2016!
 * Difficulty: Intermediate (most concept work already done, sample code available)
 * Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
 * Helpful skills: knowledge of procedural generation, advanced mathematics, AI
@@ -241,6 +247,7 @@ There are likely existing similar utilities for administering MC servers that co
 ## Standalone NUI editor
 
 * https://github.com/MovingBlocks/Terasology/issues/849
+* In progress for GSOC 2016!
 * Difficulty: Easy (to intermediate if supporting bonus features)
 * Contacts: [Immortius](http://forum.terasology.org/members/immortius.35), [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215), [synopia](http://forum.terasology.org/members/synopia.1101)
 * Helpful skills: user interface design, library design, JSON
