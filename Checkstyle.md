@@ -19,7 +19,7 @@ You should be able to use the Checkstyle plugin for at least IntelliJ and Eclips
 1. Search for "CheckStyle"
 1. Install "CheckStyle-IDEA"
 
-After that our automated customization should already have left the correct configuration in place for the plugin to find and use our rules. If not (or in other IDEs) you may have to find a Checkstyle configuration item and browse to our rule file at `config/checkstyle/checkstyle.xml`
+After that our automated customization should already have left the correct configuration in place for the plugin to find and use our rules. If not (or in other IDEs) you may have to find a Checkstyle configuration item and browse to our rule file at `config/metrics/checkstyle/checkstyle.xml`
 
 ## Eclipse Integration
 1. Open Help -> Eclipse Marketplace
@@ -28,7 +28,7 @@ After that our automated customization should already have left the correct conf
 1. Open Properties for Project
 1. Select "Checkstyle"
 1. Switch to tab "Local Check Configurations"
-1. Create a new configuration (Type="Project Relative Configuration", Name="Terasology", Location="/Terasology/config/checkstyle/checkstyle.xml")
+1. Create a new configuration (Type="Project Relative Configuration", Name="Terasology", Location="/Terasology/config/metrics/checkstyle/checkstyle.xml")
 1. Switch to tab "Main"
 1. Choose Checkstyle "Terasology (local)"
 1. Select "Checkstyle active for this project"
