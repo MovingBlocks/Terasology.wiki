@@ -36,8 +36,8 @@ textures.
 For Japanese language support, the Hiragana and Katakana font glyphs have been added from the corresponding font (CJK-jp).
 
 * CJK Symbols and Punctuation (3000)
-* 3040 Hiragana
-* 30A0 Katakana
+* Hiragana (3040)
+* Katakana (30A0)
 
 On top of that, the regular and regular large font textures
 support the following Unicode characters from the corresponding Symbols
