@@ -31,7 +31,15 @@ everything in [0001-0300]
 * Miscellaneous Symbols (2600)
 
 These characters are present in the regular/bold/italic/large font
-textures. On top of that, the regular and regular large font textures
+textures. 
+
+For Japanese language support, the Hiragana and Katakana font glyphs have been added from the corresponding font (CJK-jp).
+
+* CJK Symbols and Punctuation (3000)
+* 3040 Hiragana
+* 30A0 Katakana
+
+On top of that, the regular and regular large font textures
 support the following Unicode characters from the corresponding Symbols
 font:
 
