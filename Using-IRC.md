@@ -10,7 +10,7 @@ You can join via webchat in a browser at https://webchat.freenode.net - just ent
 If you want a more serious setup with IRC you need a dedicated client and to properly register an account.
 
 * Pick a client - loads of these available, even as browser plugins for Firefox and Chrome
-* Connect to chat.freenode.net - see http://freenode.net/using_the_network.shtml for more details
+* Connect to chat.freenode.net - see http://freenode.net/kb/answer/chat for more details
 * IRC generally dumps you in a system channel and expects you to use slash commands or menus to get stuff done 
   * Make sure any options in your client are set with your right name, nick, desired starting channel (#terasology), etc
   * You can set / change your nick by simply entering `/nick [mynick]`
