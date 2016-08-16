@@ -75,6 +75,10 @@ Out of date, please feel free to update it:
       * `/sounds` - another asset type example. You can place an audio file here in the OGG format and then reference it using the mod's namespace, such as `portals:spawn`
    * `/src` - actual source code for custom functionality goes under here. Usually this will be custom Components and Systems that make up the core content in our [[Entity System Architecture]]
 
+## Namespace
+The typical namespace for a module is `org.terasology.<nameOfTheModule>`. It is recommended to name the source packages accordingly, otherwise the modules may not be built or loaded as expected.  
+_See [#2445](https://github.com/MovingBlocks/Terasology/issues/2445) for more details._
+
 ## See also
 
 * [[Module Dependencies]] - how to deal with modules that depend on another
