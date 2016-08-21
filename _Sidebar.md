@@ -20,6 +20,7 @@
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
     - [[How to make interactive blocks]]
+    - [[Developing Commands|Developing-Commands]]
     - [[Modding API]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
