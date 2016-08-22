@@ -27,5 +27,6 @@
   - Tutorial Modules
     - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
     - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
+    - [NUI](https://github.com/Terasology/TutorialNui)
 
-**Note:** Wiki overhaul in progress February 2016.
+**Note:** Wiki overhaul in progress August 2016.
