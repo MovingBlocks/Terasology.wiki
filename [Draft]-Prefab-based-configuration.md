@@ -67,7 +67,7 @@ In the second module, create the file `deltas/<nameOfTheFirstModule>/prefabs/con
 }
 ```
 
-When we not start the game using the second module, we should get the following log output:
+When we now start the game using the second module, we should get the following log output:
 ```
 Greeting with value test1_2, test2, test3, test4
 ```
