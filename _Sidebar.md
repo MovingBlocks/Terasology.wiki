@@ -15,6 +15,7 @@
     - Architecture
       - [[Entity System Architecture]]
       - [[Events and Systems]]
+      - [[Events]]
     - Conventions
       - [[JavaDoc]]
     - [[Structure|Codebase-Structure]] 
