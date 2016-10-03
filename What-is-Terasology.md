@@ -11,7 +11,7 @@ Work began and improvements were made, with some goals outlined in the below sec
 
 We picked up the pieces (seriously, our old webhost couldn't even repair our account and we had to migrate elsewhere!), picked up a bunch of new contributors, and got more serious yet about putting together a great project for people to work on. And here we are!
 
-As of early 2016 we are finally emerging from the shadows of stealth-development, calling our engine stable enough to release a v1.0.0 for building gameplay on, and considering our project overall alpha-ready. Over the years we've focused heavily on architecture and extensibility, with fairly little content developed. Hopefully that's about to change with a formal release and maturity upgrade :-) 
+As of early 2016 we are finally emerging from the shadows of stealth-development, calling our engine stable enough to release a v1.0.0 for building gameplay on, and considering our project overall alpha-ready. Over the years we've focused heavily on architecture and extensibility, with fairly little content developed. Hopefully, that's about to change with a formal release and maturity upgrade :-) 
 
 
 ## Goals at a glance
