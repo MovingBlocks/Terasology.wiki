@@ -23,7 +23,7 @@ We also apply for [[GSOC]] every year - [Google Summer of Code](https://develope
 
 These pages offer more advanced insight into how specific features of the game are architected and why.
 
-* [[Block Architecture]] - development overview of our Block system. (pending changes needed to make the game work in an applet again)
+* [Block Architecture](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes) - development overview of our Block system. (pending changes needed to make the game work in an applet again)
 * [[Shape Architecture]] - defining 3D meshes via definitions in JSON!
 * [[Block Shapes In Blender]] - more on shapes.
 * [[Entity System Architecture]] - describes the structure and usage of the entity system.
