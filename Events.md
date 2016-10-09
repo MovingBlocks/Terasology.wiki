@@ -4,7 +4,7 @@
 |BlockLifecycleEvent|   |
 |LargeBlockUpdateFinished|   |
 |LargeblockUpdateStarting|   |
-|OnBlockItemPlaced|   |
+|OnBlockItemPlaced|Occurs when a BlockItem is placed in the world and becomes a real-world block.  The associated entity is the BlockItem being placed.|
 |OnBlockToItem|   |
 |OnChangedBlock|   |
 |ApplyBlockSelectionEvent|   |
