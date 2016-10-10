@@ -4,6 +4,8 @@ There are two ways to submit changes back to GitHub, either gaining write ("push
 
 The examples below are fairly light and expect some minimal knowledge of Git or ability to surf Google to learn. You may also consider native clients like [GitHub Desktop](https://desktop.github.com) if available to you.
 
+There are plenty of [good Git tutorials on the web](http://learngitbranching.js.org) - this link goes to one of them.
+
 
 ## Creating a fork
 
