@@ -18,6 +18,7 @@ To get started with coding for Terasology just have a Java 8 SDK handy, and idea
 
 You can read through the intro topics for more details on exactly how to set up and develop.
 
+* [Learn stuff about Git](http://learngitbranching.js.org) - there are plenty of Git Tutorials out there. This is one of the good ones
 * [[Preparing an Engine Workspace]] - shows you how to grab the base source code needed to run the game and see it work in IntelliJ
 * [[Developing Modules]] - shows you how to interact with and organize modules that hold most the content for the game
 * [[Dealing with Forks]] - gives you a quick overview of how to interact with multiple repositories on GitHub and submitting Pull Requests (PRs)
