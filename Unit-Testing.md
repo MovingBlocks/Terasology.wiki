@@ -4,13 +4,13 @@ How and why we unit test code.
 
 ### Why Test?
 
-Most developers spend the majority of their time not *writing* code but debugging and maintaining it. Unit tests are one of the best ways to minimize unnecessary time spent on both. Testing also helps document your code. Finally, we use a passing unit test suite as one of the criteria for accepting pull requests.
+Most developers spend the majority of their time not *writing* code, but debugging and maintaining it. Unit tests are one of the best ways to minimize unnecessary time spent on both. Testing also helps document your code. Finally, we use a passing unit test suite as one of the criteria for accepting pull requests.
 
 ### What software is used to test?
 
 Terasology uses [JUnit 4](http://www.junit.org/) for its automated test suite. It also uses [Mockito](http://code.google.com/p/mockito/) for mocking/stubbing in special situations for which a dependency is too expensive or unreliable to bring into a test suite - for example, network activity or OpenGL.
 
-An IDE is highly encouraged for running tests, as most support JUnit. On Eclipse, for example, you can quickly run a single test by right-clicking on the test method declaration and selecting "Run As -&gt; JUnit Test". You can give this command a shortcut key of your choice to make it even faster.
+An IDE is highly encouraged for running tests, as most support JUnit. In Eclipse, for example, you can quickly run a single test by right-clicking on the test method declaration and selecting *Run As → JUnit Test*. You can give this command a shortcut key of your choice to make it even faster.
 
 ### How often should I use Mocks or Stubs?
 
@@ -18,7 +18,7 @@ Rarely. If you find yourself using Mockito a lot, you may want to consider refac
 
 ### What should I test?
 
-Ideally, every line of code that you want to merge should be backed by a Unit test. However, there are exceptions, such as getters/setters. The general rule is that the more likely your code is to fail or change, the more important it is to have test coverage.
+Ideally, every line of code that you want to merge should be backed by a unit test. However, there are exceptions, such as  straightforward getters/setters. The general rule is that the more likely your code is to fail or change, the more important it is to have test coverage.
 
 ### When should I run the full test suite?
 
@@ -34,31 +34,37 @@ JUnit supports nested test classes. Our convention is to use a single outer clas
 
 For example:
 
-    // Don't forget imports
-    @RunWith(Enclosed.class)
-    public class StringTest {
-      public static class Equals {
+```java
+@RunWith(Enclosed.class)
+public class StringTest {
+    public static class Equals {
         private String string;
+        
         @Before
         public void setUp() {
-          string = "Testing";
+            string = "Testing";
         }
+
         @Test
-        public void returnsTrueGivenDifferentInstanceOfSameString() {
-          assertTrue(string.equals(testing));
+        public void testEqualStrings() {
+            assertTrue(string.equals(testing));
         }
-      }
-      public static class IndexOf {
-        private String string;
-        @Before
-        public void setUp() {
-          string = "Testing";
-        }
-        @Test
-        public void returnsNegativeOneGivenNotFound() {
-          assertEquals(-1, string.indexOf("foobar"));
-        }
-      }
     }
 
-More examples of this style can be found in the tests folder under the org.terasology.model.inventory package.
+    public static class IndexOf {
+        private String string;
+
+        @Before
+        public void setUp() {
+            string = "Testing";
+        }
+
+        @Test
+        public void testIndexNotFound() {
+            assertEquals(-1, string.indexOf("foobar"));
+        }
+    }
+}
+```
+
+Terasology's test suite can be found in the [engine-tests/src/test/java/org/terasology](https://github.com/MovingBlocks/Terasology/tree/develop/engine-tests/src/test/java/org/terasology) folder
