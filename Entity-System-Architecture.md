@@ -69,12 +69,13 @@ The advantage of using events rather than straight method calls between systems 
 New events should extend AbstractEvent, which provides the event with the default cancellation functionality.
 
 Systems that handle events should implement the EventHandler interface. They can then add new event handling methods by adding methods of the form:
-<pre>
+
+```java
 @ReceiveEvent(components = {HealthComponent.class, AnotherComponent.class}, priority = ReceiveEvent.PRIORITY_NORMAL)
 public void onDamage(DamageEvent event, EntityRef entity) {
-   // Do something
+    // Do something
 }
-</pre>
+```
 
 The method must have the signature `public void (T, EntityRef)`, where T is an type of Event - this determines which event will be sent to the method. The second parameter is the EntityRef for the entity that received the event. The name of the method and parameters can be anything, though I suggest starting the method name with "on", as in "onDamage". The method must also be annotated with @ReceiveEvent. The annotation must list what components an entity must have for the event handler method to be invoked - this allows you to filter out entities which are inappropriate for the event handler. You optionally may specify a priority, either using one of the preset priority levels or with an integer - this determines the order in which event handlers functions will be called when multiple are valid for a given event.
 
@@ -85,36 +86,41 @@ Inheritance structures of events are also supported - if you have a MouseButtonE
 ### Prefabs
 
 Prefabs are recipes for creating entities. They describe what components an entity should have, and what settings those components should start with. This can be described in JSON, with a typical prefab looking like:
-<pre>{
- "name": "core:gelatinousCube",
- "Location" : {},
- "Mesh" : {
-   "renderType" : "GelatinousCube"
- },
- "CharacterMovement" : {
-   "faceMovementDirection" : true
- },
- "SimpleAI" : {},
- "AABBCollision" : {
-   "extents" : [0.5, 0.5, 0.5]
- },
- "CharacterSound" : {
-   "footstepSounds" : ["engine:Slime1", "engine:Slime2", "engine:Slime3", "engine:Slime4", "engine:Slime5"],
-   "footstepVolume" : 0.7
- }
-}</pre>
+
+```json
+{
+    "name": "core:gelatinousCube",
+    "Location": {},
+    "Mesh": {
+        "renderType": "GelatinousCube"
+    },
+    "CharacterMovement": {
+        "faceMovementDirection": true
+    },
+    "SimpleAI": {},
+    "AABBCollision": {
+        "extents": [0.5, 0.5, 0.5]
+    },
+    "CharacterSound": {
+        "footstepSounds": ["engine:Slime1", "engine:Slime2", "engine:Slime3", "engine:Slime4", "engine:Slime5"],
+        "footstepVolume": 0.7
+    }
+}
+```
 
 The prefab has a name that identifies it (TODO: this will be derived from its file name in a mod), and a number of components (referred to by the name of the component class with "Component" dropped from the end if present). Within each component the default values for each property can be overridden.
 
 Prefabs also support inheritance from one or more parent prefabs, like so:
-<pre>{
- "name": "core:angryGelatinousCube",
- "parent" : "core:gelatinousCube",
- "CharacterMovement" : {
-   "maxGroundSpeed" : 50
- }
+
+```json
+{
+    "name": "core:angryGelatinousCube",
+    "parent": "core:gelatinousCube",
+    "CharacterMovement": {
+        "maxGroundSpeed": 50
+    }
 }
-</pre>
+```
 
 This will inherit all of the parent components and settings and then add any additional components or change any different settings.
 
