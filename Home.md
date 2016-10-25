@@ -1,4 +1,4 @@
-*Note:* As of August 2016 the wiki is being overhauled so please pardon the mess and broken links for a bit!
+*Note: As of October 2016 the wiki is being overhauled, so please pardon the mess and broken links for a bit!*
 
 Welcome to the Terasology Dev Wiki!
 
