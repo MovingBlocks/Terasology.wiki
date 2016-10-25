@@ -18,6 +18,7 @@
       - [[Events]]
     - Conventions
       - [[JavaDoc]]
+      - [[Unit Testing]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
     - [[How to make interactive blocks]]
@@ -30,4 +31,4 @@
     - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
     - [NUI](https://github.com/Terasology/TutorialNui)
 
-**Note:** Wiki overhaul in progress August 2016.
+**Note:** Wiki overhaul in progress October 2016.
