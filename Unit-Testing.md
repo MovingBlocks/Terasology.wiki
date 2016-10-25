@@ -67,4 +67,9 @@ public class StringTest {
 }
 ```
 
+### How are Terasology's game systems tested?
+
+Test classes that require a Terasology environment should extend [`TerasologyTestingEnvironment`](https://github.com/MovingBlocks/Terasology/blob/develop/engine-tests/src/main/java/org/terasology/TerasologyTestingEnvironment.java) - a test class that sets up a headless environment by initializing core game systems and providing access to them via the `context` field or the `CoreRegistry`.
+
+=====
 Terasology's test suite can be found in the [engine-tests/src/test/java/org/terasology](https://github.com/MovingBlocks/Terasology/tree/develop/engine-tests/src/test/java/org/terasology) folder.
