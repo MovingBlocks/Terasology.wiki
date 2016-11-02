@@ -57,11 +57,43 @@ Terasology has a long [list of contributors and credits](https://github.com/Movi
 - Tags: java
 - Categories: Code, User Interface
 
----
----
+## #4: Light & Shadow - Implement art assets
+
+Light & Shadow (L&S) is one of Terasology's major gameplay modules - a CTF PvE gamemode that has red and black chess pieces waging war against each other in a quirky, Alice in Wonderland-inspired setting, with the player being an independent swashbuckling chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
+
+### Definition of 'Done'
+
+- A pull request containing one or more assets described in https://github.com/MovingBlocks/Terasology/issues/2575 is submitted to the https://github.com/Terasology/LightAndShadowResources/ repository.
+
+### Where to start?
+
+- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple 🙂
+
 ---
 
-## #X: Name
+- Tags: 3d, art, blender, design 
+- Categories: Outreach/Research
+
+## #5: Name
+
+Words
+
+### Definition of 'Done'
+
+- Words
+- Words
+
+### Where to start?
+
+- Words
+- Words
+
+---
+
+- Tags: comma, separated
+- Categories: Code, Documentation/Training, Outreach/Research, Quality Assurance, User Interface
+
+## #6: Name
 
 Words
 
