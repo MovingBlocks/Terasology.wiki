@@ -13,7 +13,7 @@ It is possible to link to external resources for more detail, but the core task 
 
 Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace, create a fork of Terasology's engine repository, clone it to your local workspace and run the game from source. When you're done, upload a screenshot of your favourite IDE (or text editor) showing Terasology's source code and a second screenshot of the game window.
 
-Don't forget to contact us (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
+Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
 - Tags: git, gradle, java, install
 - Categories: Code, Outreach/Research
