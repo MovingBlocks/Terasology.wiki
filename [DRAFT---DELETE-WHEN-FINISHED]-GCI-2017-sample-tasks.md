@@ -74,24 +74,30 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a CTF PvE g
 - Tags: 3d, art, blender, design 
 - Categories: Outreach/Research
 
-## #5: Name
+## #5: Create a video tutorial for setting up the game environment 
 
-Words
+While setting up the game from source is fairly easy due to the gradle build system handling most of the boring and complicated parts, it can be a little overwhelming for new contributors. A modder, texture artist, playtesting enthusiast, or other individual who hasn't done much - if any - coding before might get a lot out of seeing a basic video that covers installing the game from source and making some basic changes.
 
 ### Definition of 'Done'
 
-- Words
-- Words
+A single tutorial video (~10-15 minutes) or a playlist of several _really_ short videos (~1 minute) is created, containing a tutorial showcasing the following:
+- Creating a GitHub account and forking the project.
+- Cloning the game to your desktop from the fork, either using `git clone` (a console command) or git client (GitHub Desktop, TortoiseGit etc.)
+- [Configuring a remote for the fork.](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
+- Fetching several custom modules or create a new one.
+- Running the `gradlew idea` task and launch the game using IntelliJ IDEA.
+- Running the game via command line and IntelliJ.
+- Making a simple change to the engine code and pushing it to the GitHub fork, then creating a pull request.
 
 ### Where to start?
 
-- Words
-- Words
+- Most of the information the tutorial should cover can be found in the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) tutorial and associated wiki articles.
+- [OBS Studio](https://obsproject.com/) is a great (open-source!) video recording program, but feel free to use whatever software suits you best!
 
 ---
 
-- Tags: comma, separated
-- Categories: Code, Documentation/Training, Outreach/Research, Quality Assurance, User Interface
+- Tags: git, gradle, java, video
+- Categories: Documentation/Training, Outreach/Research
 
 ## #6: Name
 
