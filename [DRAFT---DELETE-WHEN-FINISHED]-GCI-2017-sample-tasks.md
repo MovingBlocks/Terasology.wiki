@@ -29,7 +29,7 @@ Terasology's entity system allows developers and modders to easily add new block
 
 ### Where to start?
 
-- Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules#fetch-an-existing-module, fetch the Sample module to your local environment. Add a new block to the module using the guide in https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block (the name and texture are up to you!), then submit the required deliverables!
+- Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules#fetch-an-existing-module, fetch the Sample module to your local environment. Add a new block to the module using the guide in https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block (the name and texture are up to you), then submit the required deliverables!
   - Use the `giveBlock` console command to obtain the block in-game.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
