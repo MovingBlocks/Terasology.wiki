@@ -57,9 +57,9 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 - Tags: java
 - Categories: Code, User Interface
 
-## #4: Light & Shadow - Implement art assets
+## #4: Implement art assets for Light & Shadow
 
-Light & Shadow (L&S) is one of Terasology's major gameplay modules - a CTF PvE gamemode that has red and black chess pieces waging war against each other in a quirky, Alice in Wonderland-inspired setting, with the player being an independent swashbuckling chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
+Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode that has red and black chess pieces waging war against each other in a quirky, Alice in Wonderland-inspired setting, with the player being an independent swashbuckling chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
 
 ### Definition of 'Done'
 
