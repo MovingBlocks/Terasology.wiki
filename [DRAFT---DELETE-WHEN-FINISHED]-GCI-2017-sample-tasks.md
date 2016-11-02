@@ -56,9 +56,6 @@ Terasology has a long [list of contributors and credits](https://github.com/Movi
 - Tags: java
 - Categories: Code, User Interface
 
-
-## #3
-
 ---
 ---
 ---
