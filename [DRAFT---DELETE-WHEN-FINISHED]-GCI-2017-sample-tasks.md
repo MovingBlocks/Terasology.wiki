@@ -37,6 +37,7 @@ Terasology's entity system allows developers and modders to easily add new block
 
 - Tags: art, design, json
 - Categories: Code
+- **Beginner Task**
 
 ## #3: Develop an in-game credits screen
 
