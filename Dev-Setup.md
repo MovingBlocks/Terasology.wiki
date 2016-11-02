@@ -1,4 +1,4 @@
-To get started with coding for Terasology just have a Java 8 SDK handy, along with [gradle](https://gradle.org/gradle-download/) and ideally IntelliJ.
+To get started with coding for Terasology just have a Java 8 SDK handy, and ideally IntelliJ.
  
  
 ## Quick start
