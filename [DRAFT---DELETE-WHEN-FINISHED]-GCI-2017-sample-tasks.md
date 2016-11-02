@@ -24,6 +24,8 @@ To get started with coding for Terasology you'll need to have the game's engine 
 - Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace, create a fork of Terasology's engine repository, clone it to your local workspace and run the game from source.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
+---
+
 - Tags: git, gradle, install
 - Categories: Code, Outreach/Research
 - **Beginner Task**
@@ -36,16 +38,14 @@ Terasology has a long [list of contributors and credits](https://github.com/Movi
 
 ### Definition of 'Done'
 
-- A new NUI widget, `UIScrollingText`, is created. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown. _[Optional / Advanced]_ API features include:
-  - A function to start/stop scrolling.
-  - A scroll speed modifier.
-  - The ability to automatically "restart" the widget when it fully reaches the top.
-  - Fancy text support (HTML, Markdown etc.)
+- A new NUI widget, `UIScrollingText`, is created. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown.
 - A new NUI screen is created, with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, potentially with links removed). It should be accessed using a new button added to the main menu.
 
 ### Where to start?
 
 - Check out the [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) tutorial for information on how to create a NUI screen and work with the framework.
+
+---
 
 - Tags: java
 - Categories: Code, User Interface
