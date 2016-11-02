@@ -120,7 +120,24 @@ Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Ter
 - Tags: documentation, github, wiki
 - Categories: Documentation/Training
 
-## #7: Name
+## #7: Unify the giveBlock and giveItem console commands
+
+Terasology's giveBlock and giveItem console commands grant players a stack of a specified block and a single instance of a specified item, respectively. Since there's a fair bit of overlap between the two commands, they can be combined into a single `give` command that will attempt to look for a block _or_ item with a given name and grant it to the user. If both a block and an item with the same name exist, the user should be prompted to add an optional parameter to the command to resolve the ambiguity.
+
+### Definition of 'Done'
+
+- A PR is submitted to Terasology's engine repository with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
+
+### Where to start?
+
+- Check out https://github.com/MovingBlocks/Terasology/wiki/Developing-Commands for an introduction to developing console commands!
+
+---
+
+- Tags: java
+- Categories: Code
+
+## #Number: Name
 
 Words
 
