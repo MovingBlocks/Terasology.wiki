@@ -41,7 +41,7 @@ Terasology's entity system allows developers and modders to easily add new block
 
 ## #3: Develop an in-game credits screen
 
-Terasology has a long [list of contributors and credits](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Credits.md). It would be really cool to have this file viewable ingame as a typical [closing credits](https://en.wikipedia.org/wiki/Closing_credits) screen.
+Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Credits.md), containing names of GitHub contributors as well as miscellaneous attributions. It would be really cool to have this file viewable ingame as a typical [closing credits](https://en.wikipedia.org/wiki/Closing_credits) screen - developing the screen will also involve creating widgets that can be used in future user interface elements.
 
 ### Definition of 'Done'
 
@@ -67,6 +67,8 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a CTF PvE g
 
 ### Where to start?
 
+- Most of the assets have concept art available as a reference (ask us on IRC!)
+- 2D assets can be created in any image editor of your choosing.
 - Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple 🙂
 
 ---
