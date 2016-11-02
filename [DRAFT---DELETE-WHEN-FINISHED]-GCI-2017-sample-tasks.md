@@ -98,10 +98,29 @@ A single tutorial video (~10-15 minutes) or a playlist of several _really_ short
 
 ---
 
-- Tags: git, gradle, java, video
+- Tags: documentation, video
 - Categories: Documentation/Training, Outreach/Research
 
-## #6: Name
+## #6: Write a "light" environment setup guide
+
+Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) guide is a nice tutorial on setting up and running the game from source. However, it might be a little too complicated for some contributors: with GitHub's web interface and desktop client being fairly mature, not all contributors will want or need a full Git-linked local workspace. An article on contributing to Terasology without requiring a local workspace would be a nice addition to the project's wiki.
+
+### Definition of 'Done'
+
+- A wiki page is created describing possibilities of the GitHub web interface. It mentions adding and editing files (e.g. block definitions), as well as creating forks, branches and pull requests.
+- A wiki page is created describing the above, but done through the GitHub desktop client.
+
+### Where to start?
+
+- Check out the [Development Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) page to get a basic understanding of the wiki layout.
+- Reference resources include the [GitHub Desktop Client](https://desktop.github.com/) and [GitHub Workflow in the Browser](https://help.github.com/articles/github-flow-in-the-browser/) articles.
+
+---
+
+- Tags: documentation, github, wiki
+- Categories: Documentation/Training
+
+## #7: Name
 
 Words
 
