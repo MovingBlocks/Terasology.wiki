@@ -345,3 +345,27 @@ All interface strings in Terasology that are shown through the user should be pr
 
 - Tags: i18, java, translation
 - Categories: Code, Quality Assurance, User Interface
+
+---
+---
+---
+
+## #Number: Name
+
+Words words
+
+### Definition of 'Done'
+
+- Words
+  - Words
+- Words
+
+### Where to start?
+
+- Words
+- Words
+
+---
+
+- Tags: comma, separated
+- Categories: Code, Documentation/Training, Outreach/Research, Quality Assurance, User Interface
