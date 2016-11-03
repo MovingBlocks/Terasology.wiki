@@ -208,6 +208,23 @@ SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of T
 - Tags: documentation, wiki
 - Categories: Documentation/Training
 
+## #12: Add additional scripts to Gooey the IRC bot
+
+Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written in Coffeescript and is a spawn of [Hubot](https://hubot.github.com/). Gooey's current abilities include IRC logging, delayed messaging and GitHub integration - the list of these can be further extended using Gooey's CoffeeScript-based scripting system.
+
+### Definition of 'Done'
+
+- A pull request is submitted to Gooey's GitHub repository (https://github.com/MovingBlocks/Gooey/) containing implementations for one or more feature requests from the issue tracker. Your own script ideas are fine, too!
+
+### Where to start?
+
+- A guide to Hubot scripting (that also applies to Gooey) can be found at https://hubot.github.com/docs/scripting/.
+
+---
+
+- Tags: coffeescript, irc
+- Categories: Outreach/Research
+
 ## #Number: Name
 
 Words
