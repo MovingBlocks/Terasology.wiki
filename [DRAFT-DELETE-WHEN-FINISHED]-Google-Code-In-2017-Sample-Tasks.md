@@ -441,26 +441,39 @@ Terasology's currently uses the [Abstract Window Toolkit (AWT)](https://en.wikip
 - Check out [PR #2494](https://github.com/MovingBlocks/Terasology/pull/2494) for some high-level discussion of AWT usage in the game.
 - The easiest way to obtain a list of classes used by the modules is to simply remove `java.awt` from the [external API whitelist](https://github.com/SoniEx2/Terasology/blob/develop/engine/src/main/java/org/terasology/engine/module/ExternalApiWhitelist.java). The game will most likely crash with a `ClassNotFound` error - re-add the mentioned class to the whitelist (to the CLASSES list instead of the PACKAGES list), rinse and repeat. until the game works fine.
 
----
----
----
+## #24: Improve module metadata files
 
-## #Number: Name
+In Terasology's module system, each module contains a `module.txt` file in JSON format containing additional information (metadata) - the module's author(s), its current version and dependencies. In addition to this, every module should have a short description in its `module.txt` giving a hint regarding its purpose. This description is shown in-game in the module selection screen.
 
-Words words
+Your task is to improve the module descriptions or add them if none are present. It could be a single informative sentence, a short text, a least of features and so forth.
 
 ### Definition of 'Done'
 
-- Words
-  - Words
-- Words
+- Pull requests are submitted to **three or more** module repositories that improve the description of the modules' `module.txt` metadata files.
 
 ### Where to start?
 
-- Words
-- Words
+- Browse through the list community modules at https://github.com/Terasology/ to find modules with missing or incomplete information (e.g. [ManualLabor](https://github.com/Terasology/ManualLabor)). 
 
 ---
 
-- Tags: comma, separated
-- Categories: Code, Documentation/Training, Outreach/Research, Quality Assurance, User Interface
+- Tags: documentation, json, writing
+- Categories: Documentation/Training
+
+## #25: Develop an interactive gradle command
+
+Terasology's gradle build system handles most of the boring and complicated parts of the build process - you can set up a project using `gradlew idea`, run the game from source with `gradlew run` and create a fully setup headless server by running `gradlew server`! However, some of these commands require some manual changes after - for instance, `createModule` requires that the user manually inputs metadata info. This can be fixed by integrating steps like these into the command itself.
+
+### Definition of 'Done'
+
+- A pull request is submitted to the [Terasology engine repository](https://github.com/MovingBlocks/TerasologyLauncher) with one or more interactive gradle commands that generate files or perform actions based on user input.
+
+### Where to start?
+
+- Gradle scripts are Groovy scripts, so we can use all the functionality of Groovy in our Gradle scripts, including `java.io.Console` - use this to process user input. See [this blog post](http://mrhaki.blogspot.com/2010/09/gradle-goodness-get-user-input-values.html) for more details.
+- An interactive version of `gradlew createModule` should ask the user to provide a module name, an initial version, a description, and your author name, then create the module metadata file based on the provided data. Think of similar ways to improve other gradle commands!
+
+---
+
+- Tags: gradle, scripting, usability
+- Categories: Code
