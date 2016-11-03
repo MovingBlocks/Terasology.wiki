@@ -15,7 +15,7 @@ To get started with coding for Terasology you'll need to have the game's engine 
 ---
 
 - Tags: git, gradle, install
-- Categories: Code, Outreach/Research
+- Categories: Code
 - **Beginner Task**
 
 ## #2: Create a new block
@@ -45,8 +45,9 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 
 ### Definition of 'Done'
 
-- A new NUI widget, `UIScrollingText`, is created. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown.
-- A new NUI screen is created, with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, potentially with links removed). It should be accessed using a new button added to the main menu.
+- A pull request is submitted to Terasology's engine repository, containing:
+  - A new NUI widget, `UIScrollingText`. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown.
+  - A new NUI screen, with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, potentially with links removed). It should be accessed using a new button added to the main menu.
 
 ### Where to start?
 
@@ -126,7 +127,7 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 
 ### Definition of 'Done'
 
-- A PR is submitted to Terasology's engine repository with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
+- A pull request is submitted to Terasology's engine repository with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
 
 ### Where to start?
 
@@ -136,6 +137,24 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 
 - Tags: java
 - Categories: Code
+
+## #8: Create unit tests for a UI layout
+
+Terasology's NUI interface framework includes layouts - a container for several interface elements that are structured according to the type of the layout. One of the layouts, `ColumnLayout` (places each element to the right of the previous one) has a fairly comprehensive unit test suite - expanding it to other layouts would go a long way towards improving the game's test coverage.
+
+### Definition of 'Done'
+
+- A pull request is submitted to Terasology's engine repository with a new UI layout unit test, based on (and contained alongside) [ColumnLayoutTest](https://github.com/MovingBlocks/Terasology/blob/develop/engine-tests/src/test/java/org/terasology/rendering/nui/layouts/ColumnLayoutTest.java).
+
+### Where to start?
+
+- The source code for NUI layouts is located in the [rendering.nui.layouts](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/java/org/terasology/rendering/nui/layouts) package - you'll want to familiarize yourself with it (or even try to create an interface screen using it) before starting.
+- To get started with devveloping NUI interfaces and unit testing, check out https://github.com/Terasology/TutorialNui/wiki/Quick-Start and https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing respectively.
+
+---
+
+- Tags: java, testing, unit test
+- Categories: Quality Assurance, User Interface
 
 ## #Number: Name
 
