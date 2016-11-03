@@ -125,11 +125,11 @@ A single tutorial video (~10-15 minutes) or a playlist of several short videos (
 
 ## #7: Write a "light" environment setup guide
 
-Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) guide is a nice tutorial on setting up and running the game from source. However, it might be a little too complicated for some contributors: with GitHub's web interface and desktop client being fairly mature, not all contributors will want or need a full Git-linked local workspace. An article on contributing to Terasology without requiring a local workspace would be a nice addition to the project's wiki.
+The [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) article is a nice tutorial on setting up and running Terasology from source. However, it might be a little too complicated for some contributors: with GitHub's web interface and desktop client being fairly mature, not all contributors will want or need a full Git-linked local workspace. An article on contributing to Terasology without requiring a local workspace would be a nice addition to the project's wiki.
 
 ### Definition of 'Done'
 
-- A wiki page is created describing possibilities of the GitHub web interface. It mentions adding and editing files (e.g. block definitions), as well as creating forks, branches and pull requests.
+- A wiki page is created describing features of the GitHub web interface. It should mention adding and editing files, as well as creating forks, branches and pull requests.
 - A wiki page is created describing the above, but done through the GitHub desktop client.
 
 ### Where to start?
@@ -144,11 +144,12 @@ Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Ter
 
 ## #8: Unify the giveBlock and giveItem console commands
 
-Terasology's giveBlock and giveItem console commands grant players a stack of a specified block and a single instance of a specified item, respectively. Since there's a fair bit of overlap between the two commands, they can be combined into a single `give` command that will attempt to look for a block _or_ item with a given name and grant it to the user. If both a block and an item with the same name exist, the user should be prompted to add an optional parameter to the command to resolve the ambiguity.
+Terasology's `giveBlock` and `giveItem` console commands grant players a stack of a specified block and a single instance of a specified item, respectively. Since there's a fair bit of overlap between the two commands, they can be combined into a single `give` command that will attempt to look for a block _or_ item with a given name and grant it to the user. 
 
 ### Definition of 'Done'
 
-- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (``giveBlock` and `giveItem` themselves don't need to be deprecated for now.)
+  - If both a block and an item with the same name exist, the user should be prompted to resolve the ambiguity.
 
 ### Where to start?
 
@@ -161,7 +162,7 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 
 ## #9: Create unit tests for a UI layout
 
-Terasology's NUI interface framework includes layouts - a container for several interface elements that are structured according to the type of the layout. One of the layouts, `ColumnLayout` (places each element to the right of the previous one) has a fairly comprehensive unit test suite - expanding it to other layouts would go a long way towards improving the game's test coverage.
+Terasology's NUI interface framework includes layouts - containers for several interface elements that are structured according to the type of the layout. One of the layouts, `ColumnLayout` (places each element to the right of the previous one) has a fairly comprehensive unit test suite - expanding it to other layouts would go a long way towards improving the game's test coverage.
 
 ### Definition of 'Done'
 
@@ -169,7 +170,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 
 ### Where to start?
 
-- The source code for NUI layouts is located in the [rendering.nui.layouts](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/java/org/terasology/rendering/nui/layouts) package - you'll want to familiarize yourself with it (or even try to create an interface screen using it) before starting.
+- The source code for NUI layouts is located in the [`rendering.nui.layouts`](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/java/org/terasology/rendering/nui/layouts) package - you'll want to familiarize yourself with it (or even try to create an interface screen using it) before starting.
 - To get started with devveloping NUI interfaces and unit testing, check out the [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) and [Unit Testing](https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing) tutorials respectively.
 
 ---
@@ -179,7 +180,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 
 ## #10: Audit Terasology's user interface on smaller resolutions
 
-Navigating some of the game's menus can be tricky on devices with smaller screens/resolutions due to sizing issues. For instance, in the "Create Game" screen the world generator type cannot be properly selected on lower resolutions as the respective interface element reaches beyond the bottom of the screen. A report of odd behaviour on lower resolutions would help us detect and fix these issues.
+Navigating some of the game's menus can be tricky on devices with smaller screens/resolutions due to sizing issues. For instance, in the "Create Game" screen the world generator type cannot be properly selected on lower resolutions as the respective interface element reaches beyond the bottom of the screen. A report of odd interface behaviour on lower resolutions would help us detect and fix these issues.
 
 ### Definition of 'Done'
 
@@ -187,7 +188,7 @@ Navigating some of the game's menus can be tricky on devices with smaller screen
 
 ### Where to start?
 
-- A full list of Terasology's interface screens to navigate can be found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
+- A full list of Terasology's interface screens that can be tested is found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
 
 ---
 
@@ -196,16 +197,16 @@ Navigating some of the game's menus can be tricky on devices with smaller screen
 
 ## #11: Create a README for the Rails module
 
-Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that adds rail blocks and different types of minecarts to the game and has been fairly recently updated to include railroad-related physics. The module is currently missing a README containing a list of its' features - your task is to fix that.
+Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that adds rail blocks and different types of minecarts to the game and has been recently updated to include railroad-related physics. The module is currently missing a README containing a list of its' features - your task is to fix that.
 
 ### Definition of 'Done'
 
-- A pull request is submitted to [Rails' repository](https://github.com/Terasology/Rails) containing a README with details about the mod's various features.
+- A pull request is submitted to [the Rails module's repository](https://github.com/Terasology/Rails) containing a README with details about the mod's various features.
 
 ### Where to start?
 
 - A short overview of the module, along with development videos, can be found at the [Rails forum thread](http://forum.terasology.org/threads/rails.1044/).
-- The [Pathfinding](https://github.com/Terasology/Pathfinding) and [SubstanceMatters](https://github.com/Terasology/SubstanceMatters) modules are some examples of modules with great README files.
+- The [Pathfinding](https://github.com/Terasology/Pathfinding) and [SubstanceMatters](https://github.com/Terasology/SubstanceMatters) modules are some examples of modules with great README files - use these as an ideal reference!
 
 ---
 
@@ -214,11 +215,11 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 
 ## #12: Fix outdated information in the SnakeTournament tutorial
 
-SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of Terasology's earlier module development tutorials, simulating the classic [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)) game where two opponents controlling rectangular snakes attempt to crash each other into a wall. Since the tutorial is just over 2 years old, some of the API calls and methods described in the wiki articles may be outdated and need to be replaced.
+SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of Terasology's earlier module development tutorials, walking modders through simulating the classic [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)) game where two opponents controlling rectangular snakes attempt to crash each other into a wall. Since the tutorial is over 2 years old, some of the API calls and methods described in the wiki articles may be outdated and need to be replaced.
 
 ### Definition of 'Done'
 
-- The SnakeTournament's wiki article is updated so that the code matches the 1.0 API. Any missing/broken links or invalid Markdown are also fixed or removed.
+- The SnakeTournament's wiki article is updated so that the code matches the 1.0 API. Any missing/broken links or invalid Markdown markup is also fixed or removed.
 
 ### Where to start?
 
@@ -231,11 +232,11 @@ SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of T
 
 ## #13: Add additional scripts to Gooey the IRC bot
 
-Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written in Coffeescript and is a spawn of [Hubot](https://hubot.github.com/). Gooey's current abilities include IRC logging, delayed messaging and GitHub integration - the list of these can be further extended using Gooey's CoffeeScript-based scripting system.
+Gooey is a friendly IRC bot for #terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology). The bot is written in Coffeescript and is a spawn of [Hubot](https://hubot.github.com/). Gooey's current abilities include IRC logging, delayed messaging and GitHub integration - the list of these can be further extended using Gooey's CoffeeScript-based scripting system.
 
 ### Definition of 'Done'
 
-- A pull request is submitted to [Gooey's GitHub repository](https://github.com/MovingBlocks/Gooey/) containing implementations for one or more feature requests from the issue tracker. Your own script ideas are fine, too!
+- A pull request is submitted to [Gooey's GitHub repository](https://github.com/MovingBlocks/Gooey/) containing implementations for one or more feature requests from the issue tracker. Feel free to implement your own script ideas if you think they could be fun additions to the bot!
 
 ### Where to start?
 
@@ -248,7 +249,7 @@ Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written 
 
 ## #14: Improve vertical alignment in Terasology's splash site
 
-Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-hosted website linking to the game itself along with gameplay videos, contributor guides and so forth. The website's design could be improved with the following changes:
+Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-hosted website containing links to the game itself along with gameplay videos, contributor guides and so forth. The website's design could be improved with the following changes:
 - The "social buttons" are glued to the bottom - otherwise they are located in different spots depending on the number of buttons in the active page.
 - The central buttons are placed in the center of the screen.
 - Terasology's logo sticks to the top.
@@ -272,12 +273,11 @@ The Terasology Launcher (https://github.com/MovingBlocks/TerasologyLauncher) is 
 
 ### Definition of 'Done'
 
-A single tutorial video (~7-10 minutes) is created, containing a tutorial showcasing the following:
-- The first launcher start-up (selecting the game save directory, downloading and launching the game etc.)
-- An overview of the launcher's interface
-- A description for each of the launcher's advanced settings
-
-Note that the tutorial should NOT include information from the [Setup Guide](https://github.com/MovingBlocks/TerasologyLauncher/wiki/Setup-Guide), as it's intended for developers and contributors as opposed to end users.
+- A single tutorial video (~7-10 minutes) is recorded and submitted, containing a tutorial showcasing the following:
+  - The first launcher start-up (selecting the game save directory, downloading and launching the game etc.)
+  - An overview of the launcher's interface
+  - A description for each of the launcher's advanced settings
+- Note that the tutorial should NOT include information from the [Setup Guide](https://github.com/MovingBlocks/TerasologyLauncher/wiki/Setup-Guide), as it's intended for developers and contributors as opposed to end users.
 
 ### Where to start?
 
