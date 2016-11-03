@@ -319,7 +319,7 @@ Module documentation (README.md) should include information on how to use them (
 
 ### Where to start?
 
-- https://github.com/Terasology/Pathfinding and https://github.com/Terasology/SubstanceMatters are some examples of modules with great README files.
+- [Pathfinding](https://github.com/Terasology/Pathfinding) and [SubstanceMatters](https://github.com/Terasology/SubstanceMatters) are some examples of modules with great README files.
 - [JoshariasSurvival](https://github.com/Terasology/JoshariasSurvival) uses PlantPack and SimpleFarming in a game play mode and can be used as a reference for the developer-oriented guides.
 
 ---
