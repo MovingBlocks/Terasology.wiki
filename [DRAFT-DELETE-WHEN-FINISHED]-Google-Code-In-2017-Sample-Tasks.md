@@ -68,7 +68,7 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 
 ### Where to start?
 
-- Most of the assets have concept art available as a reference (ask us on IRC!)
+- Most of the assets have concept art available as a reference (ask us on IRC - #terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology))
 - 2D assets can be created in any image editor of your choosing.
 - Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple.
 
@@ -127,7 +127,7 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Terasology's engine repository with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) with a new `give` command that combines the `giveBlock` and `giveItem` commands into a single one. (Note that `giveBlock` and `giveItem` don't need to be deprecated)
 
 ### Where to start?
 
@@ -144,7 +144,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Terasology's engine repository with a new UI layout unit test, based on (and contained alongside) [ColumnLayoutTest](https://github.com/MovingBlocks/Terasology/blob/develop/engine-tests/src/test/java/org/terasology/rendering/nui/layouts/ColumnLayoutTest.java).
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) with a new UI layout unit test, based on (and contained alongside) [ColumnLayoutTest](https://github.com/MovingBlocks/Terasology/blob/develop/engine-tests/src/test/java/org/terasology/rendering/nui/layouts/ColumnLayoutTest.java).
 
 ### Where to start?
 
@@ -166,7 +166,7 @@ Navigating some of the game's menus can be tricky on devices with smaller screen
 
 ### Where to start?
 
-- A full list of Terasology's interface screens can be found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
+- A full list of Terasology's interface screens to navigate can be found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
 
 ---
 
@@ -179,7 +179,7 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Rails' repository containing a README with details about the mod's various features.
+- A pull request is submitted to [Rails' repository](https://github.com/Terasology/Rails) containing a README with details about the mod's various features.
 
 ### Where to start?
 
@@ -278,7 +278,7 @@ Terasology's core developers regularly use profiling tools to measure game perfo
 
 ### Where to start?
 
-- Our favourite tool for measuring game performance is the [YourKit Java profiler](https://yourkit.com/java/profiler/features/). Ask on IRC for a free FOSS license!
+- Our favourite tool for measuring game performance is the [YourKit Java profiler](https://yourkit.com/java/profiler/features/). Ask on IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) for a free FOSS license!
 
 ---
 
@@ -291,7 +291,7 @@ Terasology's Video Settings menu includes a view distance level setting. The sep
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Terasology's engine repository containing the changes described above. Note that the chunk dimensions should be loaded from the `ViewDistance` class, not just added to the i18n strings - this is because the text should remain accurate if the dimensions are changed.
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) containing the changes described above. Note that the chunk dimensions should be loaded from the `ViewDistance` class, not just added to the i18n strings - this is because the text should remain accurate if the dimensions are changed.
 
 ### Where to start?
 
@@ -314,34 +314,34 @@ Module documentation (README.md) should include information on how to use them (
 ### Definition of 'Done'
 
 - A README.md file is added for [GrowingFlora](https://github.com/Terasology/GrowingFlora).
-- The README of [PlantPack](https://github.com/Terasology/PlantPack) is improved and expanded..
-- The README of [SimpleFarming](https://github.com/Terasology/SimpleFarming) is improved and expanded.
+- The README of [PlantPack](https://github.com/Terasology/PlantPack) is improved and expanded with the content described above.
+- The README of [SimpleFarming](https://github.com/Terasology/SimpleFarming) is improved and expanded with the content described above.
 
 ### Where to start?
 
 - [Pathfinding](https://github.com/Terasology/Pathfinding) and [SubstanceMatters](https://github.com/Terasology/SubstanceMatters) are some examples of modules with great README files.
-- [JoshariasSurvival](https://github.com/Terasology/JoshariasSurvival) uses PlantPack and SimpleFarming in a game play mode and can be used as a reference for the developer-oriented guides.
+- [JoshariasSurvival](https://github.com/Terasology/JoshariasSurvival) uses PlantPack and SimpleFarming in a gameplay mode and can be used as a reference for the developer-oriented guides.
 
 ---
 
 - Tags: documentation, readme
 - Categories: Documentation/Training
 
-## #Number: Name
+## #18: Detect and fix non-internationalized strings
 
-Words
+All interface strings in Terasology that are shown through the user should be processed through a translation system. Terasology is currently translated into 14 languages, with 3 translations (Arabic, Galician and Turkish) in progress; all interface strings that are shown to the user are processed through a translation system and assigned a specific value based on the game's current language. However, some strings don't use the system yet and are hardcoded to contain English values - your task is to fix that.
 
 ### Definition of 'Done'
 
-- Words
-- Words
+- A pull request is submitted [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) that makes **two or more** previously hardcoded strings internationalizable, processing them through a translation system and adding their values to language files.
+  - You can also translate the strings to non-English languages (if you know any), but this is entirely optional.
 
 ### Where to start?
 
-- Words
-- Words
+- Running the game with a non-English language that has a 100% translation rate (as per [Weblate](http://translate.terasology.org/projects/terasology/menu/)) and going through different interface screens is a good first step. A full list of Terasology's interface screens to verify can be found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
+- The [Translation Guide's](https://github.com/MovingBlocks/Terasology/wiki/Translation-Guide#manual-translation) Manual Translation section contains useful information on adding new i18n strings.
 
 ---
 
-- Tags: comma, separated
-- Categories: Code, Documentation/Training, Outreach/Research, Quality Assurance, User Interface
+- Tags: 
+- Categories: Code, Quality Assurance, User Interface
