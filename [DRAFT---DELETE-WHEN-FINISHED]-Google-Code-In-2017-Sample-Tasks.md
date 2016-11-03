@@ -278,7 +278,7 @@ Terasology's core developers regularly use profiling tools to measure game perfo
 
 ### Where to start?
 
-- Our favourite tool for measuring game performance is [YourKit Java profiler](https://yourkit.com/java/profiler/features/). Ask on IRC for a free FOSS license!
+- Our favourite tool for measuring game performance is the [YourKit Java profiler](https://yourkit.com/java/profiler/features/). Ask on IRC for a free FOSS license!
 
 ---
 
