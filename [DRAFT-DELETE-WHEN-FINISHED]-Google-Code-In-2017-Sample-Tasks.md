@@ -343,5 +343,5 @@ All interface strings in Terasology that are shown through the user should be pr
 
 ---
 
-- Tags: 
+- Tags: i18, java, translation
 - Categories: Code, Quality Assurance, User Interface
