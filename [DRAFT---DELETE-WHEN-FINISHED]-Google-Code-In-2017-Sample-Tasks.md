@@ -285,6 +285,23 @@ Terasology's core developers regularly use profiling tools to measure game perfo
 - Tags: java, profiling
 - Categories: Quality Assurance
 
+## #16: Add dimensions to view distance naming and enhance further
+
+Terasology's Video Settings menu includes a view distance level setting. The separate view levels are currently described in relative terms ("near", "moderate", "extreme" and so on). They should be change to reflect the number of chunks being loaded in memory (i.e. "Minimal" is changed to "Minimal (5x5x5)").
+
+### Definition of 'Done'
+
+- A pull request is submitted to Terasology's engine repository containing the changes described above. Note that the chunk dimensions should be loaded from the `ViewDistance` class, not just added to the i18n strings - this is because the text should remain accurate if the dimensions are changed.
+
+### Where to start?
+
+- The [ViewDistance](https://github.com/MovingBlocks/Terasology/blob/develop/engine/src/main/java/org/terasology/rendering/world/viewDistance/ViewDistance.java) enum handles the setting internally and should be the source of dimension info.
+
+---
+
+- Tags: java
+- Categories: Code, User Interface
+
 ## #Number: Name
 
 Words
