@@ -39,7 +39,27 @@ Terasology's entity system allows developers and modders to easily add new block
 - Categories: Code
 - **Beginner Task**
 
-## #3: Develop an in-game credits screen
+## #3: Develop a simple interface screen
+
+Working with Terasology's user interface requires knowledge of NUI - a framework used to create in-game interfaces, also known as screens. This task will walk you through the basics of creating and testing NUI screens and will be a nice introduction to the more complicated User Interface tasks.
+
+### Definition of 'Done'
+
+- A pull request containing a new interface screen, created using the [NUI Quick Start Tutorial](https://github.com/Terasology/TutorialNui/wiki/Quick-Start), is submitted to the [Sample module's repository](https://github.com/Terasology/Sample).
+- The `infoArea` should contain information from an in-game system of your choice. If you can't think of any, a static piece of text - like an interesting or inspiring quote - is fine too!
+
+### Where to start?
+
+- Following the instructions in the tutorial linked above, a new interface screen (including a *.ui definition file and the code-behind class).
+- Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
+
+---
+
+- Tags: design, java
+- Categories: Code, User Interface
+- **Beginner Task**
+
+## #4: Develop an in-game credits screen
 
 Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Credits.md), containing names of GitHub contributors as well as miscellaneous attributions. It would be really cool to have this file viewable ingame as a typical [closing credits](https://en.wikipedia.org/wiki/Closing_credits) screen - developing the screen will also involve creating widgets that can be used in future user interface elements.
 
@@ -55,10 +75,10 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 
 ---
 
-- Tags: java
+- Tags: design, java
 - Categories: Code, User Interface
 
-## #4: Implement art assets for Light & Shadow
+## #5: Implement art assets for Light & Shadow
 
 Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode that has red and black chess pieces waging war against each other in a quirky, Alice in Wonderland-inspired setting, with the player being an independent swashbuckling chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
 
@@ -77,7 +97,7 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 - Tags: 3d, art, blender, design 
 - Categories: Outreach/Research
 
-## #5: Create a video tutorial for setting up the game environment 
+## #6: Create a video tutorial for setting up the game environment 
 
 While setting up the game from source is fairly easy due to the gradle build system handling most of the boring and complicated parts, it can be a little overwhelming for new contributors. A modder, texture artist, playtesting enthusiast, or other individual who hasn't done much - if any - coding before might get a lot out of seeing a basic video that covers installing the game from source and making some basic changes.
 
@@ -102,7 +122,7 @@ A single tutorial video (~10-15 minutes) or a playlist of several _really_ short
 - Tags: documentation, video
 - Categories: Documentation/Training, Outreach/Research
 
-## #6: Write a "light" environment setup guide
+## #7: Write a "light" environment setup guide
 
 Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) guide is a nice tutorial on setting up and running the game from source. However, it might be a little too complicated for some contributors: with GitHub's web interface and desktop client being fairly mature, not all contributors will want or need a full Git-linked local workspace. An article on contributing to Terasology without requiring a local workspace would be a nice addition to the project's wiki.
 
@@ -121,7 +141,7 @@ Terasology's [Preparing an Engine Workspace](https://github.com/MovingBlocks/Ter
 - Tags: documentation, github, wiki
 - Categories: Documentation/Training
 
-## #7: Unify the giveBlock and giveItem console commands
+## #8: Unify the giveBlock and giveItem console commands
 
 Terasology's giveBlock and giveItem console commands grant players a stack of a specified block and a single instance of a specified item, respectively. Since there's a fair bit of overlap between the two commands, they can be combined into a single `give` command that will attempt to look for a block _or_ item with a given name and grant it to the user. If both a block and an item with the same name exist, the user should be prompted to add an optional parameter to the command to resolve the ambiguity.
 
@@ -138,7 +158,7 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 - Tags: java
 - Categories: Code
 
-## #8: Create unit tests for a UI layout
+## #9: Create unit tests for a UI layout
 
 Terasology's NUI interface framework includes layouts - a container for several interface elements that are structured according to the type of the layout. One of the layouts, `ColumnLayout` (places each element to the right of the previous one) has a fairly comprehensive unit test suite - expanding it to other layouts would go a long way towards improving the game's test coverage.
 
@@ -156,7 +176,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 - Tags: java, qa, testing, unit test
 - Categories: Quality Assurance, User Interface
 
-## #9: Audit Terasology's user interface on smaller resolutions
+## #10: Audit Terasology's user interface on smaller resolutions
 
 Navigating some of the game's menus can be tricky on devices with smaller screens/resolutions due to sizing issues. For instance, in the "Create Game" screen the world generator type cannot be properly selected on lower resolutions as the respective interface element reaches beyond the bottom of the screen. A report of odd behaviour on lower resolutions would help us detect and fix these issues.
 
@@ -173,7 +193,7 @@ Navigating some of the game's menus can be tricky on devices with smaller screen
 - Tags: qa, testing
 - Categories: Quality Assurance, User Interface
 
-## #10: Create a README for the Rails module
+## #11: Create a README for the Rails module
 
 Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that adds rail blocks and different types of minecarts to the game and has been fairly recently updated to include railroad-related physics. The module is currently missing a README containing a list of its' features - your task is to fix that.
 
@@ -191,7 +211,7 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 - Tags: documentation, writing
 - Categories: Documentation/Training
 
-## #11: Fix outdated information in the SnakeTournament tutorial
+## #12: Fix outdated information in the SnakeTournament tutorial
 
 SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of Terasology's earlier module development tutorials, simulating the classic [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)) game where two opponents controlling rectangular snakes attempt to crash each other into a wall. Since the tutorial is just over 2 years old, some of the API calls and methods described in the wiki articles may be outdated and need to be replaced.
 
@@ -208,7 +228,7 @@ SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of T
 - Tags: documentation, wiki
 - Categories: Documentation/Training
 
-## #12: Add additional scripts to Gooey the IRC bot
+## #13: Add additional scripts to Gooey the IRC bot
 
 Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written in Coffeescript and is a spawn of [Hubot](https://hubot.github.com/). Gooey's current abilities include IRC logging, delayed messaging and GitHub integration - the list of these can be further extended using Gooey's CoffeeScript-based scripting system.
 
@@ -225,7 +245,7 @@ Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written 
 - Tags: coffeescript, irc, scripting
 - Categories: Outreach/Research
 
-## #13: Improve vertical alignment in Terasology's splash site
+## #14: Improve vertical alignment in Terasology's splash site
 
 Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-hosted website linking to the game itself along with gameplay videos, contributor guides and so forth. The website's design could be improved with the following changes:
 - The "social buttons" are glued to the bottom - otherwise they are located in different spots depending on the number of buttons in the active page.
@@ -245,7 +265,7 @@ Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-
 - Tags: html, css
 - Categories: Outreach/Research
 
-## #14: Record an end user tutorial for TerasologyLauncher
+## #15: Record an end user tutorial for TerasologyLauncher
 
 The Terasology Launcher (https://github.com/MovingBlocks/TerasologyLauncher) is the official launcher for Terasology, providing an easy way to install and manage different game versions and build types. As the launcher was specifically designed as a user-friendly method of installing the game, a short video tutorial showcasing it will be a welcome addition for new players.
 
@@ -268,7 +288,7 @@ Note that the tutorial should NOT include information from the [Setup Guide](htt
 - Tags: video
 - Categories: Outreach/Research
 
-## #15: Monitor/protocol performance data with a specific module enabled
+## #16: Monitor/protocol performance data with a specific module enabled
 
 Terasology's core developers regularly use profiling tools to measure game performance: random lag or inconsistent performance over long periods of time can be a sign of a badly optimized system, and memory usage constantly going up over time can only mean that a memory leak's managed to sneak in. Your task is to test the performance of a complex module using a Java profiler.
 
@@ -285,7 +305,7 @@ Terasology's core developers regularly use profiling tools to measure game perfo
 - Tags: java, profiling
 - Categories: Quality Assurance
 
-## #16: Add dimensions to view distance naming
+## #17: Add dimensions to view distance naming
 
 Terasology's Video Settings menu includes a view distance level setting. The separate view levels are currently described in relative terms ("near", "moderate", "extreme" and so on). They should be change to reflect the number of chunks being loaded in memory (i.e. "Minimal" is changed to "Minimal (5x5x5)").
 
@@ -302,7 +322,7 @@ Terasology's Video Settings menu includes a view distance level setting. The sep
 - Tags: java
 - Categories: Code, User Interface
 
-## #17: Create an overview of plants and farming modules
+## #18: Create an overview of plants and farming modules
 
 The Terasology ecosystem provides a variety of basic modules, including assets and common functionality for plants, plant growth, and farming mechanisms. Your task is to familiarize yourself with the corresponding modules and improve the documentation both
 
@@ -327,7 +347,7 @@ Module documentation (README.md) should include information on how to use them (
 - Tags: documentation, readme
 - Categories: Documentation/Training
 
-## #18: Detect and fix non-internationalized strings
+## #19: Detect and fix non-internationalized strings
 
 All interface strings in Terasology that are shown through the user should be processed through a translation system. Terasology is currently translated into 14 languages, with 3 translations (Arabic, Galician and Turkish) in progress; all interface strings that are shown to the user are processed through a translation system and assigned a specific value based on the game's current language. However, some strings don't use the system yet and are hardcoded to contain English values - your task is to fix that.
 
@@ -346,7 +366,7 @@ All interface strings in Terasology that are shown through the user should be pr
 - Tags: i18, java, translation
 - Categories: Code, Quality Assurance, User Interface
 
-## #19: Add support for equipment pieces with AlterationEffects
+## #20: Add support for equipment pieces with AlterationEffects
 
 Terasology's Equipment module (https://github.com/Terasology/Equipment) implement a basic equipment system and a character screen, along with 6 tiers of equipment - an essential component to any roleplaying gamemode.
 
