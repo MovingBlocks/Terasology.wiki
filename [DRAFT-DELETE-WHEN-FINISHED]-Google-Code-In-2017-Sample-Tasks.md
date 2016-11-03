@@ -404,10 +404,26 @@ While Terasology has a large unit test suite spanning over 350 tests with most o
 - Tags: java, qa, testing, unit test
 - Categories: Code, Quality Assurance
 
----
----
+## #22: Research AI for Crowds
+
+With the [DynamicCities]() module from one of our GSOC students the world of Terasolgy becomes more interesting for adventurers. However, buildings alone don't create a believable city atmosphere. 
+Your task is to investigate models and techniques for AI for crowds, i.e., large groups of entities such as the population of a city. The goal is to be able to simulate the behavior of all inhabitants to a reasonable degree, avoiding static entities (the shop keep that's always standing in front of his house).
+
+### Definition of 'Done'
+
+- A collection of resources (e.g., scientific papers, books, blog posts, similar FOSS projects, etc.) is prepared.
+- A short guideline or wrap-up of the research result is provided, e.g., as blog or forum post.
+
+### Where to start?
+
+- [Google Scholar](scholar.google.com) is a good entry point to search for scientific papers
+- think of other games simulating population behavior, like Assassin's Creed or Sim City, and look out for blog posts
+- there are also plenty of talks on AI topics on YouTube
+
 ---
 
+- Tags: AI, simulation, research, models
+- Categories: Outreach/Research
 ## #Number: Name
 
 Words words
