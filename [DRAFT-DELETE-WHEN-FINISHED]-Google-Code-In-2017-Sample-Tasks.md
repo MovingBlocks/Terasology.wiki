@@ -404,26 +404,47 @@ While Terasology has a large unit test suite spanning over 350 tests with most o
 - Tags: java, qa, testing, unit test
 - Categories: Code, Quality Assurance
 
-## #22: Research AI for Crowds
+## #22: Research AI crowd simulation
 
-With the [DynamicCities]() module from one of our GSOC students the world of Terasolgy becomes more interesting for adventurers. However, buildings alone don't create a believable city atmosphere. 
-Your task is to investigate models and techniques for AI for crowds, i.e., large groups of entities such as the population of a city. The goal is to be able to simulate the behavior of all inhabitants to a reasonable degree, avoiding static entities (the shop keep that's always standing in front of his house).
+With the [DynamicCities](https://github.com/Terasology/DynamicCities) module created by one of our Google Summer Of Code students the world of Terasolgy becomes more interesting for adventurers. However, buildings alone don't create a believable city atmosphere.
+
+Your task is to investigate models and techniques for AI for crowds - i.e., large groups of entities such as the population of a city. The goal is to be able to simulate the behavior of all inhabitants to a reasonable degree, avoiding static entities (the one shopkeeper NPC that's always standing in front of his house).
 
 ### Definition of 'Done'
 
-- A collection of resources (e.g., scientific papers, books, blog posts, similar FOSS projects, etc.) is prepared.
-- A short guideline or wrap-up of the research result is provided, e.g., as blog or forum post.
+- A collection of resources (scientific papers, books, blog posts, similar FOSS projects, etc.) is prepared.
+- A short wrap-up of the research result is provided, e.g., as blog or forum post.
 
 ### Where to start?
 
-- [Google Scholar](scholar.google.com) is a good entry point to search for scientific papers
-- think of other games simulating population behavior, like Assassin's Creed or Sim City, and look out for blog posts
-- there are also plenty of talks on AI topics on YouTube
+- [Google Scholar](scholar.google.com) is a good entry point to search for scientific papers.
+- Think of other games simulating population behavior, such as Assassin's Creed or Sim City, and look out for blog posts by the developers of the game in question.
+- Plenty of talks on AI topics can be found on YouTube.
 
 ---
 
-- Tags: AI, simulation, research, models
+- Tags: ai, modeling, research, simulation
 - Categories: Outreach/Research
+
+## #23: Research Java AWT whitelist 
+
+Terasology's currently uses the [Abstract Window Toolkit (AWT)](https://en.wikipedia.org/wiki/Abstract_Window_Toolkit) to render 2D graphics, read image data, write screenshots in different file formats and handle copy&pasting. As such, the entire `java.awt` package is whitelisted so that it can be used by external modules. However, sneaky things could exist in there that could be a security risk for the module sandbox and most of it is most likely unused. A report on the package's security and usage will help us determine how to handle its' inclusion in the API whitelist.
+
+### Definition of 'Done'
+
+- A short text report (as a blog or forum post) is submitted, containing the following:
+  - A list of potentially unsafe classes in the `java.awt` package (anything that allows file or socket access and could potentially be used for), if any exist.
+  - A list of `java.awt` classes used by the following popular modules: [JoshariasSurvival](https://github.com/Terasology/JoshariasSurvival), [LightAndShadow](https://github.com/Terasology/LightAndShadow), [GooeysQuests](https://github.com/Terasology/GooeysQuests), [MedievalCities](https://github.com/Terasology/MedievalCities). 
+
+### Where to start?
+
+- Check out [PR #2494](https://github.com/MovingBlocks/Terasology/pull/2494) for some high-level discussion of AWT usage in the game.
+- The easiest way to obtain a list of classes used by the modules is to simply remove `java.awt` from the [external API whitelist](https://github.com/SoniEx2/Terasology/blob/develop/engine/src/main/java/org/terasology/engine/module/ExternalApiWhitelist.java). The game will most likely crash with a `ClassNotFound` error - re-add the mentioned class to the whitelist (to the CLASSES list instead of the PACKAGES list), rinse and repeat. until the game works fine.
+
+---
+---
+---
+
 ## #Number: Name
 
 Words words
