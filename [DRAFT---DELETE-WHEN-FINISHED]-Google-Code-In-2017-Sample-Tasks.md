@@ -214,7 +214,7 @@ Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written 
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Gooey's GitHub repository (https://github.com/MovingBlocks/Gooey/) containing implementations for one or more feature requests from the issue tracker. Your own script ideas are fine, too!
+- A pull request is submitted to [Gooey's GitHub repository](https://github.com/MovingBlocks/Gooey/) containing implementations for one or more feature requests from the issue tracker. Your own script ideas are fine, too!
 
 ### Where to start?
 
