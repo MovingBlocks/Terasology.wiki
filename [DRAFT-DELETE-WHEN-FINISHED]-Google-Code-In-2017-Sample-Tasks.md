@@ -386,6 +386,24 @@ Currently equipment items only confer changes to (physical) attack, (physical) d
 - Tags: design, java
 - Categories: Code
 
+## #21: Improve the unit test suite of the Terasology Launcher
+
+While Terasology has a large unit test suite spanning over 350 tests with most of the core systems covered, the Terasology Launcher's could use some enhancements in that area: it currently contains a [single test class](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/test/java/org/terasology/launcher/util/TestLanguages.java) related to localization settings. Adding additional tests will help us detect bugs before they sneak in to the master branch and potentially fix existing issues.
+
+### Definition of 'Done'
+
+- A pull request is submitted to the [Terasology Launcher repository](https://github.com/MovingBlocks/TerasologyLauncher) with one or more unit test class that contains around ~5-10 test methods.
+
+### Where to start?
+
+- To get started with unit testing, check out the [Unit Testing](https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing) tutorial - while it's Terasology-specific most of it also applies to the launcher.
+- Some good systems to test include [`TerasologyGameVersions`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/game/TerasologyGameVersions.java), [`BaseLauncherSettings`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/settings/BaseLauncherSettings.java) and [`DirectoryUtils`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/util/DirectoryUtils.java) - they are conceptually simple but fairly extensive, so testing suits for these can easily meet the test method requirement!
+
+---
+
+- Tags: java, qa, testing, unit test
+- Categories: Code, Quality Assurance
+
 ---
 ---
 ---
