@@ -245,6 +245,29 @@ Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-
 - Tags: html, css
 - Categories: Outreach/Research
 
+## #14: Record an end user tutorial for TerasologyLauncher
+
+The Terasology Launcher (https://github.com/MovingBlocks/TerasologyLauncher) is the official launcher for Terasology, providing an easy way to install and manage different game versions and build types. As the launcher was specifically designed as a user-friendly method of installing the game, a short video tutorial showcasing it will be a welcome addition for new players.
+
+### Definition of 'Done'
+
+A single tutorial video (~7-10 minutes) is created, containing a tutorial showcasing the following:
+- The first launcher start-up (selecting the game save directory, downloading and launching the game etc.)
+- An overview of the launcher's interface
+- A description for each of the launcher's advanced settings
+
+Note that the tutorial should NOT include information from the [Setup Guide](https://github.com/MovingBlocks/TerasologyLauncher/wiki/Setup-Guide), as it's intended for developers and contributors as opposed to end users.
+
+### Where to start?
+
+- The first launcher startup can be based on the [Getting Started](https://github.com/MovingBlocks/TerasologyLauncher/wiki/Getting-Started) wiki guide. 
+- Contact us on IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you're not sure what some of the advanced settings such as Java memory limits are for.
+
+---
+
+- Tags: video
+- Categories: Outreach/Research
+
 ## #Number: Name
 
 Words
