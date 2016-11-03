@@ -442,6 +442,11 @@ Terasology's currently uses the [Abstract Window Toolkit (AWT)](https://en.wikip
 - Check out [PR #2494](https://github.com/MovingBlocks/Terasology/pull/2494) for some high-level discussion of AWT usage in the game.
 - The easiest way to obtain a list of classes used by the modules is to simply remove `java.awt` from the [external API whitelist](https://github.com/SoniEx2/Terasology/blob/develop/engine/src/main/java/org/terasology/engine/module/ExternalApiWhitelist.java). The game will most likely crash with a `ClassNotFound` error - re-add the mentioned class to the whitelist (to the CLASSES list instead of the PACKAGES list), rinse and repeat. until the game works fine.
 
+---
+
+- Tags: awt, java, security
+- Categories: Outreach/Research
+
 ## #24: Improve module metadata files
 
 In Terasology's module system, each module contains a `module.txt` file in JSON format containing additional information (metadata) - the module's author(s), its current version and dependencies. In addition to this, every module should have a short description in its `module.txt` giving a hint regarding its purpose. This description is shown in-game in the module selection screen.
