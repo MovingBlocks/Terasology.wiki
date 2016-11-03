@@ -153,7 +153,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 
 ---
 
-- Tags: java, testing, unit test
+- Tags: java, qa, testing, unit test
 - Categories: Quality Assurance, User Interface
 
 ## #9: Audit Terasology's user interface on smaller resolutions
@@ -170,8 +170,26 @@ Navigating some of the game's menus can be tricky on devices with smaller screen
 
 ---
 
-- Tags: testing
+- Tags: qa, testing
 - Categories: Quality Assurance, User Interface
+
+## #10: Create a README for the Rails module
+
+Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that adds rail blocks and different types of minecarts to the game and has been fairly recently updated to include railroad-related physics. The module is currently missing a README containing a list of its' features - your task is to fix that.
+
+### Definition of 'Done'
+
+- A pull request is submitted to Rails' repository containing a README with details about the mod's various features.
+
+### Where to start?
+
+- A short overview of the module, along with development videos, can be found at http://forum.terasology.org/threads/rails.1044/.
+- https://github.com/Terasology/Pathfinding is an example of a module with a great README file, though yours doesn't have to be as extensive - around 2-3 "pages" of text will do!
+
+---
+
+- Tags: documentation, writing
+- Categories: Documentation/Training
 
 ## #Number: Name
 
