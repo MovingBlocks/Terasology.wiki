@@ -184,7 +184,7 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 ### Where to start?
 
 - A short overview of the module, along with development videos, can be found at http://forum.terasology.org/threads/rails.1044/.
-- https://github.com/Terasology/Pathfinding is an example of a module with a great README file, though yours doesn't have to be as extensive - around 2-3 "pages" of text will do!
+- https://github.com/Terasology/Pathfinding and https://github.com/Terasology/SubstanceMatters are some examples of modules with great README files.
 
 ---
 
@@ -285,7 +285,7 @@ Terasology's core developers regularly use profiling tools to measure game perfo
 - Tags: java, profiling
 - Categories: Quality Assurance
 
-## #16: Add dimensions to view distance naming and enhance further
+## #16: Add dimensions to view distance naming
 
 Terasology's Video Settings menu includes a view distance level setting. The separate view levels are currently described in relative terms ("near", "moderate", "extreme" and so on). They should be change to reflect the number of chunks being loaded in memory (i.e. "Minimal" is changed to "Minimal (5x5x5)").
 
@@ -301,6 +301,31 @@ Terasology's Video Settings menu includes a view distance level setting. The sep
 
 - Tags: java
 - Categories: Code, User Interface
+
+## #17: Create an overview of plants and farming modules
+
+The Terasology ecosystem provides a variety of basic modules, including assets and common functionality for plants, plant growth, and farming mechanisms. Your task is to familiarize yourself with the corresponding modules and improve the documentation both
+
+- for the modules itself, and
+- for the way they interact with each other and how they can be reused.
+
+Module documentation (README.md) should include information on how to use them (technical documentation, e.g. code examples) as well as on what they offer gameplay-wise (user documentation, e.g. screenshots).
+
+### Definition of 'Done'
+
+- A README.md file is added for [GrowingFlora](https://github.com/Terasology/GrowingFlora).
+- The README of [PlantPack](https://github.com/Terasology/PlantPack) is improved and expanded..
+- The README of [SimpleFarming](https://github.com/Terasology/SimpleFarming) is improved and expanded.
+
+### Where to start?
+
+- https://github.com/Terasology/Pathfinding and https://github.com/Terasology/SubstanceMatters are some examples of modules with great README files.
+- [JoshariasSurvival](https://github.com/Terasology/JoshariasSurvival) uses PlantPack and SimpleFarming in a game play mode and can be used as a reference for the developer-oriented guides.
+
+---
+
+- Tags: documentation, readme
+- Categories: Documentation/Training
 
 ## #Number: Name
 
