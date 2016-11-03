@@ -9,7 +9,7 @@ To get started with coding for Terasology you'll need to have the game's engine 
 
 ### Where to Start?
 
-- Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace, create a fork of Terasology's engine repository, clone it to your local workspace and run the game from source.
+- Following the instructions in the [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) tutorial, create a fork of Terasology's [engine repository](http://github.com/MovingBlocks/Terasology), clone it to your local workspace and run the game from source.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
 ---
@@ -24,12 +24,12 @@ Terasology's entity system allows developers and modders to easily add new block
 
 ### Definition of 'Done'
 
-- A pull request containing a new decorative block (`.png` and `.block` files) is submitted to the https://github.com/Terasology/Sample repository.
+- A pull request containing a new decorative block (`.png` and `.block` files) is submitted to the [Sample module's repository](https://github.com/Terasology/Sample).
 - A screenshot is submitted of your name being spelled out in-world, using the block to build each letter.
 
 ### Where to start?
 
-- Following the instructions in https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules#fetch-an-existing-module, fetch the Sample module to your local environment. Add a new block to the module using the guide in https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block (the name and texture are up to you), then submit the required deliverables!
+- Following the instructions in [the module development guide](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules#fetch-an-existing-module), fetch the Sample module to your local environment. Add a new block to the module using the [Add a New Block tutorial](https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block) (the name and texture are up to you), then submit the required deliverables!
   - Use the `giveBlock` console command to obtain the block in-game.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
@@ -45,7 +45,7 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 
 ### Definition of 'Done'
 
-- A pull request is submitted to Terasology's engine repository, containing:
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology), containing:
   - A new NUI widget, `UIScrollingText`. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown.
   - A new NUI screen, with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, potentially with links removed). It should be accessed using a new button added to the main menu.
 
@@ -64,13 +64,13 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 
 ### Definition of 'Done'
 
-- A pull request containing one or more assets described in https://github.com/MovingBlocks/Terasology/issues/2575 is submitted to the https://github.com/Terasology/LightAndShadowResources/ repository.
+- A pull request containing one or more assets described in [issue #2575 in Terasology's issue tracker](https://github.com/MovingBlocks/Terasology/issues/2575) is submitted to the [Light & Shadow resource repository](https://github.com/Terasology/LightAndShadowResources/).
 
 ### Where to start?
 
 - Most of the assets have concept art available as a reference (ask us on IRC!)
 - 2D assets can be created in any image editor of your choosing.
-- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple
+- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple.
 
 ---
 
@@ -94,7 +94,7 @@ A single tutorial video (~10-15 minutes) or a playlist of several _really_ short
 
 ### Where to start?
 
-- Most of the information the tutorial should cover can be found in the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) tutorial and associated wiki articles.
+- Most of the information the tutorial should cover can be found in the [Development Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) tutorial and associated wiki articles.
 - [OBS Studio](https://obsproject.com/) is a great (open-source!) video recording program, but feel free to use whatever software suits you best!
 
 ---
@@ -131,7 +131,7 @@ Terasology's giveBlock and giveItem console commands grant players a stack of a 
 
 ### Where to start?
 
-- Check out https://github.com/MovingBlocks/Terasology/wiki/Developing-Commands for an introduction to developing console commands!
+- Check out the [Developing Commands tutorial](https://github.com/MovingBlocks/Terasology/wiki/Developing-Commands) for an introduction to developing console commands!
 
 ---
 
@@ -149,7 +149,7 @@ Terasology's NUI interface framework includes layouts - a container for several 
 ### Where to start?
 
 - The source code for NUI layouts is located in the [rendering.nui.layouts](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/java/org/terasology/rendering/nui/layouts) package - you'll want to familiarize yourself with it (or even try to create an interface screen using it) before starting.
-- To get started with devveloping NUI interfaces and unit testing, check out https://github.com/Terasology/TutorialNui/wiki/Quick-Start and https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing respectively.
+- To get started with devveloping NUI interfaces and unit testing, check out the [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) and [Unit Testing](https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing) tutorials respectively.
 
 ---
 
@@ -183,8 +183,8 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 
 ### Where to start?
 
-- A short overview of the module, along with development videos, can be found at http://forum.terasology.org/threads/rails.1044/.
-- https://github.com/Terasology/Pathfinding and https://github.com/Terasology/SubstanceMatters are some examples of modules with great README files.
+- A short overview of the module, along with development videos, can be found at the [Rails forum thread](http://forum.terasology.org/threads/rails.1044/).
+- The [Pathfinding](https://github.com/Terasology/Pathfinding) and [SubstanceMatters](https://github.com/Terasology/SubstanceMatters) modules are some examples of modules with great README files.
 
 ---
 
@@ -201,7 +201,7 @@ SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of T
 
 ### Where to start?
 
-- The current module development tutorial that can be used as a reference is https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules.
+- The current module development tutorial that can be used as a reference is [Developing Modules](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules).
 
 ---
 
@@ -234,7 +234,7 @@ Terasology's splash site (http://terasology.org/#development) is a GitHub Pages-
 
 ### Definition of 'Done'
 
-- A pull request is submitted to the website's repository (https://github.com/MovingBlocks/movingblocks.github.com) containing the changes described above.
+- A pull request is submitted to [the website's repository](https://github.com/MovingBlocks/movingblocks.github.com) containing the changes described above.
 
 ### Where to start?
 
