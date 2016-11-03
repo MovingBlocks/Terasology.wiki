@@ -1,16 +1,16 @@
 ## #1: Set up a local workspace and run Terasology from source
 
-To get started with coding for Terasology you'll need to have the game's engine repository up and running in a local workspace. This is a fairly easy task to start off with an integral prerequisite for some of the more challenging ones!
+To get started with coding for Terasology you'll need to have the game's engine repository up and running in a local workspace. This is a fairly easy task to start off with, and an integral prerequisite for some of the more challenging ones!
 
 ### Definition of 'Done'
 
-- A screenshot is submitted of your favourite IDE (or text editor) displaying Terasology's source code.
+- A screenshot of your favourite IDE or text editor displaying Terasology's source code is submitted.
 - A second screenshot is submitted, displaying the game running from source.
 
 ### Where to Start?
 
-- Following the instructions in the [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) tutorial, create a fork of Terasology's [engine repository](http://github.com/MovingBlocks/Terasology), clone it to your local workspace and run the game from source.
-- Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
+- Following the instructions in the [Preparing an Engine Workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace) tutorial, create a fork of Terasology's [engine repository](http://github.com/MovingBlocks/Terasology), clone it to your local workspace and run the game from source. That's it!
+- Contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
 ---
 
@@ -25,12 +25,12 @@ Terasology's entity system allows developers and modders to easily add new block
 ### Definition of 'Done'
 
 - A pull request containing a new decorative block (`.png` and `.block` files) is submitted to the [Sample module's repository](https://github.com/Terasology/Sample).
-- A screenshot is submitted of your name being spelled out in-world, using the block to build each letter.
+- A screenshot is submitted of your name (or nickname) being spelled out in a game world, using the block you've created to build each letter.
 
 ### Where to start?
 
 - Following the instructions in [the module development guide](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules#fetch-an-existing-module), fetch the Sample module to your local environment. Add a new block to the module using the [Add a New Block tutorial](https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block) (the name and texture are up to you), then submit the required deliverables!
-  - Use the `giveBlock` console command to obtain the block in-game.
+  - Use the `giveBlock` console command to obtain the block in-game for testing purposes.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
 ---
@@ -41,16 +41,16 @@ Terasology's entity system allows developers and modders to easily add new block
 
 ## #3: Develop a simple interface screen
 
-Working with Terasology's user interface requires knowledge of NUI - a framework used to create in-game interfaces, also known as screens. This task will walk you through the basics of creating and testing NUI screens and will be a nice introduction to the more complicated User Interface tasks.
+Working with Terasology's user interface requires knowledge of NUI - a framework used to create in-game interfaces, also known as _screens_. This task will walk you through the basics of creating and testing NUI screens and will be a nice introduction to the more complicated User Interface tasks.
 
 ### Definition of 'Done'
 
 - A pull request containing a new interface screen, created using the [NUI Quick Start Tutorial](https://github.com/Terasology/TutorialNui/wiki/Quick-Start), is submitted to the [Sample module's repository](https://github.com/Terasology/Sample).
-- The `infoArea` should contain information from an in-game system of your choice. If you can't think of any, a static piece of text - like an interesting or inspiring quote - is fine too!
+  - Modify `infoArea` to contain information from an in-game system of your choice. A static piece of text - like an interesting or inspiring quote - is fine too!
 
 ### Where to start?
 
-- Following the instructions in the tutorial linked above, a new interface screen (including a *.ui definition file and the code-behind class).
+- Following the instructions in the NUI quick start tutorial linked above, create a new interface screen (including a `*.ui` definition file and a code-behind class), then submit the pull request.
 - Don't forget to contact us via the [Support Forum](http://forum.terasology.org/forum/support.20/) or IRC (#terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology)) if you encounter any issues.
 
 ---
@@ -65,9 +65,10 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 
 ### Definition of 'Done'
 
-- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology), containing:
-  - A new NUI widget, `UIScrollingText`. It is designed to load a large text string (too high to fit on a single screen) and scroll from the bottom of the screen to the top until the entire string is shown.
-  - A new NUI screen, with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, potentially with links removed). It should be accessed using a new button added to the main menu.
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology), containing the following:
+  - A new NUI widget, `UIScrollingText`. It should load a large text string (too large to fit on a single screen), display a portion of it and scroll from the bottom of the screen to the top until the entire string is shown.
+  - A new NUI screen with a `UIScrollingText` containing a modified version of Credits.md (intro paragraph removed, has each contributor / icon / library on a separate line, links removed as unnecessary).
+  - A button in the main menu that accesses the NUI screen.
 
 ### Where to start?
 
@@ -80,7 +81,7 @@ Terasology has a fairly lengthy [Credits file](https://github.com/MovingBlocks/T
 
 ## #5: Implement art assets for Light & Shadow
 
-Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode that has red and black chess pieces waging war against each other in a quirky, Alice in Wonderland-inspired setting, with the player being an independent swashbuckling chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
+Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode that has chess pieces waging war in an Alice in Wonderland-inspired setting, with the player being an independent chesspiece that can choose to join one of the factions or operate independently. Bringing the L&S word to life requires a large number of assets, from 3D models for chesspiece NPCs to interior decorations and custom cardsy trees.
 
 ### Definition of 'Done'
 
@@ -88,9 +89,9 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 
 ### Where to start?
 
-- Most of the assets have concept art available as a reference (ask us on IRC - #terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology))
+- Most of the assets have concept art available that can be used as a reference (ask us on IRC - #terasology on [freenode](http://webchat.freenode.net/?channels=%23terasology))
 - 2D assets can be created in any image editor of your choosing.
-- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple.
+- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required - in fact, the models should be fairly simple in terms of polygon counts.
 
 ---
 
@@ -99,23 +100,23 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 
 ## #6: Create a video tutorial for setting up the game environment 
 
-While setting up the game from source is fairly easy due to the gradle build system handling most of the boring and complicated parts, it can be a little overwhelming for new contributors. A modder, texture artist, playtesting enthusiast, or other individual who hasn't done much - if any - coding before might get a lot out of seeing a basic video that covers installing the game from source and making some basic changes.
+While setting up Terasology from source is fairly easy due to the gradle build system handling most of the boring and complicated parts, it can be a little overwhelming for new contributors. A modder, texture artist, playtesting enthusiast, or other individual who hasn't done much - if any - coding before might get a lot out of seeing a basic video that covers installing the game from source and making some basic changes.
 
 ### Definition of 'Done'
 
-A single tutorial video (~10-15 minutes) or a playlist of several _really_ short videos (~1 minute) is created, containing a tutorial showcasing the following:
+A single tutorial video (~10-15 minutes) or a playlist of several short videos (~1 minute each) is recorded and submitted, containing a tutorial showcasing the following:
 - Creating a GitHub account and forking the project.
-- Cloning the game to your desktop from the fork, either using `git clone` (a console command) or git client (GitHub Desktop, TortoiseGit etc.)
+- Cloning the game to your desktop from the fork using `git clone`.
 - [Configuring a remote for the fork.](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
-- Fetching several custom modules or create a new one.
-- Running the `gradlew idea` task and launch the game using IntelliJ IDEA.
+- Fetching several custom modules or creating a new one.
+- Running the `gradlew idea` task and launching the game using IntelliJ IDEA.
 - Running the game via command line and IntelliJ.
-- Making a simple change to the engine code and pushing it to the GitHub fork, then creating a pull request.
+- Making a simple change to the engine code and pushing it to the GitHub fork, then creating a pull request with the changes.
 
 ### Where to start?
 
 - Most of the information the tutorial should cover can be found in the [Development Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) tutorial and associated wiki articles.
-- [OBS Studio](https://obsproject.com/) is a great (open-source!) video recording program, but feel free to use whatever software suits you best!
+- [OBS Studio](https://obsproject.com/) is a great (and open-source!) video recording program, but feel free to use whatever software suits you best!
 
 ---
 
