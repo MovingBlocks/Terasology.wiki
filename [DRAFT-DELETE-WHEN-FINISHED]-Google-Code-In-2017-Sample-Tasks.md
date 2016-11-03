@@ -333,7 +333,7 @@ All interface strings in Terasology that are shown through the user should be pr
 
 ### Definition of 'Done'
 
-- A pull request is submitted [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) that makes **two or more** previously hardcoded strings internationalizable, processing them through a translation system and adding their values to language files.
+- A pull request is submitted to [Terasology's engine repository](http://github.com/MovingBlocks/Terasology) that makes **two or more** previously hardcoded strings internationalizable, processing them through a translation system and adding their values to language files.
   - You can also translate the strings to non-English languages (if you know any), but this is entirely optional.
 
 ### Where to start?
