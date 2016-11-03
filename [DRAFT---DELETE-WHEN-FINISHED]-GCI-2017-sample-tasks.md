@@ -70,7 +70,7 @@ Light & Shadow (L&S) is one of Terasology's major gameplay modules - a gamemode 
 
 - Most of the assets have concept art available as a reference (ask us on IRC!)
 - 2D assets can be created in any image editor of your choosing.
-- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple 🙂
+- Terasology currently supports .md5 or Wavefront .obj models - a Blender importer is also available. To familiarize yourself with 3D modeling, check out an online tutorial such as https://cgcookie.com/flow/introduction-to-blender/. No fancy lighting or shading is required as the models should be fairly simple
 
 ---
 
@@ -154,6 +154,23 @@ Terasology's NUI interface framework includes layouts - a container for several 
 ---
 
 - Tags: java, testing, unit test
+- Categories: Quality Assurance, User Interface
+
+## #9: Audit Terasology's user interface on smaller resolutions
+
+Navigating some of the game's menus can be tricky on devices with smaller screens/resolutions due to sizing issues. For instance, in the "Create Game" screen the world generator type cannot be properly selected on lower resolutions as the respective interface element reaches beyond the bottom of the screen. A report of odd behaviour on lower resolutions would help us detect and fix these issues.
+
+### Definition of 'Done'
+
+- An issue is submitted to [Terasology's bug tracker](https://github.com/MovingBlocks/Terasology/issues) with screenshots of **three or more** screens that have issues on a small resolution (1024x768).
+
+### Where to start?
+
+- A full list of Terasology's interface screens can be found [here](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/resources/assets/ui).
+
+---
+
+- Tags: testing
 - Categories: Quality Assurance, User Interface
 
 ## #Number: Name
