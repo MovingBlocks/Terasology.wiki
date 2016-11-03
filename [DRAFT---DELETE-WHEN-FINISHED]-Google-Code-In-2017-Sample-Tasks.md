@@ -191,6 +191,23 @@ Terasology's Rails module (https://github.com/Terasology/Rails) is a mod that ad
 - Tags: documentation, writing
 - Categories: Documentation/Training
 
+## #11: Fix outdated information in the SnakeTournament tutorial
+
+SnakeTournament (https://github.com/Terasology/SnakeTournament/wiki) is one of Terasology's earlier module development tutorials, simulating the classic [Snake](https://en.wikipedia.org/wiki/Snake_(video_game)) game where two opponents controlling rectangular snakes attempt to crash each other into a wall. Since the tutorial is just over 2 years old, some of the API calls and methods described in the wiki articles may be outdated and need to be replaced.
+
+### Definition of 'Done'
+
+- The SnakeTournament's wiki article is updated so that the code matches the 1.0 API. Any missing/broken links or invalid Markdown are also fixed or removed.
+
+### Where to start?
+
+- The current module development tutorial that can be used as a reference is https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules.
+
+---
+
+- Tags: documentation, wiki
+- Categories: Documentation/Training
+
 ## #Number: Name
 
 Words
