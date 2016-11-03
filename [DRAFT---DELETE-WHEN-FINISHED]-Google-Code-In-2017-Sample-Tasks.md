@@ -222,7 +222,7 @@ Gooey is a friendly IRC bot for #terasology on freenode.net. The bot is written 
 
 ---
 
-- Tags: coffeescript, irc
+- Tags: coffeescript, irc, scripting
 - Categories: Outreach/Research
 
 ## #13: Improve vertical alignment in Terasology's splash site
@@ -267,6 +267,23 @@ Note that the tutorial should NOT include information from the [Setup Guide](htt
 
 - Tags: video
 - Categories: Outreach/Research
+
+## #15: Monitor/protocol performance data with a specific module enabled
+
+Terasology's core developers regularly use profiling tools to measure game performance: random lag or inconsistent performance over long periods of time can be a sign of a badly optimized system, and memory usage constantly going up over time can only mean that a memory leak's managed to sneak in. Your task is to test the performance of a complex module using a Java profiler.
+
+### Definition of 'Done'
+
+- A profiler report of the game running for 1-2 hours with a specific module enabled. It should ideally be a performance-intensive module doing constant processing (e.g. [DynamicCities](https://github.com/Terasology/DynamicCities)), and no other modules should be enabled.
+
+### Where to start?
+
+- Our favourite tool for measuring game performance is [YourKit Java profiler](https://yourkit.com/java/profiler/features/). Ask on IRC for a free FOSS license!
+
+---
+
+- Tags: java, profiling
+- Categories: Quality Assurance
 
 ## #Number: Name
 
