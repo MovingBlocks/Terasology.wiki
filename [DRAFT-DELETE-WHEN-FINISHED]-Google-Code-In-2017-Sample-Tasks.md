@@ -397,7 +397,7 @@ While Terasology has a large unit test suite spanning over 350 tests with most o
 ### Where to start?
 
 - To get started with unit testing, check out the [Unit Testing](https://github.com/MovingBlocks/Terasology/wiki/Unit-Testing) tutorial - while it's Terasology-specific most of it also applies to the launcher.
-- Some good systems to test include [`TerasologyGameVersions`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/game/TerasologyGameVersions.java), [`BaseLauncherSettings`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/settings/BaseLauncherSettings.java) and [`DirectoryUtils`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/util/DirectoryUtils.java) - they are conceptually simple but fairly extensive, so testing suits for these can easily meet the test method requirement!
+- Some good systems to test include [`TerasologyGameVersions`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/game/TerasologyGameVersions.java), [`BaseLauncherSettings`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/settings/BaseLauncherSettings.java) and [`DirectoryUtils`](https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/src/main/java/org/terasology/launcher/util/DirectoryUtils.java) - they are conceptually simple but fairly extensive, so testing suites for these can easily meet the test method requirement!
 
 ---
 
