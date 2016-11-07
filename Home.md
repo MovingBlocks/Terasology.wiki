@@ -1,13 +1,10 @@
-*Note: As of October 2016 the wiki is being overhauled, so please pardon the mess and broken links for a bit!*
+Welcome to the Terasology Wiki!
 
-Welcome to the Terasology Dev Wiki!
-
-This is used for those interested in participating in development on the project. It doesn't cover game content although we'll eventually link to places that do.
+This is a wiki for those interested in contributing to the development of the project. It doesn't cover game content, although we'll eventually link to places that do.
 
 Use the sidebar to arrive at the most central topics this wiki covers.
 
 See [[What is Terasology]] for some more background information.
-
 
 ## Contributing
 
@@ -17,9 +14,7 @@ There is a [[Quick Start | Dev Setup]] for those already familiar with developme
 
 We also apply for [[GSOC]] every year - [Google Summer of Code](https://developers.google.com/open-source/gsoc). So if you're a student and it is that time of the year maybe check it out!
 
-
 ## Architecture
-
 
 These pages offer more advanced insight into how specific features of the game are architected and why.
 
@@ -28,7 +23,6 @@ These pages offer more advanced insight into how specific features of the game a
 * [[Block Shapes In Blender]] - more on shapes.
 * [[Entity System Architecture]] - describes the structure and usage of the entity system.
 * [[Events and Systems]] - describes how new game logic can be hooked in 
-
 
 ## Communication
 
