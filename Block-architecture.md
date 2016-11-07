@@ -1,1 +1,0 @@
-_Note: This page has been moved to https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes. All references to the older page will be removed ASAP._
