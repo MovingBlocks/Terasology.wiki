@@ -13,9 +13,12 @@
   - Art
   - Code
     - Architecture
+      - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
+      - [[Shape Architecture]]
+      - [[Block Shapes in Blender]]
       - [[Entity System Architecture]]
-      - [[Events and Systems]]
       - [[Events]]
+      - [[Events and Systems]]
     - Conventions
       - [[JavaDoc]]
       - [[Unit Testing]]
