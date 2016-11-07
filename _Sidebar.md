@@ -30,5 +30,3 @@
     - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
     - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
     - [NUI](https://github.com/Terasology/TutorialNui)
-
-**Note:** Wiki overhaul in progress October 2016.
