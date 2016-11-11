@@ -1,18 +1,19 @@
+### Player Guides
   - **[[Home]]**
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Common Issues]]
-  - [[Using IRC]]
 
-### Developer / Modder Introduction
+### Developer/Modder Introduction
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
   - [[Develop Modules|Developing-Modules]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
+  - [[Use IRC|Using-Irc]]
 
-### Guides
+### Developer/Modder Guides
   - Art
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Collada Models]]
