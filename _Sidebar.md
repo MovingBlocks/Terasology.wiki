@@ -1,18 +1,22 @@
-[[Home]]
+  - **[[Home]]**
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Common Issues]]
+  - [[Using IRC]]
 
-Developer / Modder Introduction
+### Developer / Modder Introduction
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
   - [[Develop Modules|Developing-Modules]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
 
-Guides
+### Guides
   - Art
+    - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
+    - [[Collada Models]]
+    - [[Textures]]
   - Code
     - Architecture
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
@@ -31,8 +35,9 @@ Guides
     - [[Modding API]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
+    - [[Weblate Setup]]
 
-Tutorial Modules
+### Tutorial Modules
   - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
   - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
   - [NUI](https://github.com/Terasology/TutorialNui)
