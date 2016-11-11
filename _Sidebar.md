@@ -1,15 +1,19 @@
-- [[Home]]
+[[Home]]
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Common Issues]]
-- Dev / Modder Intro
+
+Developer / Modder Introduction
+
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
   - [[Develop Modules|Developing-Modules]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
-- Guides
+
+Guides
+
   - Art
   - Code
     - Architecture
@@ -29,7 +33,9 @@
     - [[Modding API]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
-  - Tutorial Modules
-    - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
-    - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
-    - [NUI](https://github.com/Terasology/TutorialNui)
+
+Tutorial Modules
+
+  - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
+  - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
+  - [NUI](https://github.com/Terasology/TutorialNui)
