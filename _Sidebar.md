@@ -5,7 +5,6 @@
   - [[Common Issues]]
 
 Developer / Modder Introduction
-
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
   - [[Develop Modules|Developing-Modules]]
@@ -13,7 +12,6 @@ Developer / Modder Introduction
   - [[Depend on Modules|Module-Dependencies]]
 
 Guides
-
   - Art
   - Code
     - Architecture
@@ -35,7 +33,6 @@ Guides
     - [[Translation Guide|Translation-Guide]]
 
 Tutorial Modules
-
   - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
   - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
   - [NUI](https://github.com/Terasology/TutorialNui)
