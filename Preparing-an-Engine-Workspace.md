@@ -52,5 +52,5 @@ Git will be enabled as source control, however going deeper into the details of 
 ## See also
 
 * [[Developing Modules]] - if the engine is the heart of Terasology modules make up everything else. Learn about them here.
-* [[Depend on Modules]] - modules have a dependency system much like Gradle / Maven. Read about that here. 
+* [[Module Dependencies]] - modules have a dependency system much like Gradle / Maven. Read about that here. 
 * [[Dealing with Forks]] - understand how to fork code repositories on GitHub and interact with several at once.
