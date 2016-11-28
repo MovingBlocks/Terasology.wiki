@@ -1,0 +1,81 @@
+# Google Code-In
+
+As with [Google Summer of Code](GSOC) we participate in [Google Code-In](https://developers.google.com/open-source/gci/) when able. We welcome students to help out while learning about open source :-)
+
+GCI groups tasks for students into five categories. Below are some general guidance for what kinds of tasks may be encountered and how they relate to the open source way.
+
+**BIG NOTE**: Terasology is _Alpha level software_ - expect bugs and crashes! Just about any task could potentially be blocked if a bug gets in the way. If you see something that doesn't seem right or makes a task unexpectedly difficult reach out to a mentor or ask on [IRC](Using IRC) to find out if you're on the right track or hitting a problem we may need to check on. Don't fret - ask! :-)
+
+## Coding
+
+Getting into the code itself might seem the most natural way to participate in an open source project, and it is often the most critical. After all, what is open source without _any_ source?
+
+For these tasks you'll likely need a code workspace so you can run the game from source. The [quick start](DevSetup) is a good place to start, and there are several more resources in the wiki's sidebar.
+
+Alternatively to the wiki occasionally newcomers to the code will write about their experiences setting up. Check out for instance [this guide by Nihal Singh](http://nihal111.github.io/2016/11/22/Terasology-Getting-started.html)
+
+## Documentation / Training
+
+Sadly a lot of projects, both open source and proprietary, do not get to spend a sufficient amount of time and effort on documentation and training for users and contributors alike. We have a fair amount of documentation and guides, but definitely need more!
+
+This area is especially important to open source as it is often the first thing you see if you are interested in contributing. Without great documentation and a friendly supporting community it is hard to learn.
+
+Documentation can also be a way to get into code gently - by reading and trying to understand what something does, then documenting it better using Javadoc or small wiki guides. You can easily submit documentation updates as "Pull Requests" on GitHub then clarify any points you are unsure of during the review phase. Wiki pages can be done first as drafts with a mentor or other community member reviewing at your request.
+
+Beyond the game we maintain multiple websites and other services, and occasionally release videos on YouTube. Guides and training in video form can be excellent!
+
+## Outreach / Research
+
+Some projects are able to spread by pure word-of-mouth and/or by simply releasing their software on existing marketplaces. Plenty of others wouldn't be found easily without some significant effort by community members.
+
+Terasology has spent most its time in self-imposed _stealth mode_ as we were heavily focused on the architecture of our engine, finding ways to support content that would set our game apart in some novel fashion.
+
+We have reached a point where the ability to make interesting new content has run far ahead of what actual content we have, and thanks partly to joining GSOC 2016 we are trying to come out of our shell to find new users and contributors.
+
+As part of that process starting to reach out to more contributors and potential players is becoming more important, as is researching what is going on in our ecosystem these days.
+
+### Try something out, report on how it went
+
+One type of task in this area is pretty simple: play the game in some specific and tell us what went well and what could be improved :-)
+
+In addition to reporting back with details you can publish videos showing off large builds, howtos, showcases, or just about anything.
+
+Better yet: find a friend or two and introduce them to the game for a little while in multiplayer, then record their reactions. Or if you set up for coding let us know how that process went, and then talk a friend through the same process to see how they experience it differently.
+
+We rely on user reports to determine what we should work on, in what order. Since we've spent so much time just being developers around other developers we need your help! 
+
+## Quality Assurance
+
+Oh right, testing things! We should totally do that. Anybody? :D
+
+There is an immense amount of testing technology and methodologies out there, and web applications in particular can apply heavily automated testing procedures, driving a browser to follow a script and validate that everything happens as expected.
+
+Video games on the other hand are trickier. The automated tools still work at the code level and unit testing plus code analytics can help keep your code healthy. However outright testing how the game plays is much more difficult and usually a manual process. This is especially the case with all-volunteer open source where we might not have access to expensive tools.
+
+Traditionally we've relied on our developers to check that their own code works in-game, but it is very easy to miss things as the game gets more complicated. Before we do a stable release we usually run through the very beginning of some of our basic content, but do not go very deep. It is time to get more serious about testing!
+
+### Test Plans
+
+A large new field we are aiming to approach in part via GCI is running through manual test plans like how you would manually follow a script on a website, recording results. For web apps you can automate that part, but we have to rely on manual testing for now.
+
+To formalize what we should be testing we need to first write actual test plans - a script you follow exactly inside the running game. For example:
+
+* Run the game via executable
+* Validate that the game appears and that music starts playing
+* Go to the create new game screen and make sure you see `x` `y` and `z` UI elements on the screen
+* Start a game with the default settings
+* Validate that you load into a world and have items `a` `b` and `c` on your toolbar
+* Place the chest from your toolbar on the ground
+* Validate that the chest appears, that you can open it by `e` clicking it, and see that it contains more stuff
+
+The above would make up a single "test case" - a series of them can be grouped into a "test suite" where you might test out several related features in one testing session. A test plan would cover a distinct area, such as the base game. Another test plan could aim to validate a particular series of modules instead of the base game, such as the JoshariasSurvival gameplay template.
+
+An added difficulty is that thing about us being in **Alpha** - even trying to write a single test case may end up getting blocked if a bug gets in the way and breaks forward progress through a tech tree, for instance. In that case you may need to contact your mentor or ask on IRC, and work on other test cases in the meantime.
+
+## User Interface
+
+While UI work could be considered a subset of coding it can call for a subtly different skillset from traditional programming. At the UI level you get into ["User Experience Design" or UX](https://en.wikipedia.org/wiki/User_experience_design), which in a way is to the game as the documentation is to the project: you need to make sure it looks and feels right on the first impression!
+
+We have our own UI framework with the cool extra that you can edit the game's UI from inside the game itself, seeing the UI elements update in real time. We also have a [tutorial for the framework and editor](https://github.com/Terasology/TutorialNui).
+
+What we don't really have is a broad selection of users from different backgrounds that have tried out the game and let us know what part of the UI works well and which parts could use some work. Sometimes making adjustments or even trying out a few different approaches is easy enough where you can try it out and share the experience with a friend or two.
