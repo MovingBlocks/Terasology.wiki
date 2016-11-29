@@ -53,7 +53,7 @@ There exists a module button next to the template dropdown box, this allows for 
 
 _note: this is a preliminary  guide, more information can be found in the wiki_
 
-First get a working [dev enviroment](https://github.com/MovingBlocks/Terasology/wiki/Modding-Guide#running-terasology-from-source) and continue on to creating or downloading a module. 
+First get a working [dev enviroment](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) and continue on to creating or downloading a module. 
 
 
 ___
@@ -101,6 +101,5 @@ The __"isGameplay" : "true",__  Causes this module to show up in the Gameplay te
     
 
      
-
 
 
