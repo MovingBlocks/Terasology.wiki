@@ -15,6 +15,8 @@
 * Simple Manual Provided by University of Bradford:  http://www.brad.ac.uk/elearning/software/paintdotnet/documents/pn_tutorial.pdf
 * Youtube Video Tutorials: http://thefrugalcomputerguy.com/vtPaintDotNet.php
 
+**Adding your Design to the Game:** For a tutorial on how to add your custom block or asset to the game, check out https://github.com/Terasology/TutorialAssetSystem/wiki!
+
 **How to Design a Texture for a Block:**
 - Open up Paint.NET (If you don't see the color windows (bottom-left), press F8)
 
