@@ -14,7 +14,7 @@ For these tasks you'll likely need a code workspace so you can run the game from
 
 Alternatively to the wiki occasionally newcomers to the code will write about their experiences setting up. Check out for instance [this guide by Nihal Singh](http://nihal111.github.io/2016/11/22/Terasology-Getting-started.html)
 
-Recommended tasks to start with for coding are [setting up to run from source](https://codein.withgoogle.com/dashboard/tasks/4787385392955392) and then [create a new block](https://codein.withgoogle.com/dashboard/tasks/5457799186219008) - links specific to GCI 2016.
+Recommended tasks to start with for coding are [setting up to run from source](https://codein.withgoogle.com/tasks/4787385392955392/?sp-organization=5452182442737664) and then [create a new block](https://codein.withgoogle.com/tasks/5457799186219008/?sp-organization=5452182442737664) - links specific to GCI 2016.
 
 ## Documentation / Training
 
