@@ -1,6 +1,6 @@
 ![](http://cdn.makeuseof.com/wp-content/uploads/2013/04/PaintNET-Plugins-Intro.jpg?004f0d)
 
-**Software Name:**Paint.NET
+**Software Name:** Paint.NET
 
 **Category:** Art
 
