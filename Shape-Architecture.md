@@ -80,3 +80,10 @@ Each collider has two properties:
 ## Related Links
 
    * [[Block Shapes In Blender]]
+
+
+
+[and in game](http://i.imgur.com/3YQtp2Q.png)
+[from the fences and funnyblocks modules](http://i.imgur.com/NnHY6Nn.png)
+note: look how you can see through the world, this a is a bug that happens if your verts aren't done correctly. 
+This has been fixed in those shapes, but keep your eyes peeled in new ones!
