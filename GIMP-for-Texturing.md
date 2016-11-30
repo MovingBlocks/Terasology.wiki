@@ -1,9 +1,3 @@
-# **Introduction to Terasology**
-Terasology (started under the name Blockmania) is an open source project started by Benjamin “begla” Glatzel to research procedural terrain generation and efficient rendering techniques in Java using the LWJGL. The engine uses a block-based voxel-like approach as seen in Minecraft. After proving itself as a solid tech demo begla was joined at first by Anton “small-jeeper” Kireev and Rasmus “Cervator” Praestholm and a full-fledged game concept was born.
-
-# **Assets**
-Developing a game is not only about coding and programming, but also about producing different assets which are used all over in the game. Assets such as block textures, voxel models, or sound effects are not directly related to programming, but are still a very important part of the game. We encourage the use of free and open source software for the creation of these assets.
-
 # **Block Textures**
 A very basic use of textures are the blockTiles, the textures for single blocks. They can be found in src/main/resources/assets/blockTiles or in the blockTiles subfolder of module's asset folder.
 
