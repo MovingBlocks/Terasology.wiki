@@ -1,8 +1,8 @@
-P.S. These tutorials/notes are for the IntelliJ IDE. They don't have to apply on other IDEs.  
+These tutorials/notes are for the IntelliJ IDE. They don't have to apply on other IDEs.  
 Please let me know if anything here is incorrect or if there is a better way in doing something.
 I just started yesterday and I am just trying to give some advice so that others won't waste as much time as I did in dealing with these problems. 
 
-## To display messages to the in-game console  
+## To display messages to the IntelliJ console  
 1. import org.slf4j.Logger;
 2. import org.slf4j.LoggerFactory;
 3. private static final Logger logger = LoggerFactory.getLogger(yourSystemName.class); // inside your class
