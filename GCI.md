@@ -85,3 +85,30 @@ While UI work could be considered a subset of coding it can call for a subtly di
 We have our own UI framework with the cool extra that you can edit the game's UI from inside the game itself, seeing the UI elements update in real time. We also have a [tutorial for the framework and editor](https://github.com/Terasology/TutorialNui).
 
 What we don't really have is a broad selection of users from different backgrounds that have tried out the game and let us know what part of the UI works well and which parts could use some work. Sometimes making adjustments or even trying out a few different approaches is easy enough where you can try it out and share the experience with a friend or two.
+
+## Recommended Tasks
+Here's a list of easy, suggested and easily approachable tasks that can be completed with little to no knowledge of programming. If you find yourself stuck after having completed two beginner tasks or don't know which task to choose next, this list is for you!
+### Beginner Tasks:
++ [Introduce yourself to the Terasology community!](https://codein.withgoogle.com/tasks/5645661592616960/)
++ [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/tasks/4787385392955392/)
++ [Add a food item to the Cooking module](https://codein.withgoogle.com/tasks/5102414935883776/)
++ [Describe a new module in your own words](https://codein.withgoogle.com/tasks/5669863699775488/)
++ [Write a high-level description for an existing module](https://codein.withgoogle.com/tasks/4872225358348288/)
++ [Execute Terasology's test suite, then break some tests!](https://codein.withgoogle.com/tasks/4874503570063360/)
+### Advanced (but easy) tasks:
++ [Develop a simple interface screen](https://codein.withgoogle.com/tasks/5960030113234944/)
++ [Create a new Terasology Launcher Design](https://codein.withgoogle.com/tasks/5189858288992256/)
++ [Add a basic equipment piece](https://codein.withgoogle.com/tasks/5893488856006656/)
++ [Add an equipment piece with stat boosts](https://codein.withgoogle.com/tasks/5286734262697984/)
++ [Add a recipe to the Cooking module](https://codein.withgoogle.com/tasks/5638057084583936/)
++ [Add a new cooking utensil to the Cooking module](https://codein.withgoogle.com/tasks/5663809842708480/)
++ [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/)
++ [Create a README for the AlterationEffects module](https://codein.withgoogle.com/tasks/5141516318146560/)
++ [Create a README for the Rails module](https://codein.withgoogle.com/dashboard/tasks/4788923528118272/)
++ [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/dashboard/tasks/5658827143774208/)
++ [Add documentation to Equipment module](https://codein.withgoogle.com/dashboard/tasks/4740171488559104/)
++ [Add documentation to Thirst module](https://codein.withgoogle.com/dashboard/tasks/6336908493848576/)
++ [Add documentation to Hunger module](https://codein.withgoogle.com/dashboard/tasks/6101259241127936/)
++ [Add documentation to InGameHelp module](https://codein.withgoogle.com/dashboard/tasks/5675680058572800/)
++ Add documentation to WorkstationInGameHelp module](https://codein.withgoogle.com/dashboard/tasks/6602404078288896/)
++ [Create a video tutorial for setting up the game environment](https://codein.withgoogle.com/dashboard/tasks/5640688825794560/)
