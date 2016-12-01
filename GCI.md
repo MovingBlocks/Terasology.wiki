@@ -105,11 +105,13 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
 + [Add an equipment piece with stat boosts](https://codein.withgoogle.com/tasks/5286734262697984/): Similar to the above task with requirement for some additional code that adds boosts!
 + [Add a recipe to the Cooking module](https://codein.withgoogle.com/tasks/5638057084583936/): Find something that can be made out of the existing food items or add your own!
 + [Add a new cooking utensil to the Cooking module](https://codein.withgoogle.com/tasks/5663809842708480/): Add a utensil to the already existing few.
-+ [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/): Find a new Elixir for Terasology's Asterix!  
++ [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/): Find a new Elixir for Terasology's Asterix!
+
 A series of tasks to add README to existing modules:
 + [Create a README for the AlterationEffects module](https://codein.withgoogle.com/tasks/5141516318146560/)
 + [Create a README for the Rails module](https://codein.withgoogle.com/tasks/4788923528118272/)
-+ [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/tasks/5658827143774208/)  
++ [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/tasks/5658827143774208/)
+ 
 A series of tasks to add documentation to existing code in modules:
 + [Add documentation to Equipment module](https://codein.withgoogle.com/tasks/4740171488559104/)
 + [Add documentation to Thirst module](https://codein.withgoogle.com/tasks/6336908493848576/)
