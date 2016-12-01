@@ -1,10 +1,10 @@
 # Google Code-In
 
-As with [Google Summer of Code](GSOC) we participate in [Google Code-In](https://developers.google.com/open-source/gci/) when able. We welcome students to help out while learning about open source :-)
+As with [Google Summer of Code](GSOC) we participate in [Google Code-In](https://developers.google.com/open-source/gci/) when able. We welcome students to contribute to Terasology while learning about open source :-)
 
 GCI groups tasks for students into five categories. Below are some general guidance for what kinds of tasks may be encountered and how they relate to the open source way.
 
-**BIG NOTE**: Terasology is _Alpha level software_ - expect bugs and crashes! Just about any task could potentially be blocked if a bug gets in the way. If you see something that doesn't seem right or makes a task unexpectedly difficult reach out to a mentor or ask on [IRC](Using IRC) to find out if you're on the right track or hitting a problem we may need to check on. Don't fret - ask! :-)
+**BIG NOTE**: Terasology is _Alpha level software_ - expect bugs and crashes! Just about any task could potentially be blocked if a bug gets in the way. If you see something that doesn't seem right or makes a task unexpectedly difficult, reach out to a mentor or ask on [IRC](Using IRC) to find out if you're on the right track or hitting a problem we may need to check on. Don't fret - ask! :-)
 
 **Need help in finding an easy next task?**: Head over [here](https://github.com/MovingBlocks/Terasology/wiki/GCI#recommended-tasks).
 
@@ -12,11 +12,9 @@ GCI groups tasks for students into five categories. Below are some general guida
 
 Getting into the code itself might seem the most natural way to participate in an open source project, and it is often the most critical. After all, what is open source without _any_ source?
 
-For these tasks you'll likely need a code workspace so you can run the game from source. The [quick start](DevSetup) is a good place to start, and there are several more resources in the wiki's sidebar.
+For these tasks you'll likely need a code workspace so you can run the game from source. The [quick start guide](Dev-Setup) is a good place to start, and there are several more resources in the wiki's sidebar. Alternatively, newcomers to the code will sometimes write about their experiences setting up - for instance, check out [this guide by Nihal Singh](http://nihal111.github.io/2016/11/22/Terasology-Getting-started.html)!
 
-Alternatively to the wiki occasionally newcomers to the code will write about their experiences setting up. Check out for instance [this guide by Nihal Singh](http://nihal111.github.io/2016/11/22/Terasology-Getting-started.html)
-
-Recommended tasks to start with for coding are [setting up to run from source](https://codein.withgoogle.com/tasks/4787385392955392/?sp-organization=5452182442737664) and then [create a new block](https://codein.withgoogle.com/tasks/5457799186219008/?sp-organization=5452182442737664) - links specific to GCI 2016.
+Recommended tasks to start with for coding are [setting up to run from source](https://codein.withgoogle.com/tasks/4787385392955392/?sp-organization=5452182442737664) and then [creating a new block](https://codein.withgoogle.com/tasks/5457799186219008/?sp-organization=5452182442737664).
 
 ## Documentation / Training
 
@@ -24,23 +22,21 @@ Sadly a lot of projects, both open source and proprietary, do not get to spend a
 
 This area is especially important to open source as it is often the first thing you see if you are interested in contributing. Without great documentation and a friendly supporting community it is hard to learn.
 
-Documentation can also be a way to get into code gently - by reading and trying to understand what something does, then documenting it better using Javadoc or small wiki guides. You can easily submit documentation updates as "Pull Requests" on GitHub then clarify any points you are unsure of during the review phase. Wiki pages can be done first as drafts with a mentor or other community member reviewing at your request.
+Documentation can also be a way to get into code gently - by reading and trying to understand what something does, then documenting it better using Javadoc or small wiki guides. You can easily submit documentation updates as [pull requests](https://help.github.com/articles/about-pull-requests/) on GitHub, then clarify any points you are unsure of during the review phase. Wiki pages can be done first as drafts with a mentor or other community member reviewing at your request.
 
-Beyond the game we maintain multiple websites and other services, and occasionally release videos on YouTube. Guides and training in video form can be excellent!
+Beyond the game we maintain multiple websites and other services, and occasionally release videos on YouTube. Guides and training in video form is another nice-to-have area 🙂 
 
 ## Outreach / Research
 
 Some projects are able to spread by pure word-of-mouth and/or by simply releasing their software on existing marketplaces. Plenty of others wouldn't be found easily without some significant effort by community members.
 
-Terasology has spent most its time in self-imposed _stealth mode_ as we were heavily focused on the architecture of our engine, finding ways to support content that would set our game apart in some novel fashion.
-
-We have reached a point where the ability to make interesting new content has run far ahead of what actual content we have, and thanks partly to joining GSOC 2016 we are trying to come out of our shell to find new users and contributors.
+Terasology has spent most its time in self-imposed _stealth mode_ as we were heavily focused on the architecture of our engine, finding ways to support content that would set our game apart in some novel fashion. However, recently we have reached a point where the ability to make interesting new content has run far ahead of what actual content we have, and partly thanks to GSoC 2016 we are trying to come out of our shell to find new users and contributors.
 
 As part of that process starting to reach out to more contributors and potential players is becoming more important, as is researching what is going on in our ecosystem these days.
 
 ### Try something out, report on how it went
 
-One type of task in this area is pretty simple: play the game in some specific and tell us what went well and what could be improved :-)
+One type of task in this area is pretty simple: play a specific part of the game, then tell us what went well and what could be improved :-)
 
 In addition to reporting back with details you can publish videos showing off large builds, howtos, showcases, or just about anything.
 
@@ -90,29 +86,35 @@ What we don't really have is a broad selection of users from different backgroun
 
 ## Recommended Tasks
 Here's a list of easy, suggested and easily approachable tasks that can be completed with little to no knowledge of programming. If you find yourself stuck after having completed two beginner tasks or don't know which task to choose next, this list is for you!
-### Beginner Tasks:
-+ [Introduce yourself to the Terasology community!](https://codein.withgoogle.com/tasks/5645661592616960/): Create a forum post, say Hi on IRC. That's it!
-+ [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/tasks/4787385392955392/): Clone, fork, build and run! Task complete :white_check_mark: 
-+ [Add a food item to the Cooking module](https://codein.withgoogle.com/tasks/5102414935883776/): Find a food item that's not in the list, grab an icon, put some descriptions in the prefab file, send in a PR!
-+ [Describe a new module in your own words](https://codein.withgoogle.com/tasks/5669863699775488/): Find any module that could be added to the game. Write about it!
-+ [Write a high-level description for an existing module](https://codein.withgoogle.com/tasks/4872225358348288/): Find any one of the many existing modules. Write about it!
-+ [Execute Terasology's test suite, then break some tests!](https://codein.withgoogle.com/tasks/4874503570063360/): Slightly more difficult. Make an existing test fail by changing some code.
-### Advanced (but easy) tasks:
-+ + [Create a video tutorial for setting up the game environment](https://codein.withgoogle.com/tasks/5640688825794560/): Done with running from source? Make a tutorial video!
-+ [Develop a simple interface screen](https://codein.withgoogle.com/tasks/5960030113234944/): Make a UI screen with existing elements and an easy to follow guide.
-+ [Create a new Terasology Launcher Design](https://codein.withgoogle.com/tasks/5189858288992256/): INterested in design? Create a new design for the launcher!
-+ [Add a basic equipment piece](https://codein.withgoogle.com/tasks/5893488856006656/): Find an equipment that can be added to the exisitng list, grab an icon, create a prefab, send in a PR!
-+ [Add an equipment piece with stat boosts](https://codein.withgoogle.com/tasks/5286734262697984/): Similar to the above task with requirement for some additional code that adds boosts!
-+ [Add a recipe to the Cooking module](https://codein.withgoogle.com/tasks/5638057084583936/): Find something that can be made out of the existing food items or add your own!
-+ [Add a new cooking utensil to the Cooking module](https://codein.withgoogle.com/tasks/5663809842708480/): Add a utensil to the already existing few.
-+ [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/): Find a new Elixir for Terasology's Asterix!
 
-A series of tasks to add README to existing modules:
+#### Beginner tasks
+
++ [Introduce yourself to the Terasology community!](https://codein.withgoogle.com/tasks/5645661592616960/): create a forum post, say Hi on IRC - that's it!
++ [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/tasks/4787385392955392/): clone, fork, build and run! Task complete :white_check_mark: 
++ [Add a food item to the Cooking module](https://codein.withgoogle.com/tasks/5102414935883776/): find a food item that's not in the list, grab an icon, put some descriptions in the prefab file, send in a PR!
++ [Describe a new module in your own words](https://codein.withgoogle.com/tasks/5669863699775488/): find any module that could be added to the game - then write about it!
++ [Write a high-level description for an existing module](https://codein.withgoogle.com/tasks/4872225358348288/): find an existing module you like - then write about it!
++ [Execute Terasology's test suite, then break some tests!](https://codein.withgoogle.com/tasks/4874503570063360/): run Terasology's tests - then make an existing test fail by changing some code!
+
+#### Advanced (but easy) tasks
+
++ [Create a video tutorial for setting up the game environment](https://codein.withgoogle.com/tasks/5640688825794560/): done with running from source? Make a tutorial video to help other students do so!
++ [Develop a simple interface screen](https://codein.withgoogle.com/tasks/5960030113234944/): create a UI screen with existing elements and using a straightforward tutorial.
++ [Create a new Terasology Launcher design](https://codein.withgoogle.com/tasks/5189858288992256/): interested in design and UX? Try and create a new design for the launcher!
++ [Add a basic equipment piece](https://codein.withgoogle.com/tasks/5893488856006656/): find an equipment piece that can be added to the exisitng list, grab an icon, create a prefab, send in a PR!
++ [Add an equipment piece with stat boosts](https://codein.withgoogle.com/tasks/5286734262697984/): above task with some additional code that adds boosts 🙂 
++ [Add a recipe to the Cooking module](https://codein.withgoogle.com/tasks/5638057084583936/): find something that can be made out of the existing food items - or add your own.
++ [Add a new cooking utensil to the Cooking module](https://codein.withgoogle.com/tasks/5663809842708480/): add a utensil to the already existing few.
++ [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/): find a new Elixir for Terasology's Asterix!
+
+#### A series of tasks to add READMEs to existing modules
+
 + [Create a README for the AlterationEffects module](https://codein.withgoogle.com/tasks/5141516318146560/)
 + [Create a README for the Rails module](https://codein.withgoogle.com/tasks/4788923528118272/)
 + [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/tasks/5658827143774208/)
  
-A series of tasks to add documentation to existing code in modules:
+#### A series of tasks to add documentation to existing code in modules
+
 + [Add documentation to Equipment module](https://codein.withgoogle.com/tasks/4740171488559104/)
 + [Add documentation to Thirst module](https://codein.withgoogle.com/tasks/6336908493848576/)
 + [Add documentation to Hunger module](https://codein.withgoogle.com/tasks/6101259241127936/)
