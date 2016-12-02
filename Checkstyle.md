@@ -1,4 +1,4 @@
-We use the [Checkstyle](http://checkstyle.sourceforge.net/) project to help keep the codebase consistent with some code conventions. Said conventions are embedded within the configuration file at `config/checkstyle/checkstyle.xml`
+We use the [Checkstyle](http://checkstyle.sourceforge.net/) project to help keep the codebase consistent with some code conventions. Said conventions are embedded within the configuration file at `config/metrics/checkstyle/checkstyle.xml`
 
 When working an area please keep an eye out for existing warnings to fix in files you're impacting anyway. Make sure to run Checkstyle on any new files you add since that's the best time to fix warnings.
 
