@@ -5,7 +5,7 @@ Let us use the `Sample` module from https://github.com/Terasology/Sample for the
 
 ## Fetch an existing module
 
-As long as you have the main Terasology workspace you can fetch existing modules without working directly with Git. Simply execute the following in the root of your workspace:
+As long as you have [set up the main Terasology workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace), you can fetch existing modules without working directly with Git. Simply execute the following in the root of your workspace:
  
 `gradlew fetchModuleSample`
 
