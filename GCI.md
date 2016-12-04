@@ -115,8 +115,6 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
  
 #### A series of tasks to add documentation to existing code in modules
 
-+ [Add documentation to Equipment module](https://codein.withgoogle.com/tasks/4740171488559104/)
-+ [Add documentation to Thirst module](https://codein.withgoogle.com/tasks/6336908493848576/)
 + [Add documentation to Hunger module](https://codein.withgoogle.com/tasks/6101259241127936/)
 + [Add documentation to InGameHelp module](https://codein.withgoogle.com/tasks/5675680058572800/)
 + [Add documentation to WorkstationInGameHelp module](https://codein.withgoogle.com/tasks/6602404078288896/)
