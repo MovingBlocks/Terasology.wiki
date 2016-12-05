@@ -96,7 +96,7 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
 + [Write a high-level description for an existing module](https://codein.withgoogle.com/tasks/4872225358348288/): find an existing module you like - then write about it!
 + [Execute Terasology's test suite, then break some tests!](https://codein.withgoogle.com/tasks/4874503570063360/): run Terasology's tests - then make an existing test fail by changing some code!
 
-#### Advanced (but easy) tasks
+#### Intermediate tasks
 
 + [Create a video tutorial for setting up the game environment](https://codein.withgoogle.com/tasks/5640688825794560/): done with running from source? Make a tutorial video to help other students do so!
 + [Develop a simple interface screen](https://codein.withgoogle.com/tasks/5960030113234944/): create a UI screen with existing elements and using a straightforward tutorial.
@@ -106,15 +106,18 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
 + [Add a recipe to the Cooking module](https://codein.withgoogle.com/tasks/5638057084583936/): find something that can be made out of the existing food items - or add your own.
 + [Add a new cooking utensil to the Cooking module](https://codein.withgoogle.com/tasks/5663809842708480/): add a utensil to the already existing few.
 + [Add a new potion to the Potions module](https://codein.withgoogle.com/tasks/5649616150200320/): find a new Elixir for Terasology's Asterix!
-
-#### A series of tasks to add READMEs to existing modules
-
-+ [Create a README for the AlterationEffects module](https://codein.withgoogle.com/tasks/5141516318146560/)
-+ [Create a README for the Rails module](https://codein.withgoogle.com/tasks/4788923528118272/)
-+ [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/tasks/5658827143774208/)
- 
-#### A series of tasks to add documentation to existing code in modules
-
-+ [Add documentation to Hunger module](https://codein.withgoogle.com/tasks/6101259241127936/)
-+ [Add documentation to InGameHelp module](https://codein.withgoogle.com/tasks/5675680058572800/)
-+ [Add documentation to WorkstationInGameHelp module](https://codein.withgoogle.com/tasks/6602404078288896/)
++ Add READMEs to existing modules:
+  + [Create a README for the AlterationEffects module](https://codein.withgoogle.com/tasks/5141516318146560/)
+  + [Create a README for the Rails module](https://codein.withgoogle.com/tasks/4788923528118272/)
+  + [Create a README for the DamagingBlocks module](https://codein.withgoogle.com/tasks/5658827143774208/)
+  + ...etc.
++ Add documentation to existing code in modules:
+  + [Add documentation to Hunger module](https://codein.withgoogle.com/tasks/6101259241127936/)
+  + [Add documentation to InGameHelp module](https://codein.withgoogle.com/tasks/5675680058572800/)
+  + [Add documentation to WorkstationInGameHelp module](https://codein.withgoogle.com/tasks/6602404078288896/)
+  + ...etc.
++ Create manual test plans for different modules:
+  + [Design a test plan for the Alchemy module](https://codein.withgoogle.com/tasks/5647677911990272/)
+  + [Design a test plan for the Rails module](https://codein.withgoogle.com/tasks/5750970801717248/)
+  + [Design a test plan for the GooeysQuests module](https://codein.withgoogle.com/tasks/5703255594106880/)
+  + ...etc.
