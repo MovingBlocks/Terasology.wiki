@@ -15,11 +15,11 @@
 
 ### Developer/Modder Guides
   - Art
-    [QCAD Asset Creation](https://github.com/MovingBlocks/Terasology/wiki/qcad)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Collada Models]]
     - [[Textures]]
     - [Paint.NET](https://github.com/MovingBlocks/Terasology/wiki/Paint.NET)
+    - [QCAD](https://github.com/MovingBlocks/Terasology/wiki/qcad)
   - Code
     - Architecture
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
