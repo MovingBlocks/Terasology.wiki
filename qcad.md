@@ -3,8 +3,7 @@
 
 ## For Terasology, one such open-source software is QCAD.
 QCAD:
-# ##  QCAD is a free, open source application for computer aided drafting (CAD) in two 
-# ## dimensions (2D). With QCAD you can create technical drawings such as plans for buildings, interiors, mechanical parts or schematics and diagrams. QCAD works on Windows, macOS and Linux. The source code of QCAD is released under the GPL version 3 (GPLv3), a popular Open Source license.
+# ##  QCAD is a free, open source application for computer aided drafting (CAD) in two  dimensions (2D). With QCAD you can create technical drawings such as plans for buildings, interiors, mechanical parts or schematics and diagrams. QCAD works on Windows, macOS and Linux. The source code of QCAD is released under the GPL version 3 (GPLv3), a popular Open Source license.
 The current stable version of QCAD is version 3.15.
 ![QCAD ](http://www.ribbonsoft.com/images/qcad3_windows.png)
 
