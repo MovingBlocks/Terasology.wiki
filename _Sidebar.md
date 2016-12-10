@@ -15,6 +15,7 @@
 
 ### Developer/Modder Guides
   - Art
+    [QCAD Asset Creation](https://github.com/Terasology/wiki/qcad)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Collada Models]]
     - [[Textures]]
