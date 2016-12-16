@@ -10,7 +10,7 @@ Uses a very clean interface with indent support for better and quick editing.
 
 **Some Features**
 * Syntax Highlighting and Syntax Folding
-* User Defined Syntax Highlighting and Folding: screenshot 1, screenshot 2, screenshot 3 and screenshot 4
+* User Defined Syntax Highlighting and Folding
 * PCRE (Perl Compatible Regular Expression) Search/Replace
 * GUI entirely customizable: minimalist, tab with close button, multi-line tab, vertical tab and vertical document list
 * Document Map
