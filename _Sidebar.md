@@ -21,6 +21,7 @@
     - [Paint.NET](https://github.com/MovingBlocks/Terasology/wiki/Paint.NET)
     - [[GifCam]]
     - [[Notepad Plus Plus]]
+    - [[GIMP]]
   - Code
     - Architecture
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
