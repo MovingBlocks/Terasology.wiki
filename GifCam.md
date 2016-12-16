@@ -9,8 +9,7 @@ GifCam doesn't require installing, simply download it from [it's website](http:/
 
 ##Usage
 
-[[Gif.gif]]
-
+!(Gif](https://raw.githubusercontent.com/wiki/jellysnake/Test-asology/Gif.gif)
 Using GifCam is a very simple process. Simply move the program over what you want to capture, resize it a tad and click record. Once you want it to end click stop.  
 If you mucked up click the down arrow next to record and then click on new. This will erase what you have recorded so far and stop recording.
 Saving the program is also as easy, click the save button and it will spit out your gif. If for some reason you wish to view your gif before you save it then click the down arrow next to save and then click preview.
