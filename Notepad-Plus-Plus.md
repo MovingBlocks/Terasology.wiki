@@ -1,4 +1,4 @@
-![](http://www.transitionblog.com/wp-content/uploads/2015/10/Best-Notepad-Alternatives.jpg)
+![Notepad++ Logo](http://www.transitionblog.com/wp-content/uploads/2015/10/Best-Notepad-Alternatives.jpg)
 
 **Software Name:** Notepad ++
 
@@ -11,3 +11,9 @@ Uses a very clean interface with indent support for better and quick editing.
 **Use:** Notepad++ can be used for quick editing and typo correction without waiting for the whole program to load in an IDE. May be used to quickly edit README files, java code, etc. for your Terasology project.
 
 **Tutorial:** You may refer to this website for a tutorial on how to use the tool: https://turbofuture.com/computers/A-Complete-Beginners-Guide-to-Notepad
+
+For quick edits, just open the file using Notepad++ and start editing. It also supports tab-based editing for working with multiple files.
+
+![Choosing Language for your code.](https://s19.postimg.org/6gqsx71sz/IMG_20161216_220055.jpg)
+
+It should automatically detect the coding language of the file and make it look more clean( by indents,etc.) for better editing. If it doesn't then go to Language menu on menu bar and select you preferred language (eg. For Java : Language>J>Java)
