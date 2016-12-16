@@ -8,6 +8,22 @@
 Based on the powerful editing component Scintilla, Notepad++ is written in C++ and uses pure Win32 API and STL which ensures a higher execution speed and smaller program size.
 Uses a very clean interface with indent support for better and quick editing.
 
+**Some Features**
+* Syntax Highlighting and Syntax Folding
+* User Defined Syntax Highlighting and Folding: screenshot 1, screenshot 2, screenshot 3 and screenshot 4
+* PCRE (Perl Compatible Regular Expression) Search/Replace
+* GUI entirely customizable: minimalist, tab with close button, multi-line tab, vertical tab and vertical document list
+* Document Map
+* Auto-completion: Word completion, Function completion and  Function parameters hint
+* Multi-Document (Tab interface)
+* Multi-View
+* WYSIWYG (Printing)
+* Zoom in and zoom out
+* Multi-Language environment supported
+* Bookmark
+* Macro recording and playback
+* Launch with different arguments
+
 **Use:** Notepad++ can be used for quick editing and typo correction without waiting for the whole program to load in an IDE. May be used to quickly edit README files, java code, etc. for your Terasology project.
 
 **Tutorial:** You may refer to this website for a tutorial on how to use the tool: https://turbofuture.com/computers/A-Complete-Beginners-Guide-to-Notepad
