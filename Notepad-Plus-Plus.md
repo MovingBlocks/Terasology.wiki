@@ -25,7 +25,8 @@ Uses a very clean interface with indent support for better and quick editing.
 * Launch with different arguments
 
 **Use:** Notepad++ can be used for quick editing and typo correction without waiting for the whole program to load in an IDE. May be used to quickly edit README files, java code, etc. for your Terasology project.
-Considet adding this plugin for JSON freformatting support : https://sourceforge.net/projects/nppjsonviewer/
+
+Consider adding this plugin for JSON freformatting support : https://sourceforge.net/projects/nppjsonviewer/
 
 **Tutorial:** You may refer to this website for a tutorial on how to use the tool: https://turbofuture.com/computers/A-Complete-Beginners-Guide-to-Notepad
 
