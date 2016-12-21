@@ -80,4 +80,4 @@ Sadly, the desktop client doesn't support making changes or browsing the repo. Y
 4. Press *Send Pull Request*.
 ![](LightEnvironment/PR_desktop.png)
 
-- written by Mandar Juvekar
+-- written by Mandar Juvekar
