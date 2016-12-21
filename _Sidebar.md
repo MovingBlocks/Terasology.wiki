@@ -7,7 +7,8 @@
 
 ### Developer/Modder Intro
   - [[Quick Start|Dev-Setup]]
-  - [[Prepare Workspace|Preparing-an-Engine-Workspace]]
+  - [[Prepare Workspace (Full)|Preparing-an-Engine-Workspace]]
+  - [[Prepare Workspace (Light)|Setting-up-a-Light-Environment]]
   - [[Develop Modules|Developing-Modules]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
