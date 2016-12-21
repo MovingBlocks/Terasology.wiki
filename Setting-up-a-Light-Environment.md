@@ -79,3 +79,5 @@ Sadly, the desktop client doesn't support making changes or browsing the repo. Y
 3. Provide a title and description.
 4. Press *Send Pull Request*.
 ![](LightEnvironment/PR_desktop.png)
+
+- written by Mandar Juvekar
