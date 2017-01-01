@@ -20,18 +20,21 @@ Alright now let's try and make a simple block (Like a stone)
 1. Select 16x16 as your canvas size
 2. Select the bucket tool and add a gray colour to the layer (See image below) 
 ![image1](https://cloud.githubusercontent.com/assets/16411499/21580517/11873150-d023-11e6-9776-6ceaafd3ba02.png)
-3. Now click the + icon to add a new layer
-4. Select the draw tool and add random dots of a darker shade
-5. Click under file=>Export image as a .PNG
-
-
+3. Now randomly dot the canvas with darker shades (See image below)
+![image2](https://cloud.githubusercontent.com/assets/16411499/21582403/237abdba-d07c-11e6-9cb3-8c8ad17e7cf9.png)
+4. Click under file=>Export image as a .PNG
+![image3](https://cloud.githubusercontent.com/assets/16411499/21582413/601f60c2-d07c-11e6-9b55-9e33d60a16c5.png)
+Now this image may look a bit rough, but really the possibilities are endless! 
+Here's a sample of the file created before for Terasology
+![image4](https://cloud.githubusercontent.com/assets/16411499/21582429/da71cee6-d07c-11e6-9115-cfa6fd4067c0.png)
 
 
 ### Resizing
 While exporting select the desired size
 
 ### Transparency
-Select the lower opacity setting when in the colour selecting screen for a more transparent file
+Select the lower opacity setting when in the colour selecting screen for a more transparent file.
+![image5](https://cloud.githubusercontent.com/assets/16411499/21582432/f9e760ec-d07c-11e6-8356-230d1fcd3417.png)
  
 ####Link for download:
 twilightedge.com/mac/pikopixel/
