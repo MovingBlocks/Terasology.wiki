@@ -8,7 +8,7 @@ Most developers spend the majority of their time not *writing* code, but debuggi
 
 ### What software is used to test?
 
-Terasology uses [JUnit 4](http://www.junit.org/) for its automated test suite. It also uses [Mockito](http://code.google.com/p/mockito/) for mocking/stubbing in special situations for which a dependency is too expensive or unreliable to bring into a test suite - for example, network activity or OpenGL.
+Terasology uses [JUnit 4](http://www.junit.org/) for its automated test suite. It also uses [Mockito](http://site.mockito.org) for mocking/stubbing in special situations for which a dependency is too expensive or unreliable to bring into a test suite - for example, network activity or OpenGL.
 
 An IDE is highly encouraged for running tests, as most support JUnit. In Eclipse, for example, you can quickly run a single test by right-clicking on the test method declaration and selecting *Run As → JUnit Test*. You can give this command a shortcut key of your choice to make it even faster.
 
