@@ -18,12 +18,12 @@ Its an extremely easy to use software, when starting it up you'll be asked for a
 Alright now let's try and make a simple block (Like a stone)
 
 1. Select 16x16 as your canvas size
-2. Select the bucket tool and add a gray colour to the layer (See image below)
+2. Select the bucket tool and add a gray colour to the layer (See image below) 
+![image1](https://cloud.githubusercontent.com/assets/16411499/21580517/11873150-d023-11e6-9776-6ceaafd3ba02.png)
 3. Now click the + icon to add a new layer
 4. Select the draw tool and add random dots of a darker shade
 5. Click under file=>Export image as a .PNG
 
-![image1](https://cloud.githubusercontent.com/assets/16411499/21580517/11873150-d023-11e6-9776-6ceaafd3ba02.png)
 
 
 
