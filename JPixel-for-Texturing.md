@@ -22,6 +22,9 @@ Alright now let's try and make a simple block (Like a stone)
 3. Select the draw tool and add random dots of a darker shade
 4. Click under file=>Export image as a .PNG
 
+### Resizing
+Try using a third party software like Preview or Photoshop, and adjust the size to your liking
+
 ####Link for download:
 https://emad.itch.io/jpixel
 ####Link for more tutorials for JPixel:
