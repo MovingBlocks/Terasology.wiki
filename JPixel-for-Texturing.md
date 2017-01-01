@@ -24,3 +24,5 @@ Alright now let's try and make a simple block (Like a stone)
 
 ####Link for download:
 https://emad.itch.io/jpixel
+####Link for more tutorials for JPixel:
+https://www.youtube.com/watch?v=wBHZcECS0dk
