@@ -16,7 +16,6 @@ Its an extremely easy to use software, when starting it up you'll be asked for a
 
 ###Sample Step by Step creation
 Alright now let's try and make a simple block (Like a stone)
-
 1.  Select 16x16 as your canvas size
 2.  Select the bucket tool and add a gray colour to the layer
 
