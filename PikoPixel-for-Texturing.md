@@ -1,5 +1,5 @@
-#What is PixoPixel ?
-Jpixel is a FREE pixel art editor for the Mac. It could be used for the creation of textures in multiple form factors. Additionally it supports the use of .PNG exporting, hence making it usable in Terasology.
+#What is PiKoPixel ?
+PikoPixel is a FREE pixel art editor for the Mac. It could be used for the creation of textures in multiple form factors. Additionally it supports the use of .PNG exporting, hence making it usable in Terasology.
 
 #Installation (Mac)
 1. Click on this link http://twilightedge.com/mac/pikopixel/
