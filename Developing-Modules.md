@@ -21,7 +21,7 @@ After execution finishes IntelliJ should notice (may take a moment or two) and p
 
 You may notice that additional files and directories were created in the `Sample` directory. This includes the `build.gradle` needed to build the module, along with placeholder dirs for all asset types and such.
 
-A quick side note: Sometimes Gradlew idea does not add the module for you. To do this, simply press <ModuleName>.iml file and "Import <ModuleName> Module".
+A quick side note: Sometimes Gradlew idea does not add the module for you. To do this, simply press (ModuleName).iml file and "Import (ModuleName) Module".
 
 ## Create a new module
 
