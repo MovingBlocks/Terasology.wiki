@@ -19,16 +19,16 @@ The `FieldReplicateType` element determines the circumstances under which the fi
 
 If set to true, `initialOnly` specifies that the field will only be replicated once when the entity containing the component first becomes relevant to the client. It is false by default.
 
-To summarise, the server will send replicated fields only when:
+Therefore, the server will send replicated fields only when:
 
 1. It is the initial send of the component field
 2. The field is replicated from Server to Client
 3. The field is replicated from Server to Owner and the client owns the entity
-4. The field is replicated from owner and the client doesn't own the entity
+4. The field is replicated from owner and the client doesn't own the entity  
 
-Except if `initialOnly` is true and it isn't the initial send
+The exception to this is when `initialOnly` is set to true and it isn't the inital send of the component field.
 
-Take note: The `@NoReplicate` annotation is the opposite of `@Replicate` annotation, in that it specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
+**Take note**: The `@NoReplicate` annotation is the opposite of `@Replicate` annotation, in that it specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
 
 ### NetworkComponent
 
