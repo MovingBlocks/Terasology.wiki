@@ -4,7 +4,9 @@ Unlike in single player, in multiplayer, the client and the server reside on dif
 
 Replication between 2 instances A and B essentially means that any changes made to the field in instance A will be reflected accordingly in instance B as well.
 
-`@Replicate` is an annotation used to mark component fields to indicate that the values of these fields should be replicated between the server and the client.  It contains 2 annotation type elements: `FieldReplicateType` and `initialOnly`.
+`@Replicate` is an annotation used to mark fields to indicate that the values of these fields should be replicated between the server and the client. While `@Replicate` is not limited to component fields alone, this page will focus on component fields and how they are replicated by the server.
+
+`@Replicate` contains 2 annotation type elements: `FieldReplicateType` and `initialOnly`.
 
 The `FieldReplicateType` element determines the circumstances under which the field will be replicated from server to client.
 
@@ -12,7 +14,7 @@ The `FieldReplicateType` element determines the circumstances under which the fi
 --------|-------------
 **SERVER_TO_CLIENT**   | The field will be replicated by the server to all clients connected to the server. This is the default `FieldReplicateType`.
 **SERVER_TO_OWNER**    | The field will be replicated by the server to the client only if the client is the owner (i.e. the client belongs to the entity containing the component).
-**OWNER_TO_SERVER**    | Functionally the same as OWNER_TO_SERVER_TO_CLIENT
+**OWNER_TO_SERVER**    | Functionally the same as **OWNER_TO_SERVER_TO_CLIENT**
 **OWNER_TO_SERVER_TO_CLIENT**  | The field will be replicated from the owner to the server. It will be then be replicated by the server to all connected clients that are not the owner.
 
 If set to true, `initialOnly` specifies that the field will only be replicated once when the entity containing the component first becomes relevant to the client. It is false by default.
@@ -26,12 +28,11 @@ To summarise, the server will send replicated fields only when:
 
 Except if `initialOnly` is true and it isn't the initial send
 
-##### Take note:
-The `@NoReplicate` annotation is the opposite of `@Replicate` 
+Take note: The `@NoReplicate` annotation is the opposite of `@Replicate` annotation, in that it specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
 
 ### NetworkComponent
 
-However, for the component fields of an entity to be replicated in the first place, the entity needs to be registered on the network. Take note that **only component fields belonging to network entities will be replicated by `@Replicate`**. 
+However, for the component fields of an entity to be replicated in the first place, the entity needs to be registered on the network. **Component fields annotated with `@Replicate` can only be replicated to and from entities registered on the network**. 
 
 When `NetworkSystem` is first initialised, all entities containing a `NetworkComponent` are registered on the network as network entities and given a network ID. While entities might have different IDs each time, network entities are linked to their respective entities through the network IDs, allowing these entities to survive dropping in and out of relevance. 
 
