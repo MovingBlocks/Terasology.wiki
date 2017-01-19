@@ -1,14 +1,24 @@
-Unlike in single player, in multiplayer, the client and the server reside on different instances. Therefore, components and entities have to be appropriately configured to ensure that they work as intended in a multiplayer setting.
+Unlike in single player, the client and the server reside on different instances in multiplayer. Therefore, components and entities have to be correctly configured to ensure that they work as intended in a multiplayer setting. Often, this means annotating the relevant fields with `@Replicate`.
 
-### @Replicate
+`@Replicate` is an annotation used to mark fields to indicate that the values of these fields should be replicated between the server and the client. Replication between 2 instances A and B essentially means that any changes made to the field in instance A will be reflected accordingly in instance B as well. 
 
-Replication between 2 instances A and B essentially means that any changes made to the field in instance A will be reflected accordingly in instance B as well.
+While `@Replicate` is not limited to component fields alone, this page will focus on component fields and how they can be replicated by the network.
 
-`@Replicate` is an annotation used to mark fields to indicate that the values of these fields should be replicated between the server and the client. While `@Replicate` is not limited to component fields alone, this page will focus on component fields and how they are replicated by the server.
+To illustrate how it works, let's take a look at a field in `ItemComponent`:
 
-`@Replicate` contains 2 annotation type elements: `FieldReplicateType` and `initialOnly`.
+```java
+/**
+* How many of said item are there in this stack
+*/
+@Replicate(FieldReplicateType.SERVER_TO_CLIENT)
+public byte stackCount = 1;
+```
 
-The `FieldReplicateType` element determines the circumstances under which the field will be replicated from server to client.
+The `stackCount` field in `ItemComponent` specifies the amount of items in the current stack. 
+
+As you can see, under the `@Replicate` annotation, the `FieldReplicateType` element is set to **SERVER_TO_CLIENT**. This annotation ensures that this when the value of the `stackCount` field of `ItemComponent` is updated on the server (i.e. when the stack size of the item changes), its value on all connected clients will be updated as well. Obviously very important as the number of items in a stack should be always be updated on all clients!
+
+Apart from **SERVER_TO_CLIENT**, there are also a few other values for `FieldReplicateType` that determine the circumstances under which the field will be replicated. 
 
  `FieldReplicateType` | Description
 --------|-------------
@@ -17,9 +27,17 @@ The `FieldReplicateType` element determines the circumstances under which the fi
 **OWNER_TO_SERVER**    | Functionally the same as **OWNER_TO_SERVER_TO_CLIENT**
 **OWNER_TO_SERVER_TO_CLIENT**  | The field will be replicated from the owner to the server. It will be then be replicated by the server to all connected clients that are not the owner.
 
-If set to true, `initialOnly` specifies that the field will only be replicated once when the entity containing the component first becomes relevant to the client. It is false by default.
+Apart from `FieldReplicateType`, you can also specify the value of the `initialOnly` element, which is false by default. When set to true, the field will only be replicated once when the entity containing the component first becomes relevant to the client. 
 
-Therefore, the server will send replicated fields only when:
+For instance in `ItemComponent`, it is used in `maxStackSize`:
+```java
+@Replicate(value = FieldReplicateType.SERVER_TO_CLIENT, initialOnly = true)
+public byte maxStackSize = 99;
+```
+
+Unlike `stackSize`, which might change over the course of a game as the player receives or uses the item, the `maxStackSize` of an item does not change. Therefore, the `initialOnly` element is set to true as the value of `maxStackSize` only needs to be replicated by the server to the client once when the `ItemComponent` first becomes relevant.
+
+To summarise, the server will send replicated fields only when:
 
 1. It is the initial send of the component field
 2. The field is replicated from Server to Client
@@ -28,11 +46,11 @@ Therefore, the server will send replicated fields only when:
 
 The exception to this is when `initialOnly` is set to true and it isn't the inital send of the component field.
 
-**Take note**: The `@NoReplicate` annotation is the opposite of `@Replicate` annotation, in that it specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
+**Take note**: There is also the `@NoReplicate` annotation, which is the opposite of `@Replicate` annotation. It specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
 
-### NetworkComponent
+## NetworkComponent
 
-However, for the component fields of an entity to be replicated in the first place, the entity needs to be registered on the network. **Component fields annotated with `@Replicate` can only be replicated to and from entities registered on the network**. 
+However, for updates to component fields of an entity to be replicated in a server, the entity needs to be registered on the network, which is where `NetworkComponent` comes into the picture. 
 
 When `NetworkSystem` is first initialised, all entities containing a `NetworkComponent` are registered on the network as network entities and given a network ID. While entities might have different IDs each time, network entities are linked to their respective entities through the network IDs, allowing these entities to survive dropping in and out of relevance. 
 
@@ -41,5 +59,27 @@ Similar to `FieldReplicateType`, the `ReplicateMode` enum determines which clien
  `ReplicateMode` | Description
 --------|-------------
 **ALWAYS** | The entity will always replicated to all clients connected to the server.
-**RELEVANT** | The entity will only be replicated to clients where it was relevant (within a certain distance).
+**RELEVANT** | The entity will only be replicated to clients where it was relevant (within a certain distance). This is the default value.
 **OWNER** | The entity will always be replicated to its owner.
+
+An example whereby both the `@Replicate` annotation and `NetworkComponent` are used is in the chest.
+
+Chests store their items in `InventoryComponent`, in the following List:
+```java
+@Replicate
+@Owns
+public List<EntityRef> itemSlots = Lists.newArrayList();
+```
+
+Again, the `@Replicate` annotation ensures that whenever the value of the component field is updated on the server, this change will be reflected in all clients as well (recall that the default value of `FieldReplicateType` is **SERVER_TO_CLIENT**). In other words, whenever a player modifies the items in the chest, others in the same server will be able to see this change.
+
+However, if the chest entity is not registered on the network, not all clients connected to the server might recognise the chest entity, preventing them from interacting with it. This is why `NetworkComponent` is specified in `chest.prefab` as well:
+
+```javascript
+...
+"Network": {
+}
+...
+```
+
+Recall that the default `ReplicateMode` is **RELEVANT**. This `NetworkComponent` thus ensures that the chest entity will always be replicated by the server to a client whenever it is relevant to the client, ensuring that all interactions with the chest work as intended.
