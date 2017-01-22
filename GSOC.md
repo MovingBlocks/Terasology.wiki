@@ -137,7 +137,7 @@ In theory for somebody familiar with game physics this might not be terribly dif
 
 * https://github.com/MovingBlocks/Terasology/issues/2070
 * Difficulty: Intermediate
-* Contacts: [synopia](http://forum.terasology.org/members/synopia.1101), [florian](http://forum.terasology.org/members/florian.1335/), [oniatus](https://github.com/oniatus)
+* Contacts: [synopia](http://forum.terasology.org/members/synopia.1101), [florian](http://forum.terasology.org/members/florian.1335/), [oniatus](http://forum.terasology.org/members/oniatus.1641/)
 * Helpful skills: AI, domain specific languages, Groovy
 
 We have a working behavior tree based AI system in the game complete with an editor UI! Very cool and powerful, with a [neat demo video](https://www.youtube.com/watch?v=gPwBSwq4_mg)
@@ -145,6 +145,30 @@ We have a working behavior tree based AI system in the game complete with an edi
 However, it hasn't aged gracefully and lacks features. Synopia started a rewrite with trees defined in Groovy in modules rather than in the engine (preferred) and was nearly done before running out of time.
 
 The issue has a wealth of added details but in essence the system needs a nice overhaul with better documentation and tutorial work especially to make it more approachable for regular content developers needing AI.
+
+## API for Integration Tests
+
+* _no issue yet_
+* Difficulty: Intermediate
+* Contacts: [oniatus](http://forum.terasology.org/members/oniatus.1641/)
+* Helpful skills: Experience with unit testing and/or TDD
+
+Most of the features, especially for multiplayer are tested in test sessions or short local test plans. However, this is expensive to reproduce and takes longer to find and fix bugs.
+The goal of this task would be to extract the API for starting a game with any configuration in singleplayer, headless or local hosted multiplayer mode and provide a facade to interact with the world and verify values in unit tests.
+
+```
+Server server = new HeadlessServer(...);
+Client client = new Client(...);
+server.register(client);
+client.send(any event);
+assertThat(server.getEntity(...).getComponent(...).value,is(42));
+```
+The task can be splitted in smaller steps:
+
+1. Understand what happens when a player starts a game or connects to a server
+2. Implement a facade to perform the steps without manual interaction
+3. Implement options to interact with the game (sending events should cover most of the cases)
+4. Add options to receive values from the game and verify them in unit tests
 
 ## DAG-based Rendering Pipelines
 
