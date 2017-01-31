@@ -1,10 +1,10 @@
 Unlike in single player, the client and the server reside on different instances in multiplayer. Therefore, components and entities have to be correctly configured to ensure that they work as intended in a multiplayer setting. Often, this means annotating the relevant fields with `@Replicate`.
 
-`@Replicate` is an annotation used to mark fields to indicate that the values of these fields should be replicated between the server and the client. Replication between 2 instances A and B essentially means that any changes made to the field in instance A will be reflected accordingly in instance B as well. 
+`@Replicate` is an annotation used to mark types or fields to indicate that these types or fields should be replicated between the server and the client. In other words, when changes are made to these types or fields on the server, these changes will be reflected in the clients as well.
 
-While `@Replicate` is not limited to component fields alone, this page will focus on component fields and how they can be replicated by the network.
+This page will focus on component fields and how they can be replicated by the network. However, take note that `@Replicate` can be applied on component classes as well. This is especially important for ensuring that empty components are correctly replicated.
 
-To illustrate how it works, let's take a look at a field in `ItemComponent`:
+To illustrate how `@Replicate` can be used, let's take a look at a field in `ItemComponent`:
 
 ```java
 /**
@@ -83,3 +83,27 @@ However, if the chest entity is not registered on the network, not all clients c
 ```
 
 Recall that the default `ReplicateMode` is **RELEVANT**. This `NetworkComponent` thus ensures that the chest entity will always be replicated by the server to a client whenever it is relevant to the client, ensuring that all interactions with the chest work as intended.
+
+## @ServerEvent
+
+As mentioned previously, event fields are all replicated by default. 
+
+However, for events that are consumed by the server, they have to be marked with the `@ServerEvent` annotation. When events marked with `@ServerEvent` are sent on the client, they will be replicated to the server as well so that they can be actioned there.
+
+This is very important for events that require action on the part of the server, such as `AbstractMoveItemRequest` and `DropItemRequest`.
+
+```java
+@ServerEvent
+public abstract class AbstractMoveItemRequest implements Event {
+...
+```
+
+```java
+@ServerEvent(lagCompensate = true)
+public class DropItemRequest implements Event {
+...
+```
+
+You can also specify the `lagCompensate` element when marking events with the `@ServerEvent` annotation, as seen from `DropItemEvent` It is false by default.  If set to true however, the positioning of all characters on the server will be rewound to simulate the conditions on the client when the event was initially sent before the event is processed by the server. 
+
+In the case of `DropItemRequest`, there is a need for `lagCompensate` to be set to true as the item should be dropped at the position where the character was when the request was initially sent, rather than the position where the character is when the event is received by the server. This thus takes into account the time taken for the request to be sent from the client to the server.
