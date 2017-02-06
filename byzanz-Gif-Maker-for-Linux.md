@@ -31,7 +31,7 @@ Usage directly from the package requires a lot of parameters and argument typing
 
 (From [this AskUbuntu answer](http://askubuntu.com/questions/107726/how-to-create-animated-gif-images-of-a-screencast#answer-201018))
 
-+ Add this script to the $PATH of your Linux (`/usr/bin/` would work).
++ Add [this script](https://gist.github.com/nihal111/c52539a52d1b88335d86db9e4ba77663) to the $PATH of your Linux (`/usr/bin/` would work).
 + Save the script as `byzanz-record-window` and run `sudo chmod +x byzanz-record-window` inside that directory to grant execution permission to the script.
 + Run the script from the terminal as easily as calling out `byzanz-record-window`.
 + You can change the delay and other default values by editing the script.
