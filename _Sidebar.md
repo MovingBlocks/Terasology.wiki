@@ -21,6 +21,7 @@
     - [[Textures]]
     - [Paint.NET](https://github.com/MovingBlocks/Terasology/wiki/Paint.NET)
     - [[GifCam]]
+    - [[byzanz GifCam for Linux]]
     - [[Notepad Plus Plus]]
     - [[GIMP]]
     - [[JSON Editor Online]]
