@@ -1,29 +1,33 @@
-# Google Summer of Code proposals
+# Google Summer of Code
 
-We, the Terasology community, are eager to participate in GSOC and hope to be accepted as an organization. This page lists some ideas with corresponding references/guidelines/requirements to give you, the students, some entry points to our project.
+We have participated in [GSOC](https://summerofcode.withgoogle.com) and hope to do so again. This page serves the related information and some suggested ideas for proposals! 
 
-The items listed here are drawn from our [issue tracker's GSOC category](https://github.com/MovingBlocks/Terasology/labels/GSOC), suggesting tasks suitable to be worked by a student over a summer. As such they're generally time non-critical items fairly separated from more active areas. Over time the issues may change and if you notice inaccuracies between issues and this page please feel free to edit! More links are likely also available in the issue linked in each section below.
+The items listed here are drawn from our [issue tracker's GSOC category](https://github.com/MovingBlocks/Terasology/labels/GSOC), suggesting tasks suitable to be worked by a student over a summer.
 
-More conceptual work is likely needed for most items and there may be existing contributors familiar with and able to help guide a student, beyond any mentors made available for GSOC normally. Other proposals are of course also welcome :-)
+More conceptual work is likely needed for most items and there may be existing contributors familiar with and able to help guide a student, beyond any mentors made available for GSOC normally. Other proposals are of course also welcome *but* they need extra justification to be considered :-)
 
-Newest issues are listed first and may be shorter on detail than older ones. Difficulties and contacts are best estimates - please see the "How to get involved" section below.
+Difficulties and contacts are best estimates - please see the "How to get involved" section below. 
 
-To get more information about GSOC including a calendar with submission deadlines please see https://www.google-melange.com
+This page is likely to get updates and new entries repeatedly during the warmup period before GSOC formally starts, then go somewhat dormant during the off-season.
+
+For more GSOC specific details see its site at https://summerofcode.withgoogle.com
 
 # What is Terasology
 
 In short [Terasology's](http://terasology.org) goal is to make a heavily extensible voxel world game where actual gameplay can be defined in batches of modules. The engine is minimal, primarily serving to support modules of different kinds. Even systems that seem central to games in general, like a first person player, inventory, combat, and so on is here provided in modules instead and everything can be replaced with a customized version or disabled if not needed.
 
-We plan to make a few typical game types available, like a content creation sand box mode, a twisted Alice in Wonderland style "defend your base and destroy theirs" mode, a more difficult "start from scratch" world with a realistic tech tree to claw your way up while surviving, and so on.
+We plan to make a few typical game types available, like a content creation sand box mode, a twisted Alice in Wonderland style base warfare mode, a more difficult "start from scratch" world with a realistic tech tree to claw your way up while surviving, and so on.
 
-Inspiration is obviously sourced from Minecraft, as well as other classics like Dwarf Fortress and Dungeon Keeper. One heavy focus is making sure the world contains more realistic creatures that'll interact with the player in a number of different ways as well as develop their own societies.
+Inspiration is obviously sourced from [Minecraft](https://minecraft.net), as well as other classics like [Dwarf Fortress](www.bay12games.com/dwarves) and [Dungeon Keeper](https://en.wikipedia.org/wiki/Dungeon_Keeper). One heavy focus is making sure the world contains more realistic creatures that'll interact with the player in a number of different ways as well as develop their own societies.
 
 # Overall Requirements
+
 As an incoming student you should meet these general requirements:
 
 * Intermediate level Java skills
 * Knowledge of version control, preferably Git (the project is hosted on GitHub)
 * Experience with an IDE such as IntelliJ or Eclipse would be helpful
+* A good attitude and willingness to learn!
 
 More specific requirements (if any) can be found listed with corresponding proposals.
 
@@ -31,100 +35,184 @@ To earn some bonus points familiarize yourself with the [[Codebase Structure]] a
 
 # How to get involved
 
-The sooner you contact us the better! As mentioned above, [set up your environment](Dev-Setup), browse through our [Issue Tracker](https://github.com/MovingBlocks/Terasology/issues) and get your hands on some minor fixes or a simple module.
+The sooner you contact us the better! As mentioned above, [set up your environment](Dev-Setup), browse through our primary [Issue Tracker](https://github.com/MovingBlocks/Terasology/issues) and get your hands on some minor fixes or a simple module.
+
+For a bunch of sample small tasks you could also see [our tasks completed entry for Google Code-In 2016](https://codein.withgoogle.com/tasks/?sp-organization=5452182442737664) - several of them are still repeatable and all of them were doable since they got done! :-)
 
 If you have any questions don't hesitate to enter #terasology on [Freenode IRC](https://webchat.freenode.net) or post a thread in our [dev portal forum](http://forum.terasology.org/forum/developer-portal.5).
 
 Here is a more step-by-step guide:
 
 * Check our [main site](http://forum.terasology.org), look at the source code and read the available guidelines
-* Pick an idea that you think is interesting from the ideas list or come up with your own idea.
-* Get familiar with what exactly GSOC is! We can provide you with some information to get started, and most of the time give you some feedback, but its still *you* working out an idea.
+* Pick an idea that you think is interesting from the ideas list below or come up with your own idea
+* Get familiar with what exactly GSOC is! We can provide you with some information to get started, and most of the time give you some feedback, but its still *you* working out an idea
 * Post an introduction of yourself in our [intro forum](http://forum.terasology.org/forum/contributor-introductions.7) and of what your interests are, including what you might like to do for GSOC
-* After we know each other a bit and you've picked an item then write a draft proposal, posting updates in your intro thread.
-* The contact people listed below aren't necessarily going to mentor - although some will (several have volunteered) - but they have been involved with each idea or its general area. After acceptance and discussion we will identify the best available mentor for chosen tasks. By keeping the discussion open we might even find that the best mentor isn't even listed yet :-)
+* After we get to know each other a bit and you've picked an item then write a draft proposal, posting updates for instance in your intro thread
+* The contact people listed below aren't necessarily going to mentor - although some will - but they have been involved with each idea or its general area. After acceptance and discussion we will identify the best available mentor for chosen tasks. By keeping the discussion open we might even find that the best mentor isn't even listed yet :-)
 
 # Project Ideas
+
+## API for Integration Tests (Headless Client?)
+
+* Difficulty: Moderate to High
+* https://github.com/MovingBlocks/Terasology/issues/2780
+* Contacts: [oniatus](http://forum.terasology.org/members/oniatus.1641), [Cervator](http://forum.terasology.org/members/cervator.2)
+* Helpful skills: Unit testing, test driven development, automated acceptance testing, QA, any other testing topic. Automated (game) environment setup. 
+
+As of the start of 2017 Terasology has several hundred unit tests and a barely implemented code coverage (25% woo!) setup in our build scripting / Jenkins. We can do better!
+
+But to move beyond very basic unit testing we need to improve our testing toolchain, both including more external tools (automated acceptance testing!) and better engine support for partial game environment launching for faster integration tests.
+
+There is a forum thread linked from the issue that covers a wealth of possibilities, but one good initial goal would be for a more complete way to launch the game client, but in a headless fashion, to simply exercise a set script of actions, asserting that all went as expected.
+
+This could relate to a few other items like a RESTful API server (which could communicate with the game server via a headless client)
+
+## Exploration World
+* Difficulty: Easy
+* https://github.com/MovingBlocks/Terasology/issues/2775
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688)  
+* Helpful skills: World generation (random noise), game design theory, building / structure architecture with some artistic flair
+
+While this is a relatively easy item the challenge will be writing an ambitious GSOC proposal that can fill a summer with what might become the most involved world to play in yet - just enabling all the suggested modules and throwing in a few random extras won't be enough!
+
+There needs to be a solid theme and feel to playing through the world. Exactly what that should be is up to the student's imagination and design/writing skills. Expect code to be focused on gameplay logic systems meant to tie the different pieces together. 
+
+This item may be suitable for combining with something else, like a unique feature that would fit well into the designed world.
+
+## World storage / phase improvements
+* Difficulty: High
+* https://github.com/MovingBlocks/Terasology/issues/2774
+* Contacts: [Cervator](http://forum.terasology.org/members/cervator.2), [Immortius](http://forum.terasology.org/members/immortius.35), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Florian](http://forum.terasology.org/members/florian.1335), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659)
+* Helpful skills: System architecture, storage methods, networking, world generation / simulation, pathfinding (AI)
+
+This is an ambitious idea that may be difficult to write a GSOC-scoped proposal for without some existing understanding of advanced topics like persistent multiplayer game servers. 
+
+However, the issue covers several large topics so with the right student and a subset of the desired features it should be doable! 
+ 
+In short: Currently Terasology stores a single world full of chunks which are cubic sections of the world made out of blocks. Entities (anything beyond primitive blocks) are loaded into a single global store, although some may be tied geographically to a specific chunk and only loaded if needed.
+
+Our goal is to expand on this so you can have geographically isolated stores, whether for distant pieces of the same world so far apart they don't need to know about each other, or entirely independent worlds in the same game.
+
+We also want to improve world setup and simulation at different scopes, so you could see a world map with cities marked without even entering the game world yet, much like browsing a Dwarf Fortress world before embarking on your adventure.
+
+## Crash/Issue reporting improvements
+* Difficulty: Moderate
+* https://github.com/MovingBlocks/Terasology/issues/2765
+* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [Cervator](http://forum.terasology.org/members/cervator.2), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659)
+* Helpful skills: User interface design, user experience (UX), library design, issue reporting, troubleshooting, data analysis
+
+We have a [CrashReporter](https://github.com/MovingBlocks/CrashReporter) project that allows users that crash an easy way to retrieve log files and submit an error report - but manually, merely aided by the CR.
+
+This item would take it a step further to do automatic return of analytics to some back-end system we control, so we can easily see related error reports and spot patterns like all crashes of one type coming from a particular OS or video card.
+
+There are existing frameworks that support such efforts, part of this idea would be researching what's available and writing a proposal for how to achieve this for Terasology
+
+A closely related idea focuses on making more details available while this is more for reporting it better.
+
+## VR-oriented gameplay elements
+* Difficulty: Moderate to High
+* https://github.com/MovingBlocks/Terasology/issues/2761 (may change to a newer issue), see also https://github.com/MovingBlocks/Terasology/issues/2111
+* Contacts: [indianajohn](hhttps://github.com/indianajohn), [manu3d](http://forum.terasology.org/members/manu3d.1256), [tdgunes](http://forum.terasology.org/members/tdgunes.1665)
+* Helpful skills: VR, 3D graphics, mathematics, user interface design, user experience (UX)
+* **Extra:** Requires access to a VR headset of your own, possibly with extras like motion controllers (could go well with the Leap Motion idea)
+
+This item naturally requires the student to actually have access to virtual reality gear, but on the plus side odds are then good you've already tinkered with VR development too! If not then probably skip this item :-)
+
+With existing exposure to VR development this item may only be of moderate difficulty, although the specifics depend on the target VR experience you aim for. 
+
+The goal for the idea is providing some sort of VR specific gameplay, which will most likely include developing the supporting in-game user interface to allow regular players with VR gear to experience the content naturally.
+
+## Enhancements for our Genome system
+
+* Difficulty: Easy to Moderate
+* https://github.com/MovingBlocks/Terasology/issues/2765
+* Contacts: [xtariq](http://forum.terasology.org/members/xtariq.1697), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659), [Josharias](http://forum.terasology.org/members/josharias.1201)
+* Helpful skills: Game design, biology
+
+Fairly open and possibly small idea. We have a Genome module allowing for basic tracking of mutations and other fun genetics related stuff, but it isn't being used for much.
+
+Plenty of potential on this item but the student will have to write up an interesting proposal to cover most the details. Likely this will end up involving plant breeding, animal husbandry, or even mutations applied to the player somehow.
+
+Some similar projects from the past exist in various states of completion, such as http://forum.terasology.org/threads/flower-generation.863
+
+This item could potentially be combined with another idea, like Anatomy or the advanced plant growth simulator
+
+## Light & Shadow
+
+* Difficulty: Easy to Moderate
+* https://github.com/MovingBlocks/Terasology/issues/2576
+* Contacts: [SuperSnark](http://forum.terasology.org/members/supersnark.14), [glasz](http://forum.terasology.org/members/glasz.66), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [oniatus](http://forum.terasology.org/members/oniatus.1641),  [Josharias](http://forum.terasology.org/members/josharias.1201)
+* Helpful skills: Game design, Blender, 3D modelling, world generation, AI
+
+Our Light & Shadow concept is the oldest design we have with the most available game assets, however the game world itself isn't really prepared yet.
+
+While we still lack key features in combat and meaningful PvP to achieve full replayable content with L&S at a scope suitable for GSOC the world setup should be doable, including many of the central gameplay features like base setup and maintenance. 
+
+## Player avatar selection
+
+* Difficulty: Easy
+* https://github.com/MovingBlocks/Terasology/issues/2476
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
+* Helpful skills: User interface design
+
+Fairly straight forward item that can be extended as necessary to fit GSOC scope. Add support for having the player configure their avatar of choice, possibly overridden by certain gameplay templates that put restrictions on what the player can play as.
+
+Closely related with the Customizable characters, naturally, but that item is more about the support while this is about configuration. Ideally they'd be done together.
+
+## Exposre the game server for something other than a regular player
+
+* Difficulty: Moderate to High
+* https://github.com/MovingBlocks/Terasology/issues/2436
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Cervator](http://forum.terasology.org/members/cervator.2), [Nihal](http://forum.terasology.org/members/nihal-singh.1869)
+* Helpful skills: Web development, networking
+
+This item started as a request for a RESTful API server facade and we have an initial attempt at https://github.com/MovingBlocks/FacadeServer
+
+However, two main observations came from initial work on the topic:
+
+* It may make more sense to first allow for a different kind of player to connect to the server regularly, so a possible web facade could be using such a headless player to run commands in-game regularly. Another example would be an observer player
+* We need to actually have some use cases for interesting features to base on this. Some types of server management might be easier to control via grabbing standard in/out on command line.
+
+Any student interested in this item should be sure to spend extra time discussing the possibilities with the community first. It may be possible to write a proposal mixing together elements from this item, the server management tool item, and/or the improved testing setup
 
 ## Customizable characters
 * Difficulty: High
 * https://github.com/MovingBlocks/Terasology/issues/2239
-* Currently  of the players is just
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/),
-* Helpful skills: 3D graphics, Modelling, mathematics, Java, good machine that can run IDE, server and multiple clients
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [glasz](http://forum.terasology.org/members/glasz.66)
+* Helpful skills: 3D graphics, 3D Modelling, Blender
 
-While terasology already supports animated meshes, they don't get currently used for the player controlled character yet.
+While Terasology already supports animated meshes, they don't get currently used for the player controlled character yet.
 
-Thus if you view another player in multiplayer you see just a place holder mesh.
+Thus if you view another player in multiplayer you see just a place holder monkey head mesh.
 
-Since the character is something players identify themself with it should be made good looking and customizeable.
+Since the character is something players identifies with it should be made good looking and customizable.
 
 Some brain storming in that area:
 
-*The armor of the player could be made of many small parts that can be idivually chosen and added
+*The armor of the player could be made of many small parts that can be individually chosen and added
 * An item/NPC could allow the modification, form and color of the hair
 * The face could be based on many small parameters. e.g. one parameter controls the form of the mouth, the other the color and form of the eyes, etc. (even if it may just be a single pixle)
 
-Ideally of course the API for generating the customizable model should be separated from the ingame mechanism to activate it, so that alternative activation strategies are possible.
-
-
-## Improved particle systems
-
-* https://github.com/MovingBlocks/Terasology/issues/2208
-* Difficulty: Intermediate
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: 3D graphics, LWJGL, OpenGL, rendering, mathematics, Java
-
-Terasology has a basic particle system implementation. It could be extended to support advanced features like particles that leave a trails.
-
-#### Ribbons
-
-Examples of ribbon like effects in other games/engines:
-
-* http://docs.runicgames.com/wiki/Missile_Particles_and_Ribbons
-* https://docs.unrealengine.com/latest/INT/Engine/Rendering/ParticleSystems/Reference/TypeData/Ribbon/index.html
-
-Those could be used to make spell like effects.
-
-#### Force fields
-
-Other advanced features could be force fields that change the direction of particles. Like for example force fields in blender:
-
-* https://www.blender.org/manual/de/physics/force_fields.html
-
-#### Animated particles
-
-Particles could have an animation that is based on a tile map and that plays in a loop.
-
-## Updated Oculus Rift support and/or alternative HMDs
-
-* https://github.com/MovingBlocks/Terasology/issues/2111
-* Difficulty: Advanced (requires access to an Oculus Rift or alternative HMD)
-* Contacts: [Cervator](http://forum.terasology.org/members/cervator.2), [Immortius](http://forum.terasology.org/members/immortius.35), [begla](http://forum.terasology.org/members/begla.1)
-* Helpful skills: Rendering, familiarity with VR, UX
-
-Our Oculus Rift support hasn't yet been updated from the DK1 model where it [worked quite well](https://www.youtube.com/watch?v=nNsN_konRbs). We have our own [wrapper](https://github.com/MovingBlocks/TeraOVR) but it needs to be updated with the latest Oculus SDK.
-
-Beyond the Oculus there are now several alternatives and in particular the [OSVR](http://www.osvr.org/) and [OpenVR](https://en.wikipedia.org/wiki/OpenVR) initiatives. Expanding our support in a generic fashion would be ideal so different headsets work.
-
-We should also take more advantage of what VR offers, beyond just enabling head turning, and highlight these for contributors that may be able to utilize extra features with their content.
+Ideally of course the API for generating the customizable model should be separated from the in-game mechanism to activate it, so that alternative activation strategies are possible.
 
 ## Renovation for MasterOfOreon
 
 * https://github.com/MovingBlocks/Terasology/issues/2078
-* Difficulty: Intermediate
-* Contacts: [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215) 
+* Difficulty: Moderate
+* Contacts: [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215), [Cervator](http://forum.terasology.org/members/cervator.2)
 * Helpful skills: AI, UI
 
 The MOO module contains a basic command menu akin to how you manage your dwarves in Dwarf Fortress. While a few very basic functions work most of the menu options remain unimplemented (and somewhat awkward to use).
 
 We need somebody to help modernize it (replacing a dependency on the old Miniion module) and flesh it out further to arrive at some DF-inspired gameplay within Terasology, managing creatures in a sensible fashion.
 
+The DynamicCities module may integrate well with this item as it already has population-based cities - they just need to be populated by something!
+
 ## Physics-based combat system
 
 * https://github.com/MovingBlocks/Terasology/issues/2072
-* Difficulty: Intermediate
-* Contacts: [Aherber](http://forum.terasology.org/members/aherber.57/), [glasz](http://forum.terasology.org/members/glasz.66), [nh_99](http://forum.terasology.org/members/nh_99.1095) 
+* Difficulty: Moderate
+* Contacts: [Anthodeus](http://forum.terasology.org/members/anthodeus.1703), [glasz](http://forum.terasology.org/members/glasz.66), [nh_99](http://forum.terasology.org/members/nh_99.1095), 
 * Helpful skills: AI, physics, 3D modelling
 
 We had a nearly complete physics-based system back in the legacy days, see the linked issue for details. While that was never merged and may be too out of date at this point the concept was sound and neat, going especially well with the anatomy system mentioned below.
@@ -136,44 +224,15 @@ In theory for somebody familiar with game physics this might not be terribly dif
 ## Behavior tree renovation / documentation
 
 * https://github.com/MovingBlocks/Terasology/issues/2070
-* Difficulty: Intermediate
-* Contacts: [synopia](http://forum.terasology.org/members/synopia.1101), [florian](http://forum.terasology.org/members/florian.1335/), [oniatus](http://forum.terasology.org/members/oniatus.1641/)
+* Difficulty: Moderate
+* Contacts: [synopia](http://forum.terasology.org/members/synopia.1101), [florian](http://forum.terasology.org/members/florian.1335/), [oniatus](http://forum.terasology.org/members/oniatus.1641), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103)
 * Helpful skills: AI, domain specific languages, Groovy
 
 We have a working behavior tree based AI system in the game complete with an editor UI! Very cool and powerful, with a [neat demo video](https://www.youtube.com/watch?v=gPwBSwq4_mg)
 
-However, it hasn't aged gracefully and lacks features. Synopia started a rewrite with trees defined in Groovy in modules rather than in the engine (preferred) and was nearly done before running out of time.
+However, it hasn't aged gracefully and lacks features. Synopia started a rewrite with trees defined in Groovy in modules rather than in the engine (preferred) and was nearly done before running out of time. A later rewrite/port was done by MarcinSc, also detailed in the issue.
 
 The issue has a wealth of added details but in essence the system needs a nice overhaul with better documentation and tutorial work especially to make it more approachable for regular content developers needing AI.
-
-## API for Integration Tests
-
-* _no issue yet_
-* Difficulty: Intermediate
-* Contacts: [oniatus](http://forum.terasology.org/members/oniatus.1641/)
-* Helpful skills: Experience with unit testing and/or TDD
-
-Most of the features, especially for multiplayer are tested in test sessions or short local test plans. However, this is expensive to reproduce and takes longer to find and fix bugs.
-The goal of this task would be to extract the API for starting a game with any configuration in singleplayer, headless or local hosted multiplayer mode and provide a facade to interact with the world and verify values in unit tests.
-
-```
-Server server = new HeadlessServer(...);
-Client client = new Client(...);
-server.register(client);
-client.send(any event);
-assertThat(server.getEntity(...).getComponent(...).value,is(42));
-```
-The task can be splitted in smaller steps:
-
-1. Understand what happens when a player starts a game or connects to a server
-2. Implement a facade to perform the steps without manual interaction
-3. Implement options to interact with the game (sending events should cover most of the cases)
-4. Add options to receive values from the game and verify them in unit tests
-
-## DAG-based Rendering Pipelines
-
-* https://github.com/MovingBlocks/Terasology/issues/1741
-* In progress for GSOC 2016!
 
 ## Game / saved world / module preview image content
 
@@ -195,7 +254,7 @@ For bonus points this could be extended into easy screenshot uploading (to imgur
 ## Improve visibility of missing resource scenarios and general user reporting
 
 * https://github.com/MovingBlocks/Terasology/issues/1402
-* Difficulty: Easy to intermediate (depending on how deep you go down the rabbit hole)
+* Difficulty: Easy to Moderate (depending on how deep you go down the rabbit hole)
 * Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
 * Helpful skills: familiarity with debugging, application lifecycle (initialization, disposal, etc), awareness of user report support frameworks
 
@@ -207,27 +266,12 @@ However, some issues are subtle and non-fatal, like some missing resources just 
 
 Frameworks exist for better reporting of errors, warnings, metrics, and so on, sending them automatically to a database (if the user opts in). This would be a good next step.
 
-## Agent-based simulation of land usage
-
-* https://github.com/MovingBlocks/Terasology/issues/944
-* In progress for GSOC 2016!
-* Difficulty: Intermediate (most concept work already done, sample code available)
-* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
-* Helpful skills: knowledge of procedural generation, advanced mathematics, AI
-
-In order to define and place high-level structures in generated worlds, different usage areas must be identified. Different areas are preferable for one type of land usage or another.
-
-Using the ContourTracer, different terrain features can be explicitly referenced (e.g. polygon shapes of lakes, forests, deserts, etc). 
-
-Based on a set of environment-aware agents, the usage of these areas can be simulated.
-As a result, farms would be settled in grassland areas while fishing lodges are placed at the shore.
-
-On a different level, the location of entire settlements could be derived based on some simulation of optimality constraints.
+A newer issue/idea focuses on automatic reporting of the details back to a back-end system, this item should focus more on gathering more information. Ideally they should be done together.
 
 ## Noise-based generation of distinguishable terrain features
 
 * https://github.com/MovingBlocks/Terasology/issues/943
-* Difficulty: Intermediate (most concept work already done, sample code available)
+* Difficulty: Moderate (most concept work already done, sample code available)
 * Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103)
 * Helpful skills: knowledge of procedural generation, advanced mathematics, terrain generation
 
@@ -245,7 +289,7 @@ Sorted by difficulty, desired regions are: grassland, ocean, dessert, forest, mo
 ## Leap Motion implementation
 
 * https://github.com/MovingBlocks/Terasology/issues/934
-* Difficulty: Intermediate (and need to have a Leap Motion Controller)
+* Difficulty: Moderate (and need to have a Leap Motion Controller)
 * Contacts: [Cervator](http://forum.terasology.org/members/cervator.2), [nh_99](http://forum.terasology.org/members/nh_99.1095), [begla](http://forum.terasology.org/members/begla.1)
 * Helpful skills: user interface design, user experience (UX), library design
 
@@ -255,10 +299,12 @@ While Terasology isn't really super apt for motion control there are some intere
 
 A few existing contributors have Leap units (we've had some good contact with the company - they actually reached out to us first!) and some additionally have Oculus Rifts, which we can also support, so there could be some interesting combination potential there like Leap VR... :-)
 
+This item might go well with our VR item.
+
 ## Mobile server management utility
 
 * https://github.com/MovingBlocks/Terasology/issues/929
-* Difficulty: Intermediate
+* Difficulty: Moderate
 * Contacts: [Immortius](http://forum.terasology.org/members/immortius.35), [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215)
 * Helpful skills: mobile development (Android, _maybe_ iOS), web services, server software administration, user interface design
 
@@ -268,26 +314,12 @@ Work on this item would go hand-in-hand with actual server configuration options
 
 There are likely existing similar utilities for administering MC servers that could be used for inspiration.
 
-## Standalone NUI editor
-
-* https://github.com/MovingBlocks/Terasology/issues/849
-* In progress for GSOC 2016!
-* Difficulty: Easy (to intermediate if supporting bonus features)
-* Contacts: [Immortius](http://forum.terasology.org/members/immortius.35), [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215), [synopia](http://forum.terasology.org/members/synopia.1101)
-* Helpful skills: user interface design, library design, JSON
-
-We use our own "New UI" framework authored by Immortius. It works great but still relies on plain editing in text files and running the game to see how it turns out :-)
-
-A standalone editor with a preview option would be an excellent utility for developers/modders and might also help NUI stand out as a library should it get extracted from the engine one day.
-
-Bonus features could involve expanding into non-traditional GUI elements like those that would help support touch screen and other alternatives.
-
-Immortius in particular knows the architecture well, along with a few others getting used to the framework.
+There is another item/idea focused on expanding the ability to connect to a game server, which may be required for this item to work.
 
 ## Anatomy system
 
 * https://github.com/MovingBlocks/Terasology/issues/465
-* Difficulty: Easy to intermediate depending on selection of features
+* Difficulty: Easy to Moderate depending on selection of features
 * Contacts: Assorted, [Aherber](http://forum.terasology.org/members/aherber.57/) (original combat author) if he can be reached, [glasz](http://forum.terasology.org/members/glasz.66) (models), [Immortius](http://forum.terasology.org/members/immortius.35), [UltimateBudgie](http://forum.terasology.org/members/ultimatebudgie.1205) (hunger)
 * Helpful skills: biology, 3D modelling, Blender, JSON
 
@@ -303,41 +335,23 @@ We actually had directional damage (physics-based) in the old combat system but 
 
 A start on this could simply be defining a range of body parts in prefabs and components, differing them by creatures, and letting damage and/or effects target them randomly. Perhaps a ragdoll type display in-game showing affected parts of the body. Maybe a relation to the existing hunger system.
 
-## Android / OUYA compatibility
-
-* https://github.com/MovingBlocks/Terasology/issues/464
-* Difficulty: Hard (or easier for smaller pieces like touchscreen or controller support on Windows)
-* Contacts: [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215), [Immortius](http://forum.terasology.org/members/immortius.35), [begla](http://forum.terasology.org/members/begla.1), [Cervator](http://forum.terasology.org/members/cervator.2), [MrBarsack](http://forum.terasology.org/members/mrbarsack.282)
-* Helpful skills: Android development, advanced Java (annotations, bytecode manipulation, memory management), LibGDX, user experience (UX)
-
-Cervator has a founder account and dev special OUYA so it would be nice if we were to put that to use one day! :D
-
-Android compatibility is not a topic for the faint of heart, even if we're already in Java. We're abstracting LWJGL/OpenGL out of the engine to support different facades/renderers, possibly moving to LibGDX to support Android one day. There are also other parts of the code like our heavy usage of annotations or bytecode manipulation that could run into trouble on Android's flavor of Java.
-
-mkienenb has started a 2D version of Terasology displayed in AWT that is our first added facade - this may be a very good exercise in developing the facade concept further and may even make some initial inroads on Android easier.
-
-There are different pieces / stages to this implementation:
-
-* Developing a touchscreen UI (tablets, or even standalone touch screens).
-* Basic Android implementation able to do something with the engine or worlds (not necessarily full 3D display - like starting with a 2D AWT style facade)
-* Game functional normally on Android
-* Expanded options on OUYA with its local multiplayer options and controllers (could also theoretically develop support for controllers on PC)
-
-*Update:* The OUYA is essentially dead as of February 2016, alas. There is a replacement/continuation by Razer (their Forge TV micro-console). Basic Android support would come first in any case.
+There is a newer item closely related to this focusing on the Genome module. Ideally the two would be done together, they may be too small alone.
 
 ## New rendering approach for very far distances
 
 * https://github.com/MovingBlocks/Terasology/issues/319
-* Difficulty: Unknown (intermediate or even straight forward for a fellow 3D wizard?)
+* Difficulty: Unknown (moderate or even straight forward for a fellow 3D wizard?)
 * Contacts: [begla](http://forum.terasology.org/members/begla.1), [KaiKratz](http://forum.terasology.org/members/kai-kratz.53), [Immortius](http://forum.terasology.org/members/immortius.35), [manu3d](http://forum.terasology.org/members/manu3d.1256)
 * Helpful skills: 3D graphics, LWJGL, OpenGL, rendering
 
 This calls for a new rendering technique to support showing the world beyond normally visible chunks (where every block is rendered). The more distant detail would have to be reduced in some fashion to display the world in a more simplistic fashion at range. While there is a little more detail in the issue begla or KaiKratz would probably need to be consulted for more details, or any other 3D wizard we have with the know-how :-)
 
+*Note:* This is a very old item and may be blocked waiting for more progress on https://github.com/MovingBlocks/Terasology/issues/2547 - it may be possible to start working on it. Contact Manu3d!
+
 ## Port advanced organic growth simulator from Python
 
 * https://github.com/MovingBlocks/Terasology/issues/218
-* Difficulty: Intermediate (most concept work already done, sample Python code available)
+* Difficulty: Moderate (most concept work already done, sample Python code available)
 * Contacts: [Woodspeople](http://forum.terasology.org/members/woodspeople.34), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103), [glasz](http://forum.terasology.org/members/glasz.66), [ddr2](http://forum.terasology.org/members/ddr2.178), [ahoehma](http://forum.terasology.org/members/ahoehma.801)
 * Helpful skills: Python, procedural generation, biology
 
@@ -357,7 +371,7 @@ Any additional detail in the original plant simulator could be considered for ex
 ## Advanced and dynamic geology based on plate tectonics
 
 * https://github.com/MovingBlocks/Terasology/issues/141
-* Difficulty: Hard (more supporting systems needed, possible interaction with native C code)
+* Difficulty: High (more supporting systems needed, possible interaction with native C code)
 * Contacts: [Laurimann](http://forum.terasology.org/members/laurimann.586), [Nym Traveel](http://forum.terasology.org/members/nym-traveel.213), [Immortius](http://forum.terasology.org/members/immortius.35), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103), [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
 * Helpful skills: geology, procedural generation, advanced mathematics, advanced Java (dealing with native code)
 
