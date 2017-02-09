@@ -159,7 +159,7 @@ Fairly straight forward item that can be extended as necessary to fit GSOC scope
 
 Closely related with the Customizable characters, naturally, but that item is more about the support while this is about configuration. Ideally they'd be done together.
 
-## Exposre the game server for something other than a regular player
+## Expose the game server for something other than a regular player
 
 * Difficulty: Moderate to High
 * https://github.com/MovingBlocks/Terasology/issues/2436
