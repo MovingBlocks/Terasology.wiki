@@ -397,3 +397,22 @@ An important aspect of debugging these issues is to isolate and identify the ren
 First of all, it is hardcoded and does not take advantage of the new, node-based, extensible architecture of the renderer. Second, a number of nodes may write to the same FBO but the current system visualizes the content of the FBO only at the end of the frame: ideally we'd want to be able to inspect the contribution of each node to that FBO separately. Third, the current system visualizes the color attachments of the various FBOs but does not allow inspection of other important attachments, for example depth and stencil buffers. Finally the current system displays the content of an attachment and only that: there is no label allowing the user to uniquely identify the visualized attachment nor additional metadata such as attachment type, size in pixels, size in memory and other useful information.
 
 If you are interested in this particular problem, please engage in a discussion in the space provided by [issue 2795](https://github.com/MovingBlocks/Terasology/issues/2795).
+
+## GPU-based Occlusion Queries to load medium-distance chunks only if they are visible
+
+* https://github.com/MovingBlocks/Terasology/issues/1710
+* Difficulty: Moderate to High
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: OpenGL, LWJGL
+
+Terasology currently loads and unloads chunks (boxes containing 32x64x32 blocks) purely depending on their distance from the player. A ViewDistance set in the Video Setting to "Moderate" for example, will trigger the loading of 13x7x13=1183 chunks centered on the player. Depending on the circumstances many of these will be invisible, either because they are underground or because they are behind large obstacles such as hills and mountains.  
+
+While the chunks representing the immediate surroundings of the player will probably need to be always loaded (so that the player can interact or perceive entities in her proximity even if they are behind obstacles), Terasology would benefit from loading medium-distance chunks only if they are visible from the point of view of the player or other significant point of views (i.e. the shadow map camera). 
+
+By using GPU-based occlusion queries it could be possible to limit the number of chunks loaded by verifying that the bounding box of a chunk (a 32x64x32 box) is effectively visible given the geometry rendered so far. If it is the chunk gets loaded and rendered, if it isn't, the chunk remains in a "loadable" state until it is no longer occluded or until the player gets close enough to it.
+
+By using this technique on average we could be able to reduce the number of loaded chunks for a given view distance or extend the view distance maintaining the number of loaded chunks.
+
+If you are interested on working on this particular challenge please engage in the discussion space provided by [issue 1710](https://github.com/MovingBlocks/Terasology/issues/1710).
+
+
