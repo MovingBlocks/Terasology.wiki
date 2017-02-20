@@ -382,3 +382,18 @@ This item is for generating a world based on plate tectonics such as provided by
 * Placement in the world of volcanic and other interesting biomes related to tectonics
 
 An actual study of the involved sciences is best left to surfing Wikipedia although a certain level of artistic creativity to enhance gameplay value would be welcome :-)
+
+## Renderer Visual Debugging System
+
+* https://github.com/MovingBlocks/Terasology/issues/2795
+* Difficulty: Moderate to High
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: OpenGL, LWJGL
+
+Terasology uses a deferred renderer: every frame it renders a number of separate layers (stored in FBO attachments) which are combined to produce the image seen on the display. Existing bugs or newly introduced bugs affecting the rendered will tend to negatively affect its visual output. 
+
+An important aspect of debugging these issues is to isolate and identify the rendering node that introduces the problem. Currently, we have a visual debugging system in place, displaying the content of a number of FBO attachments when enabled. The current system has a number of shortcomings however. 
+
+First of all, it is hardcoded and does not take advantage of the new, node-based, extensible architecture of the renderer. Second, a number of nodes may write to the same FBO but the current system visualizes the content of the FBO only at the end of the frame: ideally we'd want to be able to inspect the contribution of each node to that FBO separately. Third, the current system visualizes the color attachments of the various FBOs but does not allow inspection of other important attachments, for example depth and stencil buffers. Finally the current system displays the content of an attachment and only that: there is no label allowing the user to uniquely identify the visualized attachment nor additional metadata such as attachment type, size in pixels, size in memory and other useful information.
+
+If you are interested in this particular problem, please engage in a discussion in the space provided by [issue 2795](https://github.com/MovingBlocks/Terasology/issues/2795).
