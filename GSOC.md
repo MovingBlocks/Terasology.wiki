@@ -125,7 +125,7 @@ The goal for the idea is providing some sort of VR specific gameplay, which will
 ## Enhancements for our Genome system
 
 * Difficulty: Easy to Moderate
-* https://github.com/MovingBlocks/Terasology/issues/2765
+* https://github.com/MovingBlocks/Terasology/issues/2648
 * Contacts: [xtariq](http://forum.terasology.org/members/xtariq.1697), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659), [Josharias](http://forum.terasology.org/members/josharias.1201)
 * Helpful skills: Game design, biology
 
