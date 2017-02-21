@@ -420,12 +420,12 @@ If you are interested on working on this particular challenge please engage in t
 * (git issue to be opened)
 * Difficulty: Moderate to High
 * Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: Calculus (matrices), Entity System (ES)
+* Helpful skills: Matrices, Entity System (ES)
 
 Currently Terasology has one main camera: the player camera. Under the hood a number of classes such as PerspectiveCamera provide its implementation. 
 
-Ideally however, cameras would be data-only components attached to entities - i.e. the player entity. Systems would then be responsible for manipulating the components, i.e. updating or retrieving their data as needed - in line with how much of Terasology works and line with its ES-based architecture.
+Ideally however, cameras would be data-only components attached to entities - i.e. the player entity. Systems would then be responsible for manipulating the components, i.e. updating or retrieving their data as needed - in line with how much of Terasology works and in line with its ES-based architecture.
 
-This project involves a fair amount of Calculus as camera implementations are ripe with 4x4 matrices and operations on them. Assuming a student with a good knowledge of Calculus this aspect might not be as big as challenge. Cameras crop up in many location in the codebase however. Replacing the existing camera-related code with code taking advantage of an ES-based cameras architecture will likely require a challenging amount of delicate integration work.
+This project involves a fair amount of Math as camera implementations are ripe with 4x4 matrices and operations on them. Assuming a student with a good knowledge of matrices this aspect might not be as big as challenge. Cameras crop up in many location in the codebase however. Replacing the existing camera-related code with code taking advantage of an ES-based cameras architecture will likely require a challenging amount of delicate integration work.
 
 
