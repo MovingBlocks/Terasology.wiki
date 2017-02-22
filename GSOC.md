@@ -52,6 +52,34 @@ Here is a more step-by-step guide:
 
 # Project Ideas
 
+## Cameras as components
+
+* https://github.com/MovingBlocks/Terasology/issues/2797
+* Difficulty: Moderate to High
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: Matrices, Entity System (ES)
+
+Currently Terasology has one main camera: the player camera. Under the hood a number of classes such as PerspectiveCamera provide its implementation. 
+
+Ideally however, cameras would be data-only components attached to entities - i.e. the player entity. Systems would then be responsible for manipulating the components, i.e. updating or retrieving their data as needed - in line with how much of Terasology works and in line with its ES-based architecture.
+
+This project involves a fair amount of Math as camera implementations are ripe with 4x4 matrices and operations on them. Assuming a student with a good knowledge of matrices this aspect might not be as big as challenge. Cameras crop up in many location in the codebase however. Replacing the existing camera-related code with code taking advantage of an ES-based cameras architecture will likely require a challenging amount of delicate integration work.
+
+## Renderer Visual Debugging System
+
+* https://github.com/MovingBlocks/Terasology/issues/2795
+* Difficulty: Moderate to High
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: OpenGL, LWJGL
+
+Terasology uses a deferred renderer: every frame it renders a number of separate layers (stored in FBO attachments) which are combined to produce the image seen on the display. Existing bugs or newly introduced bugs affecting the rendered will tend to negatively affect its visual output. 
+
+An important aspect of debugging these issues is to isolate and identify the rendering node that introduces the problem. Currently, we have a visual debugging system in place, displaying the content of a number of FBO attachments when enabled. The current system has a number of shortcomings however. 
+
+First of all, it is hardcoded and does not take advantage of the new, node-based, extensible architecture of the renderer. Second, a number of nodes may write to the same FBO but the current system visualizes the content of the FBO only at the end of the frame: ideally we'd want to be able to inspect the contribution of each node to that FBO separately. Third, the current system visualizes the color attachments of the various FBOs but does not allow inspection of other important attachments, for example depth and stencil buffers. Finally the current system displays the content of an attachment and only that: there is no label allowing the user to uniquely identify the visualized attachment nor additional metadata such as attachment type, size in pixels, size in memory and other useful information.
+
+If you are interested in this particular problem, please engage in a discussion in the space provided by [issue 2795](https://github.com/MovingBlocks/Terasology/issues/2795).
+
 ## API for Integration Tests (Headless Client?)
 
 * Difficulty: Moderate to High
@@ -234,6 +262,25 @@ However, it hasn't aged gracefully and lacks features. Synopia started a rewrite
 
 The issue has a wealth of added details but in essence the system needs a nice overhaul with better documentation and tutorial work especially to make it more approachable for regular content developers needing AI.
 
+## GPU-based Occlusion Queries to load medium-distance chunks only if they are visible
+
+* https://github.com/MovingBlocks/Terasology/issues/1710
+* Difficulty: Moderate to High
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: OpenGL, LWJGL
+
+Terasology currently loads and unloads chunks (boxes containing 32x64x32 blocks) purely depending on their distance from the player. A ViewDistance set in the Video Setting to "Moderate" for example, will trigger the loading of 13x7x13=1183 chunks centered on the player. Depending on the circumstances many of these will be invisible, either because they are underground or because they are behind large obstacles such as hills and mountains.  
+
+While the chunks representing the immediate surroundings of the player will probably need to be always loaded (so that the player can interact or perceive entities in her proximity even if they are behind obstacles), Terasology would benefit from loading medium-distance chunks only if they are visible from the point of view of the player or other significant point of views (i.e. the shadow map camera). 
+
+By using GPU-based occlusion queries it could be possible to limit the number of chunks loaded by verifying that the bounding box of a chunk (a 32x64x32 box) is effectively visible given the geometry rendered so far. If it is the chunk gets loaded and rendered, if it isn't, the chunk remains in a "loadable" state until it is no longer occluded or until the player gets close enough to it.
+
+By using this technique on average we could be able to reduce the number of loaded chunks for a given view distance or extend the view distance maintaining the number of loaded chunks.
+
+This item on its own may be too small to fit GSOC scope well. It could be combined with improved chunk sorting (side-item for the world storage idea) or maybe the new approach for far rendering.
+
+If you are interested on working on this particular challenge please engage in the discussion space provided by [issue 1710](https://github.com/MovingBlocks/Terasology/issues/1710).
+
 ## Game / saved world / module preview image content
 
 * https://github.com/MovingBlocks/Terasology/issues/1487
@@ -382,50 +429,3 @@ This item is for generating a world based on plate tectonics such as provided by
 * Placement in the world of volcanic and other interesting biomes related to tectonics
 
 An actual study of the involved sciences is best left to surfing Wikipedia although a certain level of artistic creativity to enhance gameplay value would be welcome :-)
-
-## Renderer Visual Debugging System
-
-* https://github.com/MovingBlocks/Terasology/issues/2795
-* Difficulty: Moderate to High
-* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: OpenGL, LWJGL
-
-Terasology uses a deferred renderer: every frame it renders a number of separate layers (stored in FBO attachments) which are combined to produce the image seen on the display. Existing bugs or newly introduced bugs affecting the rendered will tend to negatively affect its visual output. 
-
-An important aspect of debugging these issues is to isolate and identify the rendering node that introduces the problem. Currently, we have a visual debugging system in place, displaying the content of a number of FBO attachments when enabled. The current system has a number of shortcomings however. 
-
-First of all, it is hardcoded and does not take advantage of the new, node-based, extensible architecture of the renderer. Second, a number of nodes may write to the same FBO but the current system visualizes the content of the FBO only at the end of the frame: ideally we'd want to be able to inspect the contribution of each node to that FBO separately. Third, the current system visualizes the color attachments of the various FBOs but does not allow inspection of other important attachments, for example depth and stencil buffers. Finally the current system displays the content of an attachment and only that: there is no label allowing the user to uniquely identify the visualized attachment nor additional metadata such as attachment type, size in pixels, size in memory and other useful information.
-
-If you are interested in this particular problem, please engage in a discussion in the space provided by [issue 2795](https://github.com/MovingBlocks/Terasology/issues/2795).
-
-## GPU-based Occlusion Queries to load medium-distance chunks only if they are visible
-
-* https://github.com/MovingBlocks/Terasology/issues/1710
-* Difficulty: Moderate to High
-* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: OpenGL, LWJGL
-
-Terasology currently loads and unloads chunks (boxes containing 32x64x32 blocks) purely depending on their distance from the player. A ViewDistance set in the Video Setting to "Moderate" for example, will trigger the loading of 13x7x13=1183 chunks centered on the player. Depending on the circumstances many of these will be invisible, either because they are underground or because they are behind large obstacles such as hills and mountains.  
-
-While the chunks representing the immediate surroundings of the player will probably need to be always loaded (so that the player can interact or perceive entities in her proximity even if they are behind obstacles), Terasology would benefit from loading medium-distance chunks only if they are visible from the point of view of the player or other significant point of views (i.e. the shadow map camera). 
-
-By using GPU-based occlusion queries it could be possible to limit the number of chunks loaded by verifying that the bounding box of a chunk (a 32x64x32 box) is effectively visible given the geometry rendered so far. If it is the chunk gets loaded and rendered, if it isn't, the chunk remains in a "loadable" state until it is no longer occluded or until the player gets close enough to it.
-
-By using this technique on average we could be able to reduce the number of loaded chunks for a given view distance or extend the view distance maintaining the number of loaded chunks.
-
-If you are interested on working on this particular challenge please engage in the discussion space provided by [issue 1710](https://github.com/MovingBlocks/Terasology/issues/1710).
-
-## Cameras as components
-
-* (git issue to be opened)
-* Difficulty: Moderate to High
-* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
-* Helpful skills: Matrices, Entity System (ES)
-
-Currently Terasology has one main camera: the player camera. Under the hood a number of classes such as PerspectiveCamera provide its implementation. 
-
-Ideally however, cameras would be data-only components attached to entities - i.e. the player entity. Systems would then be responsible for manipulating the components, i.e. updating or retrieving their data as needed - in line with how much of Terasology works and in line with its ES-based architecture.
-
-This project involves a fair amount of Math as camera implementations are ripe with 4x4 matrices and operations on them. Assuming a student with a good knowledge of matrices this aspect might not be as big as challenge. Cameras crop up in many location in the codebase however. Replacing the existing camera-related code with code taking advantage of an ES-based cameras architecture will likely require a challenging amount of delicate integration work.
-
-
