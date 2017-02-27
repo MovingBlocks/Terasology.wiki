@@ -48,6 +48,8 @@ The exception to this is when `initialOnly` is set to true and it isn't the init
 
 **Take note**: There is also the `@NoReplicate` annotation, which is the opposite of `@Replicate` annotation. It specifies that a component field should **not** be replicated. By default, all fields except Event fields are not replicated.
 
+**Take note**: Don't forget to use `entityRef.saveComponent(component)` to save change of value in the component, or the change will not replicate.
+
 ## NetworkComponent
 
 However, for updates to component fields of an entity to be replicated in a server, the entity needs to be registered on the network, which is where `NetworkComponent` comes into the picture. 
