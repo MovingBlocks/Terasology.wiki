@@ -31,7 +31,7 @@ this will create the module, and name it "MyFirstModule"
 <b>Intellij</b><br/>
 `gradlew idea`<br/>
 
-If you import any modules in the future, make sure to call this command again, to re-run the command to be able to import it into your workspace
+If you import any modules in the future, make sure to call this command again, to re-build the project files to be able to import it into your workspace
 
 ###<b>Step 4: Import your project to your workspace</b>
 <b>Eclipse</b><br/>
