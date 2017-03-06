@@ -148,7 +148,7 @@ The ComponentLibrary stores information about the components, which is used to h
 ### See Also
 
 * [Block Entity Behavior](http://forum.terasology.org/threads/block-entity-behavior.792)
-* [Systems and Components in Practice](https://github.com/MovingBlocks/Terasology/wiki/Systems-and-Components-in-Practice) - a list of modules using the ES, in order of increasing complexity
+* [ES concepts and examples](https://github.com/MovingBlocks/Terasology/wiki/Entity-system-concepts) - a smaller summary plus a list of modules using the ES, in order of increasing complexity
 
 ### Further Reading
 
