@@ -154,7 +154,7 @@ The goal for the idea is providing some sort of VR specific gameplay, which will
 
 * Difficulty: Easy to Moderate
 * https://github.com/MovingBlocks/Terasology/issues/2648
-* Contacts: [xtariq](http://forum.terasology.org/members/xtariq.1697), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659), [Josharias](http://forum.terasology.org/members/josharias.1201)
+* Contacts: [xtariq](http://forum.terasology.org/members/xtariq.1697), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659), [Josharias](http://forum.terasology.org/members/josharias.1201), [mandarj](http://forum.terasology.org/members/mandarj.1964/)
 * Helpful skills: Game design, biology
 
 Fairly open and possibly small idea. We have a Genome module allowing for basic tracking of mutations and other fun genetics related stuff, but it isn't being used for much.
@@ -163,7 +163,9 @@ Plenty of potential on this item but the student will have to write up an intere
 
 Some similar projects from the past exist in various states of completion, such as http://forum.terasology.org/threads/flower-generation.863
 
-This item could potentially be combined with another idea, like Anatomy or the advanced plant growth simulator
+A potential project would be to hook up the Genome module with the farming system. See https://github.com/Terasology/SimpleFarming/issues/46
+
+This item could potentially be combined with another idea, like Anatomy or the advanced plant growth simulator.
 
 ## Light & Shadow
 
