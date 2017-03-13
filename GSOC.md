@@ -18,7 +18,7 @@ In short [Terasology's](http://terasology.org) goal is to make a heavily extensi
 
 We plan to make a few typical game types available, like a content creation sand box mode, a twisted Alice in Wonderland style base warfare mode, a more difficult "start from scratch" world with a realistic tech tree to claw your way up while surviving, and so on.
 
-Inspiration is obviously sourced from [Minecraft](https://minecraft.net), as well as other classics like [Dwarf Fortress](www.bay12games.com/dwarves) and [Dungeon Keeper](https://en.wikipedia.org/wiki/Dungeon_Keeper). One heavy focus is making sure the world contains more realistic creatures that'll interact with the player in a number of different ways as well as develop their own societies.
+Inspiration is obviously sourced from [Minecraft](https://minecraft.net), as well as other classics like [Dwarf Fortress](http://www.bay12games.com/dwarves) and [Dungeon Keeper](https://en.wikipedia.org/wiki/Dungeon_Keeper). One heavy focus is making sure the world contains more realistic creatures that'll interact with the player in a number of different ways as well as develop their own societies.
 
 # Overall Requirements
 
