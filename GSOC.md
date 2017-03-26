@@ -52,6 +52,18 @@ Here is a more step-by-step guide:
 
 # Project Ideas
 
+## Better blender md5 exporter with some integration with Terasology
+    *https://github.com/MovingBlocks/Terasology/issues/2862
+    *Difficulty : medium
+    *helpful skills : python, blender 3D and 3d modeling basics, blender scripting basics
+
+Terasology uses ID software md5 format for animated 3D character, and blender is a favourite for creating those 3D models.
+Currently we rely on an existing blender addon to export the blender models in the md5 format. That exporter could use fixing (there are some pending issues) and improvement, and be customized to integrate some functionnalities specific to Terasology.
+    Automatizing of some technical stuff like : triangulate all faces before attempting to export, checking for loos vertices, etc…
+    Simpler animations export process : offer the possibility to build a list of animations from the action editor and export them all at once (currently you have to go through the export process again for each animation)
+    Integration with terasology : we use a prefab text file to define some AI behaviours. This file could be generated from inside blender, with a UI thing to associate easily an animation with an AI behaviour
+
+
 ## Cameras as components
 
 * https://github.com/MovingBlocks/Terasology/issues/2797
@@ -431,3 +443,4 @@ This item is for generating a world based on plate tectonics such as provided by
 * Placement in the world of volcanic and other interesting biomes related to tectonics
 
 An actual study of the involved sciences is best left to surfing Wikipedia although a certain level of artistic creativity to enhance gameplay value would be welcome :-)
+
