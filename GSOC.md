@@ -53,9 +53,10 @@ Here is a more step-by-step guide:
 # Project Ideas
 
 ## Better blender md5 exporter with some integration with Terasology
-* *[https://github.com/MovingBlocks/Terasology/issues/2862](https://github.com/MovingBlocks/Terasology/issues/2862)
-* *Difficulty : medium
-* *helpful skills : python, blender 3D and 3d modeling basics, blender scripting basics
+* [https://github.com/MovingBlocks/Terasology/issues/2862](https://github.com/MovingBlocks/Terasology/issues/2862)
+* Difficulty : medium
+* contacts : [glasz](http://forum.terasology.org/members/glasz.66/)
+* helpful skills : python, blender 3D and 3d modeling basics, blender scripting basics
 
 Terasology uses ID software md5 format for animated 3D character, and blender is a favourite for creating those 3D models.
 Currently we rely on an existing blender addon to export the blender models in the md5 format. That exporter could use fixing (there are some pending issues) and improvement, and be customized to integrate some functionnalities specific to Terasology.
