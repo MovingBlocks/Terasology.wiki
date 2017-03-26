@@ -65,6 +65,7 @@ Currently we rely on an existing blender addon to export the blender models in t
     Integration with terasology : we use a prefab text file to define some AI behaviours. This file could be generated from inside blender, with a UI thing to associate easily an animation with an AI behaviour
 
 Current exporter : [here](https://github.com/MovingBlocks/TeraMisc/tree/master/blender_addons/io_md5_exporter)
+
 A small video intro to blender scripting to show it's not that scary [here](https://www.youtube.com/watch?v=K0yb4sZ7B4g)
 
 ## Cameras as components
