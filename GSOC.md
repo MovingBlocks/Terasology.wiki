@@ -63,7 +63,7 @@ Currently we rely on an existing blender addon to export the blender models in t
     Automatizing of some technical stuff like : triangulate all faces before attempting to export, checking for loos vertices, etc…
     Simpler animations export process : offer the possibility to build a list of animations from the action editor and export them all at once (currently you have to go through the export process again for each animation)
     Integration with terasology : we use a prefab text file to define some AI behaviours. This file could be generated from inside blender, with a UI thing to associate easily an animation with an AI behaviour
-
+Current exporter : [here](https://github.com/MovingBlocks/TeraMisc/tree/master/blender_addons/io_md5_exporter)
 
 ## Cameras as components
 
