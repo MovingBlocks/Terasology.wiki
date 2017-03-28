@@ -12,7 +12,7 @@
   - [[Develop Modules|Developing-Modules]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
-  - [[Use IRC|Using-Irc]]
+  - [[Using IRC|Using-Irc]]
 
 ### Developer/Modder Guides
   - Art
