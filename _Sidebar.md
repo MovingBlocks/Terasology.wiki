@@ -16,6 +16,7 @@
 
 ### Developer/Modder Guides
   - Art
+    - [[How to create animated models for terasology with Blender| Exporting model from Blender]]
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Collada Models]]
     - [[Textures]]
