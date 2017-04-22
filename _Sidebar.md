@@ -16,7 +16,7 @@
 
 ### Developer/Modder Guides
   - Art
-    - [[Creation of animated models with Blender|How to create animated models for terasology with Blender]]
+    - [Creation of animated models with Blender](https://github.com/MovingBlocks/TeraMisc/blob/master/blender_addons/io_md5_exporter/tutorial/Tutorial.md)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Collada Models]]
     - [[Textures]]
