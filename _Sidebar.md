@@ -4,6 +4,7 @@
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Common Issues]]
+  - [[Setup a headless server]]
 
 ### Developer/Modder Intro
   - [[Quick Start|Dev-Setup]]
