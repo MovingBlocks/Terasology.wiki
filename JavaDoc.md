@@ -73,7 +73,7 @@ Do not use @code for null, true or false. The concepts of null, true and false a
 
 Almost all methods take in a parameter, return a result or both. The @param and @return features specify those inputs and outputs. The @throws feature specifies the thrown exceptions. The @param entries should be specified in the same order as the parameters. The @return should be after the @param entries, followed by @throws.
 
-Use @param for generics. If a class or method has generic type parameters, then these should be documented. The correct approach is an @param tag with the parameter name of <T> where T is the type parameter name.
+Use @param for generics. If a class or method has generic type parameters, then these should be documented. The correct approach is an @param tag with the parameter name of &lt;T&gt; where T is the type parameter name.
 
 Use one blank line before @param. There should be one blank line between the Javadoc text and the first @param or @return. This aids readability in source code.
 
