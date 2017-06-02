@@ -33,6 +33,7 @@
       - [[Shape Architecture]]
       - [[Block Shapes in Blender]]
       - [[Entity System Architecture]]
+      - [[Entities, Components and Events on the Network]]
       - [[Events]]
       - [[Events and Systems]]
     - Conventions
