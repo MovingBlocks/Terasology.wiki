@@ -4,7 +4,7 @@ To get started with coding for Terasology just have a Java 8 SDK handy, and idea
 ## Quick start
 
 * Fork https://github.com/MovingBlocks/Terasology and clone your fork to a local workspace
-* If you want to work on any modules fetch them using `gradlew fetchModuleName` with `Name` being the module, or create one with `gradlew createModuleName`
+* If you want to work on any modules fetch them using `gradlew fetchModuleName` with `Name` being the module, or create one with `gradlew createModuleName` (example: fetchModulePotions, not fetchPotions)
   * For instance you can run `gradlew fetchModulePortals fetchModuleSpawning fetchModuleOreons` to get all three in one go
 * Run `gradlew idea` and load the resulting project into IntelliJ (don't import via Gradle!)
 * Code code code, test locally.
