@@ -1,5 +1,7 @@
 # Google Summer of Code
 
+(**Note**: GSOC 2017 is complete and the below list highly out of date after a full 10 students finished a bunch of them!)
+
 We have participated in [GSOC](https://summerofcode.withgoogle.com) and hope to do so again. This page serves the related information and some suggested ideas for proposals! 
 
 The items listed here are drawn from our [issue tracker's GSOC category](https://github.com/MovingBlocks/Terasology/labels/GSOC), suggesting tasks suitable to be worked by a student over a summer.
