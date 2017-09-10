@@ -52,6 +52,7 @@
   - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
   - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
   - [NUI](https://github.com/Terasology/TutorialNui)
+  - [I18N](https://github.com/Terasology/TutorialI18n)
 
 ### Other
 
