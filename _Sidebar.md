@@ -36,6 +36,7 @@
       - [[Entities, Components and Events on the Network]]
       - [[Events]]
       - [[Events and Systems]]
+      - [[Renderer]]
     - Conventions
       - [[JavaDoc]]
       - [[Unit Testing]]
