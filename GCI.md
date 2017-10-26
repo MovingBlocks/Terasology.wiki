@@ -1,3 +1,5 @@
+# UPDATE GCI 2017: We're in! Please stand by as we update this page for this year :-)
+
 # Google Code-In
 
 As with [Google Summer of Code](GSOC) we participate in [Google Code-In](https://developers.google.com/open-source/gci/) when able. We welcome students to contribute to Terasology while learning about open source :-)
