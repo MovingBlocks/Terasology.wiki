@@ -23,7 +23,7 @@ Most our automation and project setup happens through [Gradle](http://gradle.org
 
 ## Run game from source
 
-As long as you have the code and Java 8 you can run the game from source simply with `gradlew game`
+As long as you have the code and Java 8 you can run the game from source simply with `gradlew game`. Note that, if when you try to create a world or run a game, you run into missing classes or assets, you may need to employ a workaround by adding the `jar` tasks to the build, e.g., `gradlew jar game`.
 
 Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java. See [[Common Issues]] for more.
 
