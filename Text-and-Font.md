@@ -1,13 +1,13 @@
 #Fonts
 
-Terasology uses [google's Noto Font](https://www.google.com/get/noto/)
+Terasology uses [Google's Noto Font](https://www.google.com/get/noto/)
 for most text rendering operations. The font was chosen, because:
 
-* The font is [open-source](https://github.com/googlei18n/noto-fonts)
+* The font is [open source](https://github.com/googlei18n/noto-fonts)
 (SIL Open Font License, Version 1.1)
 * Supports many languages
 * Supports symbols through [Noto Sans Symbols](https://www.google.com/get/noto/#sans-zsym)
-* Supports emojis - currently not used though
+* Supports emoji - currently not used though
 * Supports italic and bold font styles
 * Looks good
 
