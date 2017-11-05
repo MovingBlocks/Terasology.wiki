@@ -40,6 +40,8 @@
     - Conventions
       - [[JavaDoc]]
       - [[Unit Testing]]
+      - [[Code Conventions]]
+      - [[Checkstyle]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
     - [[How to make interactive blocks]]
