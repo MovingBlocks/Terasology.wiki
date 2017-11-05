@@ -1,4 +1,4 @@
-#Fonts
+# Fonts
 
 Terasology uses [Google's Noto Font](https://www.google.com/get/noto/)
 for most text rendering operations. The font was chosen, because:
