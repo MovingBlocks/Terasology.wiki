@@ -33,10 +33,14 @@ if (something) {
 
 ### Naming Conventions
 Almost everything uses either camelCase, or PascalCase (same as camelCase, but with the first letter capitalized).
-Package name | camelCase
-Class or interface name | PascalCase
-Functions and attributes | camelCase
-Constants | ALL_CAPITAL
+
+| Type | Style to follow |
+| --- | --- |
+| Package name | camelCase |
+| Class or interface name | PascalCase |
+| Functions and attributes | camelCase |
+| Constants | ALL_CAPITAL |
+
 For more information, refer to the [official Oracle docs](http://www.oracle.com/technetwork/java/codeconventions-135099.html).
 ```
 package test;
