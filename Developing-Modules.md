@@ -1,4 +1,4 @@
-To work with modules you need to either fetch existing ones or create new ones. We have utility tasks in Gradle to make this process easier.
+To work with modules you need to either fetch existing ones or create new ones. We have utility tasks in Groovy to make this process easier.
 
 Let us use the `Sample` module from https://github.com/Terasology/Sample for the examples below.
 
@@ -7,9 +7,9 @@ Let us use the `Sample` module from https://github.com/Terasology/Sample for the
 
 As long as you have [set up the main Terasology workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace), you can fetch existing modules without working directly with Git. Simply execute the following in the root of your workspace:
  
-`gradlew fetchModuleSample`
+`groovyw module get Sample`
 
-Where `Sample` is the name of the module you want. In the case of the `Sample` module Gradle will fetch the existing GitHub repo from https://github.com/Terasology/Sample and place it in your local workspace where it should go at:
+Where `Sample` is the name of the module you want. In the case of the `Sample` module Groovy will fetch the existing GitHub repo from https://github.com/Terasology/Sample and place it in your local workspace where it should go at:
 
 `modules/Sample`
 
@@ -21,13 +21,13 @@ After execution finishes IntelliJ should notice (may take a moment or two) and p
 
 You may notice that additional files and directories were created in the `Sample` directory. This includes the `build.gradle` needed to build the module, along with placeholder dirs for all asset types and such.
 
-A quick side note: Sometimes Gradlew idea does not add the module for you. To do this, simply press (ModuleName).iml file and "Import (ModuleName) Module".
+A quick side note: Sometimes `gradlew idea` does not add the module for you. To do this, simply press (ModuleName).iml file and "Import (ModuleName) Module" or try again (sometimes the restart doesn't quite do it)
 
 ## Create a new module
 
 For new modules there is an additional step or two. Start with a slightly different command:
 
-`gradlew createModuleMySample`
+`groovyw module create MySample`
 
 The will create a module named "MySample" at `modules/MySample`
 
@@ -39,14 +39,12 @@ Then let IntelliJ finish and prompt you to restart to update the project structu
  
 You'll notice the new module directory has been created with some placeholder files. Adjust `module.txt` accordingly to describe your module.
  
-To activate Git for the new module switch to its directory (`cd modules/MySample`) then initialize a new repo: `git init`
-
 Connecting your new module to a home on GitHub can be done in one of two ways, either of which needs you to create a new remote reference in the local Git repo.
 
 * You can ask project staff to please create a module repo for you under the [Terasology organization on GitHub](https://github.com/Terasology) and give you access.
 * You can create your own module repo on your personal GitHub account
 
-After you have a module repo on Github, still in `modules/MySample` execute `git remote add origin https://github.com/[username]/MySample`
+After you have a module repo on Github, `cd` to `modules/MySample` and execute `git remote add origin https://github.com/[username]/MySample`
 
 Where `[username]` is either your account name on GitHub for a personal repo or `Terasology` for official module repos.
 
