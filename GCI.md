@@ -22,7 +22,7 @@ Our second game is [DestSol](https://github.com/MovingBlocks/DestinationSol) - a
 
 We're an umbrella org for [Tiled](http://www.mapeditor.org) - a cross-platform generic 2D level editor that is used by many game developers. The Google Code-In tasks related to Tiled will introduce you to the large list of libraries and frameworks that support the Tiled map format. You can try them out and check whether they are still relevant, well maintained and which features they support. You will use Git and perform pull requests to update documentation, do some programming to create a demo project and finally find something to contribute back to the library you've used.
 
-*Note:* Tiled has its own IRC channel #tiled on Freenode IRC. You might have better luck finding mentor help there than on #terasology :-)
+**Note:** Tiled has its own IRC channel #tiled on Freenode IRC and [forum](http://discourse.mapeditor.org). You might have better luck finding mentor help there than on #terasology :-)
 
 ## Task Categories
 
