@@ -67,7 +67,8 @@ Option | Value(s)  | Default | Description
 **tiles**           |    |       | Allows the blockTile used by different parts/sides of the block to be overridden.
 **doubleSided**     | _true, false_                     | false | Whether this block should be rendered double sided. This done for billboard plants to render both sides of polygons.
 **invisible**       | _true, false_                     | false | If set to `true` the block is not rendered at all.
-**translucent**     | _true, false_                     | false | Determine whether the block is translucent or not. Blocks with this option enabled can use textures with transparency. Moreover, translucent blocks do not prevent occluded blocks behind them from beeing rendered (blocks behind a translucent glass block are still displayed).
+**translucent**     | _true, false_                     | false | Determines whether the block is transparent/translucent or not. Blocks with this option enabled can use textures with transparency (but not translucency, see _ice_). Moreover, translucent blocks do not prevent occluded blocks behind them from beeing rendered (blocks behind a translucent glass block are still displayed).
+**ice**             | _true, false_                     | false | Determines whether the block is translucent, but not completely transparent. Blocks with this option enabled can use textures with translucency. Blocks with this enabled should also have _translucent_ enabled, or they will occlude blocks behind them.
 **shadowCasting**   | _true, false_                     | true  | Should this block cast a slight shadow around it?
 **waving**          | _true, false_                     | false | Whether the blocks waves in the wind. Mainly used for grass and foliage.
 **luminance**       | _\<int\>_                         | 0     | The light level of the block. The default torches have a light value of 15, for reference.
