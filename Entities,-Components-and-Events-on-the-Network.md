@@ -2,7 +2,7 @@ Unlike in single player, the client and the server reside on different instances
 
 `@Replicate` is an annotation used to mark types or fields to indicate that these types or fields should be replicated between the server and the client. In other words, when changes are made to these types or fields on the server, these changes will be reflected in the clients as well.
 
-This page will focus on component fields and how they can be replicated by the network. However, take note that `@Replicate` can be applied on component classes as well. This is especially important for ensuring that empty components are correctly replicated.
+This page will focus on component fields and how they can be replicated by the network. However, take note that `@Replicate` can be applied on component classes as well. This is especially important for ensuring that empty components are correctly replicated. Currently the Replicate annotation on the component does not get used as default for the fields. So fields need to be marked for replication if you want them to be replicated.
 
 To illustrate how `@Replicate` can be used, let's take a look at a field in `ItemComponent`:
 
