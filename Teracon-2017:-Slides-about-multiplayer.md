@@ -17,7 +17,7 @@ Example:
 While we have only 2 roles, terasology has 4 modes it can run in:
 * Headless / dedicated server:
   * Roles: Authority
-* Remove client
+* Remote client
   * Roles: Client
 * Single player:
   * Roles: Authority and Client
@@ -25,24 +25,19 @@ While we have only 2 roles, terasology has 4 modes it can run in:
   * Roles: Authority and Client
 
 
-Code Wise:
+How to let code only run in certain modes:
+* Either for complete system class: `@RegisterSystem(RegisterMode.AUTHORITY)`
+* Or per method: `@ReceiveEvent(netFilter = RegisterMode.CLIENT)`
 
-```
-public enum RegisterMode {
-    /**
-     * Always
-     */
-    ALWAYS(true, true, true),
-    /**
-     * Only if the application is acting as the authority (single player, listen or dedicated server)
-     */
-    AUTHORITY(true, false, true),
-    /**
-     * Only if the application is hosting a player (single player, remote client or listen server)
-     */
-    CLIENT(true, true, false),
-    /**
-     * Only if the application is a remote client.
-     */
-    REMOTE_CLIENT(false, true, false);
-```
+
+Besides CLIENT and AUTHORITY there are 2 more modes:
+* ALWAYS
+  * The default
+* REMOTE_CLIENT
+  * For exotic optimizations
+
+Typical bugs when multiplayer does not get kept in mind:
+* Code for authority relies on something that got only created for the client
+  * Code might fail only on "Headless server", and possibly on listen server when different client triggers action
+* Code for client tries to do something that it has no permission for
+  * Code fails only on remote clients
