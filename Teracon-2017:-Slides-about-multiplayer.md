@@ -73,3 +73,6 @@ Some ideas that take less effort:
   * Instead of normal game
   * Possibly offers settings for bad network simulation
 * Class loader tricks to allow for "headless server + remote client" in one JVM
+
+Synchronization part:
+ * See [Entities,-Components-and-Events-on-the-Network](https://github.com/MovingBlocks/Terasology/wiki/Entities,-Components-and-Events-on-the-Network)
