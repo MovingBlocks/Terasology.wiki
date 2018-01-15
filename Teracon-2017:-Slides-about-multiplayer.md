@@ -1,5 +1,3 @@
-## Introduction
-
 Simplified in a multiplayer game you have:
 * A server
 * Multiple clients
@@ -41,3 +39,37 @@ Typical bugs when multiplayer does not get kept in mind:
   * Code might fail only on "Headless server", and possibly on listen server when different client triggers action
 * Code for client tries to do something that it has no permission for
   * Code fails only on remote clients
+* Code that does not take network delays into account
+  * Not responsive feeling on remote clients
+  * Animations are not smooth 
+
+This means:
+* Testing with headless + remote client is necessary
+* Headless + Modules => Painful to setup
+* Multiplayer testing is time consuming
+
+Long term vision:
+* Singleplayer = listen server = headless server + remote client
+  * Testing multiple modes would no longe be needed
+  * Network delay could be simulated ingame for testing
+
+This would mean:
+  * Client sees no authority data
+  * Authority sees no client data
+  * Data exchange only via (simulated) network
+ 
+In ideal world:
+* There would be no static variables
+* No CoreRegistry !
+
+This would allow for:
+* Separate `Context` instances
+* authority related entities in authority entity manager
+* UI related entites in client entity manager
+* Constant data gets shared
+
+Some ideas that take less effort:
+* Option to start headless from UI
+  * Instead of normal game
+  * Possibly offers settings for bad network simulation
+* Class loader tricks to allow for "headless server + remote client" in one JVM
