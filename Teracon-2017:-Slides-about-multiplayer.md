@@ -27,20 +27,22 @@ While we have only 2 roles, terasology has 4 modes it can run in:
 
 Code Wise:
 
-
-
-`@RegisterSystem(RegisterMode.AUTHORITY)`
-
-Current available modes:
-* Singleplayer
-* Headless-Server
-* 
-
-* Rmote client
-Authority
-  * Headless-Server
-  * 
-* Singleplayer
-* Client
-*
-
+```
+public enum RegisterMode {
+    /**
+     * Always
+     */
+    ALWAYS(true, true, true),
+    /**
+     * Only if the application is acting as the authority (single player, listen or dedicated server)
+     */
+    AUTHORITY(true, false, true),
+    /**
+     * Only if the application is hosting a player (single player, remote client or listen server)
+     */
+    CLIENT(true, true, false),
+    /**
+     * Only if the application is a remote client.
+     */
+    REMOTE_CLIENT(false, true, false);
+```
