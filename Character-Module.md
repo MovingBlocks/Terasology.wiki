@@ -6,6 +6,11 @@
   - e.g. monkey head
   - create hook for character module(s) to place character
 - Add model that plays walk animation and idle animations at proper times.
-  - Add model with walk and idle animation (e.g. skelton from gooey's quest or another model)
+  - Add model with walk and idle animation (e.g. skeleton from gooey's quest or another model)
   - create hooks for walk and idle animations - to be handled by the character module
+- Split up body
+  - Create separate animated models for head, chest, legs and arms
+  - Integrate body parts with existing animations for walk and idle
+- Head customization 
+  - Add further body parts (eye, beard, hair) attached to the head.
 - Add generic way to express animation wishes to generic character module (as module, in engine, in character module)
