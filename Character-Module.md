@@ -13,4 +13,5 @@
   - Integrate body parts with existing animations for walk and idle
 - Head customization 
   - Add further body parts (eye, beard, hair) attached to the head.
+  - Introduce component that has fields like hairColor, hairModel, beardColor, beardModel, mouthModel, mouthColor, innerEyeModel, innerEyeColor, outerEyeColor, outerEyeModel
 - Add generic way to express animation wishes to generic character module (as module, in engine, in character module)
