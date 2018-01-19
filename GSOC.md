@@ -208,24 +208,7 @@ For viewing modules you could again have logos or preview screenshots associated
 
 For bonus points this could be extended into easy screenshot uploading (to imgur maybe?) or even in-game video recording made available along with the world as saved assets.
 
-*Update:* As of February 2016 there is a [pending PR](https://github.com/MovingBlocks/Terasology/pull/2074) with a first step to a newer create game approach. It is pending a solution to a game context issue (to what degree is what loaded during setup/preview). 
-
-## Improve visibility of missing resource scenarios and general user reporting
-
-* https://github.com/MovingBlocks/Terasology/issues/1402
-* Difficulty: Easy to Moderate (depending on how deep you go down the rabbit hole)
-* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
-* Helpful skills: familiarity with debugging, application lifecycle (initialization, disposal, etc), awareness of user report support frameworks
-
-Currently we've put a fair amount of work into hardening the game against missing resources, crashes, and leaks, and want to improve that further and make even non-fatal warnings more visible.
-
-We have our own [Crash Reporter](https://github.com/MovingBlocks/CrashReporter) project that'll catch most ways the game crashes then encourage the user to report the error back to us.
-
-However, some issues are subtle and non-fatal, like some missing resources just not being drawn instead of crashing the game. And it could be easier yet to report back details.
-
-Frameworks exist for better reporting of errors, warnings, metrics, and so on, sending them automatically to a database (if the user opts in). This would be a good next step.
-
-A newer issue/idea focuses on automatic reporting of the details back to a back-end system, this item should focus more on gathering more information. Ideally they should be done together.
+*Update:* As of February 2016 there is a [pending PR](https://github.com/MovingBlocks/Terasology/pull/2074) with a first step to a newer create game approach. It is pending a solution to a game context issue (to what degree is what loaded during setup/preview).
 
 ## Noise-based generation of distinguishable terrain features
 
