@@ -24,7 +24,7 @@ Inspiration is obviously sourced from [Minecraft](https://minecraft.net), as wel
 
 As an incoming student you should meet these general requirements:
 
-* Intermediate level Java skills
+* Intermediate level Java skills (for most projects. Exceptions do exist)
 * Knowledge of version control, preferably Git (the project is hosted on GitHub)
 * Experience with an IDE such as IntelliJ or Eclipse would be helpful
 * A good attitude and willingness to learn!
@@ -311,3 +311,14 @@ An actual study of the involved sciences is best left to surfing Wikipedia altho
 [Destination Sol] (https://github.com/MovingBlocks/DestinationSol), another game developed by MovingBlocks, still utilizes OOP. This item focuses on porting the game over to ECS architecture. This will laying the groundwork for [gestalt-entity-system](https://github.com/MovingBlocks/gestalt), porting over at least some systems to use the new architecture (since porting the entire game over is not realistic in 3 months), and adding support for modules to be able to register their own systems via annotations. This is a open idea, and with the correct subset of systems and features, it should be feasible.
 
 Note that work is on-going on this idea, and the student should contact the relevant mentors for the latest updates.
+
+## Module Showcase Site
+
+* Difficulty: Moderate
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [Smsunarto](http://forum.terasology.org/members/smsunarto.1956/)
+* Helpful skills: Experience with Web Development and Visual Design
+
+Terasology has a large number of modules but most of them are buried and hidden. This item would involve creating a central site that can host information about all our modules. The site should have a two primary focuses, allowing players to easily find, select and active modules they're interested in; and letting developers find and use modules containing systems. To this end it should probably feature a partial touch up to the Module Select screen in the new world screen.  
+As an additional facet as much information from the module.txt file we have should be used to generate the modules page.
+
+This idea doesn't require the level of java that other items do, and thus is idea for a student that doesn't have high java proficiency. Instead proficiency with Web Development is needed.
