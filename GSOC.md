@@ -322,3 +322,15 @@ Terasology has a large number of modules but most of them are buried and hidden.
 As an additional facet as much information from the module.txt file we have should be used to generate the modules page.
 
 This idea doesn't require the level of java that other items do, and thus is idea for a student that doesn't have high java proficiency. Instead proficiency with Web Development is needed.
+
+## Genome Integrations
+
+* Difficulty: Moderate
+* Contacts: [mandarj](https://forum.terasology.org/members/mandarj.1964/)
+* Helpful skills: Experience with Terasology's component system, some basic biology (definitely not required)
+
+Terasology has a rudimentary Genome module which allows you to assign simple genetic codes to entities and cross two similar genomes to get a new daughter genome (breeding). However, this is still a general purpose abstract system, and needs to be implemented in a way such that it contributes to the game in a meaningful way.
+
+Last GSoC, arpan98 took on this task (and another one), and was able to improve the base Genome module and it's breeding algorithms, and implement a simple breeding and growth system for animals (more specifically, deer). A more detailed account of his progress last year can be found in [his wrap-up post](http://arpan98.github.io/2017/08/23/gsoc-wrap-up-post.html) and in other posts on his blog.
+
+However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46) (there is an open [PR](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this). Integration with WildAnimals also needs a lot of work.
