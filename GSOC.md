@@ -106,18 +106,25 @@ This item would take it a step further to do automatic return of analytics to so
 
 There are existing frameworks that support such efforts, part of this idea would be researching what's available and writing a proposal for how to achieve this for Terasology
 
-## VR-oriented gameplay elements
+## Deep into Shaderland
 * Difficulty: Moderate to High
-* https://github.com/MovingBlocks/Terasology/issues/2761 (may change to a newer issue), see also https://github.com/MovingBlocks/Terasology/issues/2111
-* Contacts: [indianajohn](hhttps://github.com/indianajohn), [manu3d](http://forum.terasology.org/members/manu3d.1256), [tdgunes](http://forum.terasology.org/members/tdgunes.1665)
-* Helpful skills: VR, 3D graphics, mathematics, user interface design, user experience (UX)
-* **Extra:** Requires access to a VR headset of your own, possibly with extras like motion controllers (could go well with the Leap Motion idea)
+* https://github.com/MovingBlocks/Terasology/issues/[...] (...to be written...)
+* Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
+* Helpful skills: opengl, glsl, 3D graphics, mathematics 
 
-This item naturally requires the student to actually have access to virtual reality gear, but on the plus side odds are then good you've already tinkered with VR development too! If not then probably skip this item :-)
+Once upon time there was a Renderer. It was good and did great cool things a many. But nobody dared entering the dark caves in which it worked, so full of arcane glRunes, monstrous code machines and the inextricable tangles of twisted couplings between them.
 
-With existing exposure to VR development this item may only be of moderate difficulty, although the specifics depend on the target VR experience you aim for. 
+Eventually, three explorers descended into the caves, defying their own fear of forever becoming lost in the code labyrinth. Instead, after carefully mapping the area, they patiently moved every piece of machinery and every floating wisp of wizardry to the surface, where they built a number of well lit, neatly organized and welcoming workshops, where people of all sorts can work on the Renderer free of the terrors the explorers had to face.
 
-The goal for the idea is providing some sort of VR specific gameplay, which will most likely include developing the supporting in-game user interface to allow regular players with VR gear to experience the content naturally.
+HOWEVER...  deep underneath the workshops, a terrible secret still lies in wait, enraged and envious of the fortune that befell the higher level code... 
+
+Shaderland. A basement full of codewebs as thick as carpets and gnarling, vicious tendrils of wizardry float gingerly mid-air, ready to grab and oblate the minds of those poor souls who venture within this land's borders. This is the land where Shaders live, doing their magic in the deep darkness where only a few can appreciate their strenuous efforts. But they are prisoners and cry in silence as they await for a destiny that never seem to arrive...
+
+The Terasology crew heard their cry however! And is calling for action!
+
+The Shaders need... a HERO! A selfless individual ready to plunge into the darkness, a valiant knight with enough fortitude to overcome the many obstacles, a liberator, who will lead the Shaders out of the darkness and into the light, where they can be appreciated and nurtured like the rest of the codebase. 
+
+The Shaders... NEED YOU!
 
 ## Light & Shadow
 
