@@ -112,7 +112,8 @@ This could relate to a few other items like a RESTful API server (which could co
 ## Exploration World
 * Difficulty: Easy
 * https://github.com/MovingBlocks/Terasology/issues/2775
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688)  
+* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/),
+ [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688)  
 * Helpful skills: World generation (random noise), game design theory, building / structure architecture with some artistic flair
 
 While this is a relatively easy item the challenge will be writing an ambitious GSOC proposal that can fill a summer with what might become the most involved world to play in yet - just enabling all the suggested modules and throwing in a few random extras won't be enough!
@@ -374,3 +375,13 @@ Terasology has a rudimentary Genome module which allows you to assign simple gen
 Last GSoC, arpan98 took on this task (and another one), and was able to improve the base Genome module and it's breeding algorithms, and implement a simple breeding and growth system for animals (more specifically, deer). A more detailed account of his progress last year can be found in [his wrap-up post](http://arpan98.github.io/2017/08/23/gsoc-wrap-up-post.html) and in other posts on his blog.
 
 However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46) (there is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this). Integration with WildAnimals also needs a lot of work.
+
+## New sub game/gameplay template
+
+* Difficulty: Moderate
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/)
+* Helpful skills: Knowledge of game design. 
+
+One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology. These are games that are of a different genre to simple Sandbox, ideas could include a Tower Defence game, a Dungeon Crawler game, an action RPG.
+
+Creating this will involve having to use existing modules as well as creating new ones. It's main focus is on content rather than on systems, and the goal is to have a playable end product. This is very similar to the Exploration World idea, which can be seen as a Sandbox specific case of this idea.
