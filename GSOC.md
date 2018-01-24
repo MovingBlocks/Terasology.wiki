@@ -325,10 +325,16 @@ Note that work is on-going on this idea, and the student should contact the rele
 * Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [Smsunarto](http://forum.terasology.org/members/smsunarto.1956/)
 * Helpful skills: Experience with Web Development and Visual Design
 
-Terasology has a large number of modules but most of them are buried and hidden. This item would involve creating a central site that can host information about all our modules. The site should have a two primary focuses, allowing players to easily find, select and active modules they're interested in; and letting developers find and use modules containing systems. To this end it should probably feature a partial touch up to the Module Select screen in the new world screen.  
-As an additional facet as much information from the module.txt file we have should be used to generate the modules page.
+Terasology aims to eventually provide a huge number of modules enabling a large number of different features. We currently have over 150 modules but the vast majority are never seen, used or otherwise even known about. This idea is to develop a module showcase site that will help to solve this issue for both Developers and Users.  
 
-This idea doesn't require the level of java that other items do, and thus is idea for a student that doesn't have high java proficiency. Instead proficiency with Web Development is needed.
+The end goal of this is to produce a site that provides a section for each module containing a basic information page, and one or two wiki subsections for Developers and/or Users. The main page of the module should allow for searching of modules by category, keyword, name etc etc, as well as providing other methods of discovering modules.  
+Secondly, there should be additional integration with the game. This would most likely involve a UI overhaul of the Create Game and/or Module Select screen that would also include a method to integrate modules selected/found on the site to be installed in the game.
+
+As we are obviously an open source project, we don't want to nor are able to provide the resources to manually fill out, upload and otherwise populate this site with the information about modules. To this end, as much of the content on the site should be scraped from other sources and operations should be as automated as possible. This means things like creating the main info page from the `module.txt` and Readme files; populating the wiki pages from the github wiki and the readme; automatically creating a new entry into the site from our jenkins/artifactory instance; and other similar tasks. These methods should not be the only way to create/edit the info in each module's section as to allow users to upload modules that they have created that is out of the supported lineup for instance.
+
+As extras this could also rehaul the current method of storing modules and delivering modules, with current ideas proposing solutions such as central storage on Archive.org (like [CKAN](https://github.com/KSP-CKAN/CKAN)) and/or using a torrent like peer-to-peer method.
+
+*This idea doesn't require the level of java that other items do, and thus is idea for a student that doesn't have high java proficiency. Instead high proficiency with Web Development is needed.*
 
 ## Genome Integrations
 
@@ -340,4 +346,4 @@ Terasology has a rudimentary Genome module which allows you to assign simple gen
 
 Last GSoC, arpan98 took on this task (and another one), and was able to improve the base Genome module and it's breeding algorithms, and implement a simple breeding and growth system for animals (more specifically, deer). A more detailed account of his progress last year can be found in [his wrap-up post](http://arpan98.github.io/2017/08/23/gsoc-wrap-up-post.html) and in other posts on his blog.
 
-However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46) (there is an open [PR](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this). Integration with WildAnimals also needs a lot of work.
+However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46) (there is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this). Integration with WildAnimals also needs a lot of work.
