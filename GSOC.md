@@ -1,6 +1,6 @@
 # Google Summer of Code
 
-We have participated in [GSOC](https://summerofcode.withgoogle.com) and hope to do so again. This page serves the related information and some suggested ideas for proposals! 
+We have participated in [GSOC](https://summerofcode.withgoogle.com) before, and hope to do so again. This page serves the related information and some suggested ideas for proposals! 
 
 The items listed here are drawn from our [issue tracker's GSOC category](https://github.com/MovingBlocks/Terasology/labels/GSOC), suggesting tasks suitable to be worked by a student over a summer.
 
@@ -340,7 +340,7 @@ An actual study of the involved sciences is best left to surfing Wikipedia altho
 ## Porting Destination Sol over to ECS
 
 * Difficulty: High
-* Contacts: [vampcat.2080](http://forum.terasology.org/members/vampcat), [Cervator](http://forum.terasology.org/members/cervator.2)
+* Contacts: [vampcat](http://forum.terasology.org/members/vampcat.2080), [Cervator](http://forum.terasology.org/members/cervator.2)
 * Helpful skills: Experience with Terasology's ECS
 
 [Destination Sol] (https://github.com/MovingBlocks/DestinationSol), another game developed by MovingBlocks, still utilizes OOP. This item focuses on porting the game over to ECS architecture. This will laying the groundwork for [gestalt-entity-system](https://github.com/MovingBlocks/gestalt), porting over at least some systems to use the new architecture (since porting the entire game over is not realistic in 3 months), and adding support for modules to be able to register their own systems via annotations. This is a open idea, and with the correct subset of systems and features, it should be feasible.
@@ -379,7 +379,7 @@ However, there is still a long way to go until Genome can become a big part of t
 ## New sub game/gameplay template
 
 * Difficulty: Moderate
-* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/)
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080)
 * Helpful skills: Knowledge of game design. 
 
 One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology. These are games that are of a different genre to simple Sandbox, ideas could include a Tower Defence game, a Dungeon Crawler game, an action RPG.
