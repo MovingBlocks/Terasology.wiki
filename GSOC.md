@@ -370,7 +370,7 @@ As extras this could also rehaul the current method of storing modules and deliv
 * Contacts: [mandarj](https://forum.terasology.org/members/mandarj.1964/), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/)
 * Helpful skills: Experience with Terasology's component system, some basic biology (helpful, definitely not required)
 
-Terasology has a rudimentary [Genome](github.com/terasology/genome) module which allows you to assign simple genetic codes to entities and cross two similar genomes to get a new daughter genome (breeding). However, this is still a general purpose abstract system, and needs to be implemented in a way such that it contributes to the game in a meaningful way.
+Terasology has a rudimentary [Genome](https://github.com/Terasology/genome) module which allows you to assign simple genetic codes to entities and cross two similar genomes to get a new daughter genome (breeding). However, this is still a general purpose abstract system, and needs to be implemented in a way such that it contributes to the game in a meaningful way.
 
 Last GSoC, arpan98 took on this task (and another one), and was able to improve the base Genome module and it's breeding algorithms, and implement a simple breeding and growth system for animals (more specifically, deer). A more detailed account of his progress last year can be found in [his wrap-up post](http://arpan98.github.io/2017/08/23/gsoc-wrap-up-post.html) and in other posts on his blog.
 
