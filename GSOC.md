@@ -379,7 +379,7 @@ However, there is still a long way to go until Genome can become a big part of t
 ## New sub game/gameplay template
 
 * Difficulty: Moderate
-* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080)
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
 * Helpful skills: Knowledge of game design. 
 
 One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology. These are games that are of a different genre to simple Sandbox, ideas could include a Tower Defence game, a Dungeon Crawler game, an action RPG.
