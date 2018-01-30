@@ -368,13 +368,13 @@ As extras this could also rehaul the current method of storing modules and deliv
 
 * Difficulty: Moderate
 * Contacts: [mandarj](https://forum.terasology.org/members/mandarj.1964/), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/)
-* Helpful skills: Experience with Terasology's component system, some basic biology (definitely not required)
+* Helpful skills: Experience with Terasology's component system, some basic biology (helpful, definitely not required)
 
 Terasology has a rudimentary Genome module which allows you to assign simple genetic codes to entities and cross two similar genomes to get a new daughter genome (breeding). However, this is still a general purpose abstract system, and needs to be implemented in a way such that it contributes to the game in a meaningful way.
 
 Last GSoC, arpan98 took on this task (and another one), and was able to improve the base Genome module and it's breeding algorithms, and implement a simple breeding and growth system for animals (more specifically, deer). A more detailed account of his progress last year can be found in [his wrap-up post](http://arpan98.github.io/2017/08/23/gsoc-wrap-up-post.html) and in other posts on his blog.
 
-However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46) (there is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this). Integration with WildAnimals also needs a lot of work.
+However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46). There is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this, but most of it needs to be rewritten as it isn't compatible with the recent refactor of the SimpleFarming module. Integration with WildAnimals also needs a lot of work.
 
 ## New sub game/gameplay template
 
