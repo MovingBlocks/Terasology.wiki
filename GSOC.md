@@ -376,6 +376,8 @@ Last GSoC, arpan98 took on this task (and another one), and was able to improve 
 
 However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46). There is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this, but most of it needs to be rewritten as it isn't compatible with the recent refactor of the SimpleFarming module. Integration with WildAnimals also needs a lot of work.
 
+Check out [this issue](https://github.com/Terasology/SimpleFarming/issues/82) for a tentative roadmap for integrating Genome with SimpleFarming.
+
 ## New sub game/gameplay template
 
 * Difficulty: Moderate
