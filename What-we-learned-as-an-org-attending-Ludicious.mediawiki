@@ -1,0 +1,22 @@
+== Introduction ==
+On January 17 to January 21, 2018, a group of Terasology contributors attended the Game Festival [http://www.ludicious.ch/ Ludicious], in [https://www.google.com/maps/place/Alte+Kaserne/@47.37675,8.529151,15z/data=!4m5!3m4!1s0x0:0x3abf5a3228988ec7!8m2!3d47.3767502!4d8.5291509?hl=en-US Zürich], Switzerland. We had a stand-up booth in the "Sponsors" section of the festival and we had a nearly permanent presence of the duration of the festival. 
+
+This page intends to collect what we, as an organization, learned through the experience, not so much in terms of exposure to other products and projects exhibited, but in terms of our exposure and participation to the event as a whole. 
+
+If you attended the event, please feel free to contribute liberally to this page and help to make it a great resource for future events we might want to attend. 
+
+== What we learned ==
+* the crowd tends to get bigger in the evening and over the weekend
+* the whole team manning the booth the whole time is not necessary: 2-3 people at any given time are enough
+* manning the booth the whole four days can be tiring: we should organize morning/afternoon shifts next time 
+** both points above also allow the reminder of the team to attend the conference or simply visit the hosting city
+* our overhead poster looked too similar to MineCraft: we should make it clear we are Open Source and highly moddable
+* people who look interested but haven't made the first move can be easily approached with a friendly "Hi! Do you have any questions?"
+* it is useful to discuss beforehand what key points we should share with anybody we talk to
+** for example we quickly aligned on the concept "Terasology is a developer's playground" (which is true) beside the admission that we are not quite End-User friendly yet. 
+* university students were a good proportion of the crowd: it's good to mention GSOC to them and the opportunities it represents for both students and Terasology
+* Identical team T-shirts would be good. 
+** That been said, it wouldn't be good for our reputation to wear the same t-shirt for four days. Hence the need for multiple team t-shirt per person.
+* Business cards and/or leaflets with Terasology's basic information (website, github, forum, irc) are useful. This time we had only business cards for Cervator. Next time we might want to have generic business cards or business cards for at least some of the attending members. 
+
+(...add as needed...)
