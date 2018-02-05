@@ -24,8 +24,11 @@ If you attended the event, please feel free to contribute liberally to this page
 ** there was a lot to learn about art/style, story telling, and publishing, but …
 ** … not many technical sessions or dev-centric topics
 * we should have a proper setup where one can try out the game
-** device with devent performance and controls (mouse!)
+** device with decent performance and controls (mouse!)
 ** have a game mode/world ready/loaded any time
+* Terasology videos out of YouTube are good!
+** We had a couple of Ludicious-provided monitors that we didn't always use for interactive sessions. We used them to show youtube video of Terasology instead, on a long loop: people can quickly appreciate many features from Terasology that we wouldn't be able to startup or demonstrate as quickly.
+** ''However''... the Terasology feed contains playsessions we held on Minecraft and we shouldn't show those.
 
 <br/>
 <br/>
