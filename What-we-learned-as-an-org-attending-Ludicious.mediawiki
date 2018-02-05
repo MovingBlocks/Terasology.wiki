@@ -20,6 +20,12 @@ If you attended the event, please feel free to contribute liberally to this page
 * business cards and/or leaflets with Terasology's basic information (website, github, forum, irc) are useful
 ** this time we had only business cards for Cervator
 ** next time we might want to have generic business cards (maybe with an empty side to write something, as needed) or business cards for a few more people 
+* estimating conference audience is hard (who is our target audience?)
+** there was a lot to learn about art/style, story telling, and publishing, but …
+** … not many technical sessions or dev-centric topics
+* we should have a proper setup where one can try out the game
+** device with devent performance and controls (mouse!)
+** have a game mode/world ready/loaded any time
 
 <br/>
 <br/>
