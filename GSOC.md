@@ -136,7 +136,7 @@ There are existing frameworks that support such efforts, part of this idea would
 
 ## Deep into Shaderland
 * Difficulty: Moderate to High
-* https://github.com/MovingBlocks/Terasology/issues/[...] (...to be written...)
+* https://github.com/MovingBlocks/Terasology/issues/3251
 * Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
 * Helpful skills: opengl, glsl, 3D graphics, mathematics 
 
