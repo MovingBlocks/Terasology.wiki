@@ -49,6 +49,8 @@ This page intends to offer some clear guidelines on how to structure your PR pro
 * '''The description of medium to large changes, as well as potentially controversial changes, should show some effort.''' 
 ** You might want to draw attention to the changes in specific files as the most significant, declaring other changes trivial consequences of the significant changes.
 ** You might also want to draw attention to specific commits, where the most significant changes are, declaring other commits as trivial. 
+** See PR [https://github.com/MovingBlocks/Terasology/pull/3199 #3199] and [https://github.com/MovingBlocks/Terasology/pull/3227 #3227] for some descriptions that clearly took a good effort to write.
+** See also [https://github.com/MovingBlocks/Terasology/pull/1459 #1459] for a more compact description that still shows some effort. 
 
 ===Step 4 for an efficient PR: use GitHub well===
 * Once you have submitted a PR, feel free to add your own github comments to pieces of code you wish to draw attention to.
