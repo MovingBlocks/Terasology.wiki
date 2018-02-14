@@ -306,7 +306,7 @@ This calls for a new rendering technique to support showing the world beyond nor
 
 * https://github.com/MovingBlocks/Terasology/issues/218
 * Difficulty: Moderate (most concept work already done, sample Python code available)
-* Contacts: [Woodspeople](http://forum.terasology.org/members/woodspeople.34), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [glasz](http://forum.terasology.org/members/glasz.66), [ddr2](http://forum.terasology.org/members/ddr2.178), [ahoehma](http://forum.terasology.org/members/ahoehma.801)
+* Contacts: [Woodspeople](http://forum.terasology.org/members/woodspeople.34), [MarcinSc](http://forum.terasology.org/members/marcin-sciesinski.1103), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [glasz](http://forum.terasology.org/members/glasz.66), [ddr2](http://forum.terasology.org/members/ddr2.178), [ahoehma](http://forum.terasology.org/members/ahoehma.801), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
 * Helpful skills: Python, procedural generation, biology
 
 Long ago cfkurtz / Woodspeople reviewed some old work she had done and prepared a growth simulator in Python that bases its growth on available water and mineral values in the soil, among other things (sunlight!). While we've since gotten an initial "growing trees" implementation working that is sufficient for showcasing growth in-game (doesn't consider its location much) it could be amazing to take it one (to many) steps further!
@@ -368,7 +368,7 @@ As extras this could also rehaul the current method of storing modules and deliv
 
 * Difficulty: Moderate
 * Contacts: [mandarj](https://forum.terasology.org/members/mandarj.1964/), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/)
-* Helpful skills: Experience with Terasology's component system, some basic biology (helpful, definitely not required)
+* Helpful skills: Experience with Terasology's component system
 
 Terasology has a rudimentary [Genome](https://github.com/Terasology/genome) module which allows you to assign simple genetic codes to entities and cross two similar genomes to get a new daughter genome (breeding). However, this is still a general purpose abstract system, and needs to be implemented in a way such that it contributes to the game in a meaningful way.
 
