@@ -113,7 +113,7 @@ This could relate to a few other items like a RESTful API server (which could co
 * Difficulty: Easy
 * https://github.com/MovingBlocks/Terasology/issues/2775
 * Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/),
- [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688)  
+ [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
 * Helpful skills: World generation (random noise), game design theory, building / structure architecture with some artistic flair
 
 While this is a relatively easy item the challenge will be writing an ambitious GSOC proposal that can fill a summer with what might become the most involved world to play in yet - just enabling all the suggested modules and throwing in a few random extras won't be enough!
