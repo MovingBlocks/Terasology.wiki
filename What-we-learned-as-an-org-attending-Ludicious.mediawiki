@@ -9,9 +9,10 @@ If you attended the event, please feel free to contribute liberally to this page
 * the crowd tends to get bigger in the evening and over the weekend
 * the whole team manning the booth the whole time is not necessary: 2-3 people at any given time are enough
 * manning the booth the whole four days can be tiring: we should organize morning/afternoon shifts next time
-** this was especially the case since the booth was standing only - no chairs! We should aim for seated booths in the future ... :D 
+** this was especially the case since the booth was standing only - no chairs! We should aim for seated booths in the future
 ** both points above also allow the reminder of the team to attend the conference or simply visit the hosting city
 * our overhead poster looked too similar to MineCraft: we should make it clear we are Open Source and highly moddable
+** achieving this could be tricky: MC has done so much it'll hard to showcase something visually unique. Possibly favor our low-poly models vs the full blocky nature of MC
 * people who look interested but haven't made the first move can be easily approached with a friendly "Hi! Do you have any questions?"
 * it is useful to discuss beforehand what key points we should share with anybody we talk to
 ** for example we quickly aligned on the concept "Terasology is a developer's playground" (which is true) beside the admission that we are not quite End-User friendly yet. 
@@ -30,6 +31,9 @@ If you attended the event, please feel free to contribute liberally to this page
 * Terasology videos out of YouTube are good!
 ** We had a couple of Ludicious-provided monitors that we didn't always use for interactive sessions. We used them to show youtube video of Terasology instead, on a long loop: people can quickly appreciate many features from Terasology that we wouldn't be able to startup or demonstrate as quickly.
 ** ''However''... the Terasology feed contains playsessions we held on Minecraft and we shouldn't show those.
+** On top of that YouTube without login doesn't seem to auto-proceed in playlists, leading to one computer only showing the entire channel contents (which would auto-play) rather than a finely edited playlist
+* Cervator tried to keep a running track of metrics on booth attendees, but this proved challenging to do in a way that would be useful / summarizable. May need to think of a better format/approach for "people metrics"
+** This included some bits of feedback, but again not in a very useful format. Main two small takeaways was getting the game on Steam and having a faster-paced multiplayer setup ready to entertain multiple people at once (tricky due to space?)
 
 <br/>
 <br/>
