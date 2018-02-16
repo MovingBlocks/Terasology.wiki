@@ -8,7 +8,8 @@ If you attended the event, please feel free to contribute liberally to this page
 == What we learned ==
 * the crowd tends to get bigger in the evening and over the weekend
 * the whole team manning the booth the whole time is not necessary: 2-3 people at any given time are enough
-* manning the booth the whole four days can be tiring: we should organize morning/afternoon shifts next time 
+* manning the booth the whole four days can be tiring: we should organize morning/afternoon shifts next time
+** this was especially the case since the booth was standing only - no chairs! We should aim for seated booths in the future ... :D 
 ** both points above also allow the reminder of the team to attend the conference or simply visit the hosting city
 * our overhead poster looked too similar to MineCraft: we should make it clear we are Open Source and highly moddable
 * people who look interested but haven't made the first move can be easily approached with a friendly "Hi! Do you have any questions?"
