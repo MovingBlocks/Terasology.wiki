@@ -61,7 +61,7 @@ This page intends to offer some clear guidelines on how to structure your PR pro
 ** You should mark with a thumb up the last comment from a reviewer to declare that A) you accept it <u>and</u> B) in your local repository you made the requested changes - do not add the thumb up earlier!
 ** Your reviewer should mark the last comment from you to declare that he accepts your clarifications and counterarguments and no longer requires the change he or she suggested. 
 * '''Once the last comment for each piece of feedback has been thumbed up by you or the reviewer, you may push new submits.'''
-* One thing to *not* use GitHub for: Editing files on the website using the GitHub code editor in your browser. This bypasses a lot of checks that local code editors / IDEs do well, like matching existing whitespace and actually validating that code still compiles. 
+* One thing to not use GitHub for: Editing files on the website using the GitHub code editor in your browser. This bypasses a lot of checks that local code editors / IDEs do well, like matching existing whitespace and actually validating that code still compiles. 
 
 == Conclusion ==
 By taking onboard these guidelines the process leading to your code being merged in should be faster and smoother, for both you and the people reviewing your PRs.
