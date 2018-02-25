@@ -18,9 +18,9 @@ For more GSOC specific details see its site at https://summerofcode.withgoogle.c
 * [Overall Requirements](GSOC#overall-requirements)
 * [How to get involved](GSOC#how-to-get-involved)
 * [Project Ideas](GSOC#project-ideas)
+    * [New or expanded gameplay template](GSOC#new-or-expanded-gameplay-template)
     * [Renderer Visual Debugging System](GSOC#renderer-visual-debugging-system)
     * [API for Integration Tests](GSOC#api-for-integration-tests-headless-client)
-    * [Exploration World](GSOC#exploration-world)
     * [Crash/Issue reporting improvements](GSOC#crashissue-reporting-improvements)
     * [Deep into Shaderland](GSOC#deep-into-shaderland)
     * [Light & Shadow](GSOC#light--shadow)
@@ -34,7 +34,7 @@ For more GSOC specific details see its site at https://summerofcode.withgoogle.c
     * [Mobile server management utility](GSOC#mobile-server-management-utility)
     * [Rendering for far distances](GSOC#new-rendering-approach-for-very-far-distances)
     * [Port organic growth simulator ](GSOC#port-advanced-organic-growth-simulator-from-python)
-    * [Dynamic pate geology](GSOC#advanced-and-dynamic-geology-based-on-plate-tectonics)
+    * [Dynamic plate geology](GSOC#advanced-and-dynamic-geology-based-on-plate-tectonics)
     * [Destination Sol to ECS](GSOC#porting-destination-sol-over-to-ecs)
     * [Module Showcase Site](GSOC#module-showcase-site)
     * [Genome Integrations](GSOC#genome-integrations)
@@ -79,6 +79,31 @@ Here is a more step-by-step guide:
 
 # Project Ideas
 
+
+## New or expanded gameplay template
+
+* Difficulty: Varies
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080), [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Nihal](https://forum.terasology.org/members/nihal-singh.1869/). [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
+* Helpful skills: Knowledge of game design and a vivid imagination.
+
+One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology.
+
+A proposal written for this idea should emphasize reuse of existing modules and content and _de-emphasize_ adding large amounts of your own artwork or lore as those don't count for GSOC (summer of **code** after all). You could aim to use existing content as placeholders or make basic new assets while contacting existing community members and artists to help provide those pieces as optional extras.
+
+While you very likely might end up creating one or more new modules as part of this project it is fine to aim to improve existing ones. The main focus is on content rather than on new reusable frameworks, and the goal is to have a playable end product even if parts remain of placeholder nature. This is very similar to the Exploration World idea which was a project during GSOC 2017, which can be seen as a Sandbox specific case of this idea.
+
+### Example ideas
+
+While you could propose a completely new and previously not thought of concept if you have the imagination to think it up and the design skills to convince us you can scope it to fit into a summer it is fine to use existing or expanding on past efforts. Here are some specific ideas:
+
+* Expand on Lost (the Exploration World from GSOC 2017)
+* Expand on the GooeysQuests dungeon crawler system (make dungeons more varied, deeper, better, more meaningful rewards)
+* A Slime Rancher type game based on our Gooey, see [design write-up](https://forum.terasology.org/threads/gookeeper-game-concept.2099) - this could mix in some elements from the Genome suggestion
+* A tower defense type game (could mix in Light & Shadow or similar)
+* A better biome based world with greater variety than our current basics, with more meaningful differences, like survival factors to consider, unique flora and fauna, and/or a progression based equipment/supply tree to climb as you explore the world ("need x from biome y to survive in biome z")
+
+**Note:** This is a fairly approachable item, yet it may be more difficult to stand out with a proposal if multiple other students also approach this topic. It is also likely to be tricky to scope correctly to fit within a summer of effort. Please do read on and see if you find a more unique item a better fit for you personally! :-)
+
 ## Renderer Visual Debugging System
 
 * https://github.com/MovingBlocks/Terasology/issues/2795
@@ -109,20 +134,8 @@ There is a forum thread linked from the issue that covers a wealth of possibilit
 
 This could relate to a few other items like a RESTful API server (which could communicate with the game server via a headless client)
 
-## Exploration World
-* Difficulty: Easy
-* https://github.com/MovingBlocks/Terasology/issues/2775
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [jellysnake](http://forum.terasology.org/members/jellysnake.1938/),
- [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [MaxBorsch](http://forum.terasology.org/members/instant.1886), [Cpt. Crispy Crunchy](http://forum.terasology.org/members/cpt-crispy-crunchy.1688), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
-* Helpful skills: World generation (random noise), game design theory, building / structure architecture with some artistic flair
-
-While this is a relatively easy item the challenge will be writing an ambitious GSOC proposal that can fill a summer with what might become the most involved world to play in yet - just enabling all the suggested modules and throwing in a few random extras won't be enough!
-
-There needs to be a solid theme and feel to playing through the world. Exactly what that should be is up to the student's imagination and design/writing skills. Expect code to be focused on gameplay logic systems meant to tie the different pieces together. 
-
-This item may be suitable for combining with something else, like a unique feature that would fit well into the designed world.
-
 ## Crash/Issue reporting improvements
+
 * Difficulty: Moderate
 * https://github.com/MovingBlocks/Terasology/issues/2765
 * Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [Cervator](http://forum.terasology.org/members/cervator.2), [rzats](http://forum.terasology.org/members/rostyslav-zatserkovnyi.1659)
@@ -135,6 +148,7 @@ This item would take it a step further to do automatic return of analytics to so
 There are existing frameworks that support such efforts, part of this idea would be researching what's available and writing a proposal for how to achieve this for Terasology
 
 ## Deep into Shaderland
+
 * Difficulty: Moderate to High
 * https://github.com/MovingBlocks/Terasology/issues/3251
 * Contacts: [manu3d](http://forum.terasology.org/members/manu3d.1256)
@@ -177,6 +191,7 @@ Fairly straight forward item that can be extended as necessary to fit GSOC scope
 Closely related with the Customizable characters, naturally, but that item is more about the support while this is about configuration. Ideally they'd be done together.
 
 ## Customizable characters
+
 * Difficulty: High
 * https://github.com/MovingBlocks/Terasology/issues/2239
 * Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [glasz](http://forum.terasology.org/members/glasz.66)
@@ -377,13 +392,3 @@ Last GSoC, arpan98 took on this task (and another one), and was able to improve 
 However, there is still a long way to go until Genome can become a big part of the game. For example, it should be integrated into SimpleFarming to produce variation in different plant features through genetics, as is described in [this issue](https://github.com/Terasology/SimpleFarming/issues/46). There is an open [Pull Request](https://github.com/Terasology/SimpleFarming/pull/57) which aims at getting started with this, but most of it needs to be rewritten as it isn't compatible with the recent refactor of the SimpleFarming module. Integration with WildAnimals also needs a lot of work.
 
 Check out [this issue](https://github.com/Terasology/SimpleFarming/issues/82) for a tentative roadmap for integrating Genome with SimpleFarming.
-
-## New sub game/gameplay template
-
-* Difficulty: Moderate
-* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
-* Helpful skills: Knowledge of game design. 
-
-One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology. These are games that are of a different genre to simple Sandbox, ideas could include a Tower Defence game, a Dungeon Crawler game, an action RPG.
-
-Creating this will involve having to use existing modules as well as creating new ones. It's main focus is on content rather than on systems, and the goal is to have a playable end product. This is very similar to the Exploration World idea, which can be seen as a Sandbox specific case of this idea.
