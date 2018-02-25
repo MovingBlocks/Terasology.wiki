@@ -101,6 +101,7 @@ While you could propose a completely new and previously not thought of concept i
 * A Slime Rancher type game based on our Gooey, see [design write-up](https://forum.terasology.org/threads/gookeeper-game-concept.2099) - this could mix in some elements from the Genome suggestion
 * A tower defense type game (could mix in Light & Shadow or similar)
 * A better biome based world with greater variety than our current basics, with more meaningful differences, like survival factors to consider, unique flora and fauna, and/or a progression based equipment/supply tree to climb as you explore the world ("need x from biome y to survive in biome z")
+* An initial implementation of Metal Renegades, with a [design write-up in the forum](https://forum.terasology.org/threads/metal-renegades-wild-west-meets-robots.1079/)
 
 **Note:** This is a fairly approachable item, yet it may be more difficult to stand out with a proposal if multiple other students also approach this topic. It is also likely to be tricky to scope correctly to fit within a summer of effort. Please do read on and see if you find a more unique item a better fit for you personally! :-)
 
