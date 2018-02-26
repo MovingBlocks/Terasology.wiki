@@ -10,7 +10,7 @@ To get started with coding for Terasology just have a Java 8 SDK handy, and idea
 * Code code code, test locally.
 * Push to your fork for engine changes, create module forks or ask for write permissions and push module changes there
 * Make PRs, get them merged, revel in open source geek Nirvana!
-  * To find some issues to work on, check out the [Bite-size](https://github.com/MovingBlocks/Terasology/labels/Bite-size) (a few hours of work, fairly easy to do) and [Mentor-size](https://github.com/MovingBlocks/Terasology/labels/Mentor-size) (doable in a week or two with advice and assistance from a casual mentor) issue lists.
+  * To find some issues to work on, check out the [Bite-size](https://github.com/MovingBlocks/Terasology/labels/Good%20First%20Issue) (a few hours of work, fairly easy to do) and [Mentor-size](https://github.com/MovingBlocks/Terasology/labels/Mentor-size) (doable in a week or two with advice and assistance from a casual mentor) issue lists.
 * Come [introduce yourself in the forum](http://forum.terasology.org/forum/contributor-introductions.7) and let us know what you'd like to do!
 
 
