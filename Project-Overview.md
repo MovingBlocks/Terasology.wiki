@@ -21,10 +21,10 @@ The central components of Terasology live under two GitHub Organizations. The on
 See [[Codebase Structure]] for more details on each piece
 
 * [MovingBlocks](https://github.com/MovingBlocks) - this organization primarily contains the engine itself plus facades. It also holds some library projects - more below
- * [Engine](https://github.com/MovingBlocks/Terasology): The beating heart of the game. Also contains the PC Facade (the standard application) and the Core Module, as they're required for the base game to run normally
+  * [Engine](https://github.com/MovingBlocks/Terasology): The beating heart of the game. Also contains the PC Facade (the standard application) and the Core Module, as they're required for the base game to run normally
 * [Terasology](https://github.com/Terasology) - this organization is entirely meant for hosting content modules. These come in two flavors
- * Root repos: Modules that follow the full [[Contributor Guidelines]] and may be maintained to some degree by the official community
- * Fork repos: Modules hosted by modders elsewhere on GitHub that follow the [[Modder Guidelines]] and are eligible for inclusion in official distributions and the launcher
+  * Root repos: Modules that follow the full [[Contributor Guidelines]] and may be maintained to some degree by the official community
+  * Fork repos: Modules hosted by modders elsewhere on GitHub that follow the [[Modder Guidelines]] and are eligible for inclusion in official distributions and the launcher
 
 Libraries
 ---------
