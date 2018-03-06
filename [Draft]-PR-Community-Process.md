@@ -22,6 +22,11 @@ A PR can be closed if:
     1. Announce the upcoming close in a comment like > "I will close this PR in three months as it seems inactive"
     2. After 3 months of inactivity after the comment, the PR can be closed without a second warning
 
+Alternative for point 2, above:
+- If it is inactive for more than 2 months and is not merge-ready: 
+  - announce the upcoming closure in a comment: "I will close this PR in 72 hours as it has been inactive for two months." 
+  - after 3 days of further inactivity the PR can be closed without additional warnings. 
+
 ***
 ## People with merge permissions
 Name | Permissions
