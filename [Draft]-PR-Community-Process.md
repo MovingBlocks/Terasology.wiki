@@ -13,7 +13,7 @@ A PR which seems ready to be merged but does not have enough approvals may be me
 3. 14 Days later, given no other activity/feedback occured, the PR may be merged
 
 ## 3. Exceptions: Huge PRs, API breaking, Global architecture decisions
-For large PRs or potential API breaking changes, request a review from cervator to test the PR in the all-module-workspace. The 14 days-rule for incativity does still apply, slow progress with some breaking changes is preferable to no progress ;)
+For large PRs or potential API breaking changes, request a review from cervator to test the PR in the all-module-workspace. The 14 days-rule for inactivity does still apply, slow progress with some breaking changes is preferable to no progress ;)
 
 ## 4. When to close a PR
 A PR can be closed if:
