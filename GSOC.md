@@ -83,7 +83,7 @@ Here is a more step-by-step guide:
 ## New or expanded gameplay template
 
 * Difficulty: Varies
-* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080), [Florian](http://forum.terasology.org/members/florian.1335/), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Nihal](https://forum.terasology.org/members/nihal-singh.1869/). [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
+* Contacts: [jellysnake](http://forum.terasology.org/members/jellysnake.1938/), [vampcat](http://forum.terasology.org/members/vampcat.2080), [msteiger](http://forum.terasology.org/members/msteiger.1197), [Nihal](https://forum.terasology.org/members/nihal-singh.1869/). [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [iojw](http://forum.terasology.org/members/isaac.1943), [mandarj](https://forum.terasology.org/members/mandarj.1964/)
 * Helpful skills: Knowledge of game design and a vivid imagination.
 
 One of the great advantages of Terasology is that it provides a very basic and empty engine when no modules are included. Whilst most people associate voxel games with sandbox games and similar, we want to produce a wide variety of gameplay templates and sub games that use Terasology.
@@ -216,7 +216,7 @@ If you are interested on working on this particular challenge please engage in t
 
 * https://github.com/MovingBlocks/Terasology/issues/1487
 * Difficulty: Easy
-* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270), [florian](http://forum.terasology.org/members/florian.1335/)
+* Contacts: [msteiger](http://forum.terasology.org/members/msteiger.1197), [Josharias](http://forum.terasology.org/members/josharias.1201), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270),
 * Helpful skills: resource loading/locating, web design, presentation
 
 This is a fairly straight forward addition to the create world / load game screens, and similar locations in the main menu. Currently we only use text to describe modules and worlds. But a picture is worth a thousand words!
