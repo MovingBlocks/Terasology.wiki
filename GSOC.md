@@ -180,38 +180,6 @@ Our Light & Shadow concept is the oldest design we have with the most available 
 
 While we still lack key features in combat and meaningful PvP to achieve full replayable content with L&S at a scope suitable for GSOC the world setup should be doable, including many of the central gameplay features like base setup and maintenance. 
 
-## Player avatar selection
-
-* Difficulty: Easy
-* https://github.com/MovingBlocks/Terasology/issues/2476
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [msteiger](http://forum.terasology.org/members/msteiger.1197), [skaldarnar](http://forum.terasology.org/members/skaldarnar.270)
-* Helpful skills: User interface design
-
-Fairly straight forward item that can be extended as necessary to fit GSOC scope. Add support for having the player configure their avatar of choice, possibly overridden by certain gameplay templates that put restrictions on what the player can play as.
-
-Closely related with the Customizable characters, naturally, but that item is more about the support while this is about configuration. Ideally they'd be done together.
-
-## Customizable characters
-
-* Difficulty: High
-* https://github.com/MovingBlocks/Terasology/issues/2239
-* Contacts: [Florian](http://forum.terasology.org/members/florian.1335), [glasz](http://forum.terasology.org/members/glasz.66)
-* Helpful skills: 3D graphics, 3D Modelling, Blender
-
-While Terasology already supports animated meshes, they don't get currently used for the player controlled character yet.
-
-Thus if you view another player in multiplayer you see just a place holder monkey head mesh.
-
-Since the character is something players identifies with it should be made good looking and customizable.
-
-Some brain storming in that area:
-
-*The armor of the player could be made of many small parts that can be individually chosen and added
-* An item/NPC could allow the modification, form and color of the hair
-* The face could be based on many small parameters. e.g. one parameter controls the form of the mouth, the other the color and form of the eyes, etc. (even if it may just be a single pixle)
-
-Ideally of course the API for generating the customizable model should be separated from the in-game mechanism to activate it, so that alternative activation strategies are possible.
-
 ## Renovation for MasterOfOreon
 
 * https://github.com/MovingBlocks/Terasology/issues/2078
