@@ -3,14 +3,14 @@ The first thing to understand when you submit a Pull Request (PR) is that you ar
 
 Somebody has to spend time to review the PR, test it and then merge it, the review part usually being the most time-consuming. 
 
-This page intends to offer some clear guidelines on how to structure your PR process to minimize Reviewer's time and maximize the efficiency. 
+This page intends to offer some clear guidelines on how to structure your PR process to minimize Reviewer's time and maximize the efficiency of the process.
 
 == Executive Summary ==
 * Talk to People
 * Produce good code and structured commits
 * Keep it Small
 * Write a solid Description
-* Use GitHub thumbs-up
+* Use GitHub well
 
 == How To Work on a PR Efficiently ==
 ===Step Zero for an efficient PR: before you even start writing code===
