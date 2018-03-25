@@ -56,11 +56,9 @@ This page intends to offer some clear guidelines on how to structure your PR pro
 * Once you have submitted a PR, feel free to add your own github comments to pieces of code you wish to draw attention to.
 ** I.e. to have a second opinion on a specific section you are not fully convinced about.
 * '''When the feedback arrives do <u>not rush to push new commits</u>:'''
-** when you push new commits you may hide conversations that haven't reached a conclusion.
-* '''Instead, <u>every</u> conversation related to a piece of feedback should end with a thumb up before new commits are pushed.'''
-** You should mark with a thumb up the last comment from a reviewer to declare that A) you accept it <u>and</u> B) in your local repository you made the requested changes - do not add the thumb up earlier!
-** Your reviewer should mark the last comment from you to declare that he accepts your clarifications and counterarguments and no longer requires the change he or she suggested. 
-* '''Once the last comment for each piece of feedback has been thumbed up by you or the reviewer, you may push new submits.'''
+** When you push new commits you may hide conversations that haven't reached a conclusion.
+** Ideally, every conversation should end with a thumb up from you or from the reviewer, before new commits are pushed.
+** And your own thumb up should mean: I made the local changes requested - it's a good way to keep track of what you did and didn't yet.
 * One thing to not use GitHub for: Editing files on the website using the GitHub code editor in your browser. This bypasses a lot of checks that local code editors / IDEs do well, like matching existing whitespace and actually validating that code still compiles. 
 
 == Conclusion ==
