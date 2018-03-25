@@ -58,7 +58,7 @@ This page intends to offer some clear guidelines on how to structure your PR pro
 * '''When the feedback arrives do <u>not rush to push new commits</u>:'''
 ** When you push new commits you may hide conversations that haven't reached a conclusion.
 ** Ideally, every conversation should end with a thumb up from you or from the reviewer, before new commits are pushed.
-** And your own thumb up should mean: I made the local changes requested - it's a good way to keep track of what you did and didn't yet.
+** And your own thumb up should mean: "I made the requested changes locally" - it's a good way to keep track of what you did and didn't yet, before you push the new commits.
 * One thing to not use GitHub for: Editing files on the website using the GitHub code editor in your browser. This bypasses a lot of checks that local code editors / IDEs do well, like matching existing whitespace and actually validating that code still compiles. 
 
 == Conclusion ==
