@@ -26,7 +26,7 @@ GooeyJr is our friendly local IRC bot, the next generation of our previous IRC b
  
 For help with GooeyJr simply enter `GooeyJr help` in `#terasology` on Freenode, or even open a private message with the bot and use plain `help` to interact more quietly.
 
-gooey-bridge is the bot connects our IRC channel to our Slack and Discord channels, replicating messages from all the platforms to each other.
+gooey-bridge is the bot connects our IRC channel to our Slack and Discord channels, replicating messages from all the platforms to each other. As such, all messages sent on IRC are stored on the other platforms as well.
 
 ## See also
 
