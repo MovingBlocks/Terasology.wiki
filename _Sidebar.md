@@ -60,4 +60,5 @@
 ### Other
 
   - [Summer of Code](GSOC)
+     - [[GSOC Mentoring]]
   - [Google Code-In](GCI)
