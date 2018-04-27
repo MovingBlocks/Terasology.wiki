@@ -18,11 +18,7 @@ A "party over here!" team (flock of mentors on a popular item) should focus on e
 
 * **Architect** - moderate time requirements, moderate importance. Person knows the related code well enough to be an authority on the topic (or is the closet thing we have to one). Guides student and others in good practices through planning sessions and light PR review focusing on structure, not necessarily testing. Not required for a project but highly recommended.
 
-* **Bureaucrat** - low time, highly critical. Knows how GSOC works. Responsible for student evaluations, organizing the weekly meeting, keeping the GitHub project board accurate, and should engage others as needed (both student and other mentors). Special: every project should have a secondary Bureaucrat or a follower with the ability to step in if needed (if the primary goes MIA)
-
-
-**bureaucrat**: fill out the student evaluations (which naturally means you need to follow closely enough to know how the project is going), attend the weekly meeting, help keep the GitHub project board organized, make sure the whole group is engaged (student is active, mentors are helping out the best they can, etc)
-
+* **Bureaucrat** - low time, highly critical. Knows how GSOC works. Responsible for filling out student evaluations (which means you need to follow closely enough to know how the project is going), organizing and attend the weekly meeting, keeping the GitHub project board accurate, and make sure the whole group is engaged (student is active, mentors are helping out the best they can). Special: every project should have a secondary Bureaucrat or a follower with the ability to step in if needed (if the primary goes MIA)
 
 * **Consultant** - low time but high skill. Has been identified as valuable on one of more topics that may come up. Won't necessarily engage on own initiative. Anybody on the team can poke a consultant to please help out when relevant, and especially Bureaucrats should keep Consultants in mind. Typically Consultants would be longer term experts with limited time who are reluctant to commit to an entire project (scope and/or duration)
 
