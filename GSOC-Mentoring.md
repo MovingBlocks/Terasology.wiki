@@ -12,3 +12,5 @@ while a designer might go "I haven't reviewed the code in detail but the game wo
 **engineer**: both reviewing and testing PRs. Sort of an in-between role where you can say you assume it is both architected right and designed correctly, where you mostly focus on making sure all the code passes builds, quality checks, the game runs, and it seemingly does what it says it should.  so you don't need as much higher level understanding as architect or designer, but you have time available to jump in and see how it looks and works.
 
 **bureaucrat**: fill out the student evaluations (which naturally means you need to follow closely enough to know how the project is going), attend the weekly meeting, help keep the GitHub project board organized, make sure the whole group is engaged (student is active, mentors are helping out the best they can, etc)
+
+**consultant**: "Do all the other stuff occasionally if asked for help" - which might be what the bureaucrat would be poking people about if something isn't getting done
