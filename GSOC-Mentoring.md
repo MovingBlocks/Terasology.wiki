@@ -16,15 +16,15 @@ A regular team (moderate item & student) would be 3+ mentors spread across roles
 
 A "party over here!" team (flock of mentors on a popular item) should focus on excess capacity in Engineers, keeping a primary Architect and/or Designer to avoid divergent architecture/design. Good opportunity for Es to learn more about A & D and take on such a role in a future project themselves.
 
-* **Architect** - moderate time requirements, moderate importance. Person knows the related code well enough to be an authority on the topic (or is the closet thing we have to one). Guides student and others in good practices through planning sessions and light PR review focusing on structure, not necessarily testing. Not required for a project but highly recommended.
+* **Architect** - moderate time requirements, moderate importance. Person knows the related code well enough to be an authority on the topic (or is the closet thing we have to one) and helps with planning. Helps the student and others arrive at a solid architecture (following solid coding practices, good performance, etc) through planning sessions and light PR review, focusing on structure, not necessarily testing. Not required for a project but highly recommended.  PR reviews along the lines of "Yeah that design looks good, although I haven't tested it".
 
 * **Bureaucrat** - low time, highly critical. Knows how GSOC works. Responsible for filling out student evaluations (which means you need to follow closely enough to know how the project is going), organizing and attend the weekly meeting, keeping the GitHub project board accurate, and make sure the whole group is engaged (student is active, mentors are helping out the best they can). Special: every project should have a secondary Bureaucrat or a follower with the ability to step in if needed (if the primary goes MIA)
 
 * **Consultant** - low time but high skill. Has been identified as valuable on one of more topics that may come up. Won't necessarily engage on own initiative. Anybody on the team can poke a consultant to please help out when relevant, and especially Bureaucrats should keep Consultants in mind. Typically Consultants would be longer term experts with limited time who are reluctant to commit to an entire project (scope and/or duration)
 
-* **Designer** - moderate time, moderate importance. Helps refine the students proposal through planning sessions, focusing on the end user experience. Performs some usage testing, with a focus on stuff working as intended, not just as written. Compares to the Architect and is likewise optional but highly recommended (in theory the student is the default Designer and their proposal the initial design)
+* **Designer** - moderate time, moderate importance. Understands the *end user functionality* desired by the project, and helps make sure the project is outputting functionality that actually does what it is supposed to do, leading to a good user experience.  Helps refine the students proposal through planning sessions, focusing on the end user experience. Performs some usage testing, with a focus on stuff working as intended, not just as written. Compares to the Architect and is likewise optional but highly recommended (in theory the student is the default Designer and their proposal the initial design).  PR reviews along the line of "I haven't reviewed the code in detail but the game works and does what it should!"
 
-* **Engineer** - high time, high importance. Does main PR review and logical testing (stuff works as written, but not necessarily as intended). Assists student with implementation questions, helping with research if needed. Is the "main tank" of the team, with the highest time requirements, but lowest skill requirements. One required, multiple desired (better time coverage and more perspectives)
+* **Engineer** - high time, high importance. Does main PR review and logical testing (stuff works as written, but not necessarily as intended). Assists student with implementation questions, helping with research if needed. Is the "main tank" of the team, with the highest time requirements, but lowest skill requirements. One required, multiple desired (better time coverage and more perspectives).  Sort of an in-between role where you can say you assume it is both architected right and designed correctly, where you mostly focus on making sure all the code passes builds, quality checks, the game runs, and it seemingly does what it says it should.
 
 * **Follower** - low time, low importance. Simply somebody curious enough to follow the project closely to maybe help out, but probably not. May be learning alongside the student. Higher skill individuals could be staying in touch to potentially step in as an emergency backup if needed, but be reluctant to commit to a larger time demand up front otherwise.
 
@@ -45,15 +45,3 @@ Maybe "Department" is a better word than "teams" to think of the badges in the f
 * Engineer == Contributor and maybe the most interesting link
 
 This allows for a nice flow from general contributor to stepping up to provide more engineering capacity in mentoring contexts. As more is learned architecture or design might be a next step. Not as much is expected from "plain" engineers than from architects or designers.
-
-
-
-**architect**: understands the area at a technical level and can help the student arrive at solid architecture (following solid coding practices, good performance, etc). Mainly involved in planning (edit: and some light PR review from structure) (edited)
-
-**designer**: understands the *end user functionality* desired by the project, and helps make sure the project is outputting functionality that actually does what it is supposed to do, leading to a good user experience. Also mainly involved in planning, but also play testing to get the right "feel" of content (if appropriate)
-
-often the same person will do both things, but it is entirely possible to have the best architecture possible yet fail horribly at addressing the end user needs :slightly_smiling_face:  also expecting architect will involve some PR review to where you can validate that "Yeah that looks good, tho I haven't tested it"
-while a designer might go "I haven't reviewed the code in detail but the game works and does the thing!"
-
-
-**engineer**: both reviewing and testing PRs. Sort of an in-between role where you can say you assume it is both architected right and designed correctly, where you mostly focus on making sure all the code passes builds, quality checks, the game runs, and it seemingly does what it says it should.  so you don't need as much higher level understanding as architect or designer, but you have time available to jump in and see how it looks and works.
