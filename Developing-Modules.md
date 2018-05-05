@@ -37,7 +37,7 @@ As with fetching a module be sure to adjust your workspace after your module lin
 
 Then let IntelliJ finish and prompt you to restart to update the project structure.
  
-You'll notice the new module directory has been created with some placeholder files. Adjust `module.txt` accordingly to describe your module.
+You'll notice the new module directory has been created with some placeholder files. Adjust [[module.txt|Module.txt]] accordingly to describe your module.
  
 Connecting your new module to a home on GitHub can be done in one of two ways, either of which needs you to create a new remote reference in the local Git repo.
 
