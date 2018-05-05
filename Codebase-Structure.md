@@ -112,6 +112,7 @@ For more on modules see:
 * [[Module.txt]] the manifest for a module. Includes description stuff, author info, dependencies, etc.
 * [[Versioning]] - we follow [Semantic Versioning](http://semver.org) (SemVer).
 * [[Modding Guide]]
+* [[Gestalt Modules|https://github.com/MovingBlocks/gestalt/wiki/Modules]] - In-depth discussion of Modules (non-Terasology-specific)
 * TODO: More links!
 
 Other File Types
