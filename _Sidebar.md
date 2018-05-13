@@ -61,4 +61,5 @@
 
   - [Summer of Code](GSOC)
      - [[GSOC Mentoring]]
+     - [[GSOC Project Structure]]
   - [Google Code-In](GCI)
