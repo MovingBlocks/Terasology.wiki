@@ -1,22 +1,16 @@
-This page contains a suggested outline with explanations for how to handle an accepted GSOC project from the time of acceptance to the final evaluation and beyond. We've tried using [Trello](trello.com) for keeping track of things and for 2018 are taking in a step deeper with a [GSOC column on a Trello roadmap with a step-by-step checklist](https://trello.com/b/E6PfiSX8/roadmap-and-volunteers)
+This page contains a suggested outline with explanations for how to handle an accepted GSOC project from the time of acceptance to the final evaluation and beyond. We've tried using [Trello](trello.com) for keeping track of things and for 2018 are taking in a step deeper with a [GSOC column on a Trello roadmap with a step-by-step checklist](https://trello.com/b/E6PfiSX8/roadmap-and-volunteers). We naturally also use GitHub heavily along with our forum.
 
-## Summary Info
+## GitHub
 
-Every GSOC project ends up with some metadata. For easy editing of this data during project planning we use a Trello card for each project, then later summarize _some_ of the info in the student's forum thread as well. Template and description follows:
+GitHub serves two purposes. One is simply storing the produced code in a suitable location, another is keeping a GitHub project board to manage tasks for the given GSOC project.
 
-* Description: Brief description of what the project aims to achieve
-* Student: Name of student plus any alternative nicknames on various services
-* Mentors: List of mentors
-* Github: Link to the project board on GitHub
-* Slack: #some-channel on Slack that's the primary home for live chat 
-* Forum: Link to the student's GSOC forum thread (for regular updates)
-* Weekly meeting: Scheduled time for the student + mentor team to meet and discuss progress / status
-* Blog: We encourage students to do blog entries for their work, rather than just forum threads (which may just be links to the blog and some real brief notes in that case)
-* Availability: Reminder for anything unusual such as a student being unavailable during period x, which might mean they aim to start a week or two early to make up time. Could also cover unavailable time during the bonding period so we can better coordinate planning sessions
-* Proposal: Link to the original proposal (the timeline built on the project board may vary)
-* API impact: Whether or not the project is likely to cause a violation of the [[Modding API]] at some point and if so then roughly how so we can plan ahead (long term topic branch for the engine for instance)
+There are two main GitHub organizations involved, which may grow in the future
 
-## The Project Board
+* [Terasology](https://github.com/Terasology) - this organization holds all Terasology modules, and content-focused projects will tend to affect one or more module repos. The GitHub project board for these projects should be defined under this org.
+* [MovingBlocks](https://github.com/MovingBlocks) - this holds anything not a module, like the engine itself and a variety of libraries and infrastructure related repos. Any project that mostly affects the engine, our infrastructure, and so on should go under this org.
+  * [DestinationSol](http://destinationsol.org)'s "engine" and similar also lives under this org, with its modules likewise in a separate dedicated org. DS GSOC projects thus may go here or in the future under its module org.
+
+### The Project Board
 
 [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) has become a typical way to organize software development and GitHub offers a basic board you can use with the process, including some nice automated extras like closed PRs going to a "Done" column.
 
@@ -39,7 +33,28 @@ Some steps to be sure to get done to the project board
 
 The final ordering of the columns should be (from left being furthest out to right being closest to or beyond completion): [Outbox,] Backlog, Month 3, Month 2, Month 1, In Progress, Done
 
-## Pre-GSOC (Bonding Period)
+## Trello Project Card
+
+Trello is primarily used to organize GSOC itself, not so much the work being done by students. The main product here is a single project summary and progress card that lives on our [Roadmap Trello](https://trello.com/b/E6PfiSX8/roadmap-and-volunteers) and should be tended over the project's duration by the team, checking off items as they are completed. The card is described in deeper detail in the following sections
+
+### Summary Info
+
+Every GSOC project ends up with some metadata. For easy editing of this data during project planning we use a Trello card for each project, then later summarize _some_ of the info in the student's forum thread as well. Template and description follows:
+
+* Description: Brief description of what the project aims to achieve
+* Student: Name of student plus any alternative nicknames on various services
+* Mentors: List of mentors
+* Github: Link to the project board on GitHub
+* Slack: #some-channel on Slack that's the primary home for live chat 
+* Forum: Link to the student's GSOC forum thread (for regular updates)
+* Weekly meeting: Scheduled time for the student + mentor team to meet and discuss progress / status
+* Blog: We encourage students to do blog entries for their work, rather than just forum threads (which may just be links to the blog and some real brief notes in that case)
+* Availability: Reminder for anything unusual such as a student being unavailable during period x, which might mean they aim to start a week or two early to make up time. Could also cover unavailable time during the bonding period so we can better coordinate planning sessions
+* Proposal: Link to the original proposal (the timeline built on the project board may vary)
+* API impact: Whether or not the project is likely to cause a violation of the [[Modding API]] at some point and if so then roughly how so we can plan ahead (long term topic branch for the engine for instance)
+
+
+### Pre-GSOC (Bonding Period)
 
 This time is ideal for filling out the summary info, making sure everything is ready for the project to start. It is also good for any remaining (re)planning needed if the proposal doesn't translate 100% exactly to a set of story cards for the project board. It should be possible to copy the following list into a Trello checklist to create one item per line (although we should have a template card / an initial student to just copy off - plagiarizing is great for building checklists!)
 
@@ -54,7 +69,7 @@ This time is ideal for filling out the summary info, making sure everything is r
 * API impact considered - has been filled in for the summary
 * Slack channel reminder set with channel ping - use `/remind #channel-name about weekly GSOC @channel meeting at 4 pm EDT every Sunday` to set the reminder in the given channel
 
-## GSOC work period
+### GSOC work period
 
 After the work period formally starts we expect the student plus mentor team to meet once a week, and at a minimum post an update to the Slack channel and the forum/blog (for better visibility) weekly. As a slight additional bit of structure to that we can keep a checklist of the same in the Trello card. Feel free to add dates to mark the weeks better.
 
@@ -80,7 +95,7 @@ In addition to the regular weekly events there are a few other spots with extras
 * Student submits work + eval
 * Final eval - mentor
 
-## Post-GSOC
+### Post-GSOC
 
 After the project work has been turned in and evaluated there are usually a few loose threads to tie up or extras that could be done.
 
@@ -89,3 +104,18 @@ After the project work has been turned in and evaluated there are usually a few 
 * Presentation of new features available (may be part of project / final blog)
 * Future potential in the area / where to go next / new person start hints (could also be a blog entry)
 * Close out project board (especially the "Outbox") / make follow-up issues
+
+## Forum
+
+Our forum is the default place for update reports and a single project thread should be posted and maintained per student in the [Student Forum](https://forum.terasology.org/threads/gsoc-2018-overview.2163)
+
+The initial post should include some of the details from the Trello card's summary info. Students should aim to post a weekly update which could be entirely in the thread or consist of a few brief words and a link to their blog.
+
+### Suggested template for weekly report
+
+* What have you achieved in the last xxx?
+* What are you currently working on?
+* What problems are you currently facing?
+* Is anything blocking you from making progress?
+* List of PRs and opened/closed Issues
+* Something else (pictures of new content, code snippets, new wiki content, …)
