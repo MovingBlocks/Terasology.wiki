@@ -7,8 +7,8 @@ GitHub serves two purposes. One is simply storing the produced code in a suitabl
 There are two main GitHub organizations involved, which may grow in the future
 
 * [Terasology](https://github.com/Terasology) - this organization holds all Terasology modules, and content-focused projects will tend to affect one or more module repos. The GitHub project board for these projects should be defined under this org.
-* [MovingBlocks](https://github.com/MovingBlocks) - this holds anything not a module, like the engine itself and a variety of libraries and infrastructure related repos. Any project that mostly affects the engine, our infrastructure, and so on should go under this org.
-  * [DestinationSol](http://destinationsol.org)'s "engine" and similar also lives under this org, with its modules likewise in a separate dedicated org. DS GSOC projects thus may go here or in the future under its module org.
+* [MovingBlocks](https://github.com/MovingBlocks) - this holds anything not a module, like the [engine](http://github.com/MovingBlocks/Terasology) itself and a variety of libraries and infrastructure related repos. Any project that mostly affects the engine, our infrastructure, and so on should go under this org.
+  * [DestinationSol](http://destinationsol.org)'s "[engine](https://github.com/MovingBlocks/DestinationSol)" and similar also lives under this org, with its modules likewise in a [separate dedicated org](https://github.com/DestinationSol/). DS GSOC projects thus may go here or in the future under its module org.
 
 ### The Project Board
 
@@ -16,7 +16,7 @@ There are two main GitHub organizations involved, which may grow in the future
 
 We're trying to use that process to track GSOC projects. This is not necessarily a mandatory requirement if the student + mentor team are more comfortable with a different tool instead, such as Trello. Talk it out if needed. But ideally most/all projects will follow the standard making it easier to keep track.
 
-During the bonding period when projects have been announced the board should be created, populated, and finalized in its initial form toward the end of the bonding period / very early work period. During the work period it should be reviewed regularly, mostly during the weekly meetings, to make sure goals remain realistic. Expect plans to change and cards to move around between months or even get moved out to the backlog or even out of the project entirely if reaching those tasks becomes infeasible.
+During the bonding period when projects have been announced the board should be created, populated, and finalized in its initial form toward the end of the bonding period / very early work period. During the work period it should be reviewed regularly, mostly during the weekly meetings, to make sure goals remain realistic. Expect plans to change and cards to move around between months, get moved out to the backlog or even go out of the project entirely if reaching those tasks becomes unrealistic.
 
 Extras such as stretch goals from the proposal should start in the backlog and only be moved to a month when there is available space. As the project approaches the end create an "Outbox" column for features that have been cut from the main project but may be desirable in the future.
 
@@ -39,35 +39,34 @@ Trello is primarily used to organize GSOC itself, not so much the work being don
 
 ### Summary Info
 
-Every GSOC project ends up with some metadata. For easy editing of this data during project planning we use a Trello card for each project, then later summarize _some_ of the info in the student's forum thread as well. Template and description follows:
+Every GSOC project ends up with some metadata, which goes into a summary section. Some parts from there can also be posted in the forum thread. Template and description follows:
 
-* Description: Brief description of what the project aims to achieve
-* Student: Name of student plus any alternative nicknames on various services
-* Mentors: List of mentors
-* Github: Link to the project board on GitHub
-* Slack: #some-channel on Slack that's the primary home for live chat 
-* Forum: Link to the student's GSOC forum thread (for regular updates)
-* Weekly meeting: Scheduled time for the student + mentor team to meet and discuss progress / status
-* Blog: We encourage students to do blog entries for their work, rather than just forum threads (which may just be links to the blog and some real brief notes in that case)
-* Availability: Reminder for anything unusual such as a student being unavailable during period x, which might mean they aim to start a week or two early to make up time. Could also cover unavailable time during the bonding period so we can better coordinate planning sessions
-* Proposal: Link to the original proposal (the timeline built on the project board may vary)
-* API impact: Whether or not the project is likely to cause a violation of the [[Modding API]] at some point and if so then roughly how so we can plan ahead (long term topic branch for the engine for instance)
-
+* **Description**: Brief description of what the project aims to achieve
+* **Student**: Name of student plus any alternative nicknames on various services
+* **Mentors**: List of mentors
+* **Github**: Link to the project board on GitHub
+* **Slack**: _#some-channel_ on Slack that's the primary home for live chat 
+* **Forum**: Link to the student's GSOC forum thread (for regular updates)
+* **Weekly meeting**: Scheduled time for the student + mentor team to meet and discuss progress / status
+* **Blog**: We encourage students to do blog entries for their work, rather than just forum threads (which may just be links to the blog and some real brief notes in that case)
+* **Availability**: Reminder for anything unusual such as a student being unavailable during period x, which might mean they aim to start a week or two early to make up time. Could also cover unavailable time during the bonding period so we can better coordinate planning sessions
+* **Proposal**: Link to the original proposal (the timeline built on the project board may vary)
+* **API impact**: Whether or not the project is likely to cause a violation of the [[Modding API]] at some point and if so then roughly how so we can plan ahead (long term topic branch for the engine for instance)
 
 ### Pre-GSOC (Bonding Period)
 
 This time is ideal for filling out the summary info, making sure everything is ready for the project to start. It is also good for any remaining (re)planning needed if the proposal doesn't translate 100% exactly to a set of story cards for the project board. It should be possible to copy the following list into a Trello checklist to create one item per line (although we should have a template card / an initial student to just copy off - plagiarizing is great for building checklists!)
 
-* GitHub board created - an initial empty board has been set up on GitHub as detailed in its section above
-* GitHub board populated - the proposal is roughly represented on the board via cards in months 1-3
-* GitHub board planning finalized - feedback from planning sessions have been applied to the board (add, remove, modify)
-* Slack channel ready - there is a dedicated channel on Slack with the student + mentor team present
-* Forum thread posted - student has posted a project thread in our [student forum](https://forum.terasology.org/forum/student-programs-gsoc-gci.64/)
-* Weekly meeting scheduled - the team has agreed on an ideal weekly time to meet (can use a [Doodle Poll](https://doodle.com) to figure out ideal times) and a calendar invite has been sent out (include terasology@gmail.com to add it to the overall project calendar)
-* Blog arranged / approach chosen - student has had a chance to set up a blog if desired, if not then can just use forum
-* Availability confirmed / detailed - has been filled in for the summary
-* API impact considered - has been filled in for the summary
-* Slack channel reminder set with channel ping - use `/remind #channel-name about weekly GSOC @channel meeting at 4 pm EDT every Sunday` to set the reminder in the given channel
+* **GitHub board created** - an initial empty board has been set up on GitHub as detailed in its section above
+* **GitHub board populated** - the proposal is roughly represented on the board via cards in months 1-3
+* **GitHub board planning finalized** - feedback from planning sessions have been applied to the board (add, remove, modify)
+* **Slack channel ready** - there is a dedicated channel on Slack with the student + mentor team present
+* **Forum thread posted** - student has posted a project thread in our [student forum](https://forum.terasology.org/forum/student-programs-gsoc-gci.64/)
+* **Weekly meeting scheduled** - the team has agreed on an ideal weekly time to meet (can use a [Doodle Poll](https://doodle.com) to figure out ideal times) and a calendar invite has been sent out (include terasology@gmail.com to add it to the overall project calendar)
+* **Blog** - student has had a chance to set up a blog if desired, if not then can just use forum
+* **Availability** - has been filled in for the summary
+* **API impact considered** - has been filled in for the summary
+* **Slack channel reminder set** - use `/remind #channel-name about weekly GSOC @channel meeting at 4 pm EDT every Sunday` to set the reminder in the given channel, causing a full channel ping weekly when it triggers
 
 ### GSOC work period
 
@@ -107,7 +106,7 @@ After the project work has been turned in and evaluated there are usually a few 
 
 ## Forum
 
-Our forum is the default place for update reports and a single project thread should be posted and maintained per student in the [Student Forum](https://forum.terasology.org/threads/gsoc-2018-overview.2163)
+Our [Student Forum](https://forum.terasology.org/threads/gsoc-2018-overview.2163) is the default place for update reports and a single project thread should be posted and maintained per student.
 
 The initial post should include some of the details from the Trello card's summary info. Students should aim to post a weekly update which could be entirely in the thread or consist of a few brief words and a link to their blog.
 
