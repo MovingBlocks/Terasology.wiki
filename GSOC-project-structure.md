@@ -2,7 +2,7 @@ This page contains a suggested outline with explanations for how to handle an ac
 
 ## Summary Info
 
-Every GSOC project ends up with some metadata. While we have the forum for that in part keeping a forum post updated is a bit tricky for anybody but the original poster. So in addition to listing some summary data in the student's forum thread we can also post it in a Trello card tracking the project, like so:
+Every GSOC project ends up with some metadata. For easy editing of this data during project planning we use a Trello card for each project, then later summarize _some_ of the info in the student's forum thread as well. Template and description follows:
 
 * Description: Brief description of what the project aims to achieve
 * Student: Name of student plus any alternative nicknames on various services
@@ -20,39 +20,39 @@ Every GSOC project ends up with some metadata. While we have the forum for that 
 
 [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) has become a typical way to organize software development and GitHub offers a basic board you can use with the process, including some nice automated extras like closed PRs going to a "Done" column.
 
-We're trying to use that process to track GSOC projects. This is not necessarily a mandatory requirement if the student + mentor team are more comfortable with a different tool, such as Trello instead - talk it out if needed. But ideally most/all projects will follow the standard making it easier to keep track.
+We're trying to use that process to track GSOC projects. This is not necessarily a mandatory requirement if the student + mentor team are more comfortable with a different tool instead, such as Trello. Talk it out if needed. But ideally most/all projects will follow the standard making it easier to keep track.
 
 During the bonding period when projects have been announced the board should be created, populated, and finalized in its initial form toward the end of the bonding period / very early work period. During the work period it should be reviewed regularly, mostly during the weekly meetings, to make sure goals remain realistic. Expect plans to change and cards to move around between months or even get moved out to the backlog or even out of the project entirely if reaching those tasks becomes infeasible.
 
-Extras / stretch goals from the proposal should start in the backlog and only be moved to a month when there is available space or directly to "In Progress" - naturally this may not happen for all or even any such cards. As the project approaches the end create an "Outbox" column for features that have been cut from the main project but may be desirable in the future.
+Extras such as stretch goals from the proposal should start in the backlog and only be moved to a month when there is available space. As the project approaches the end create an "Outbox" column for features that have been cut from the main project but may be desirable in the future.
 
-GitHub project boards have a progress bar that counts cards in the columns flagged as todo, in progress, and done. This progress bar should be filling up nicely toward the end, especially as features (mostly or entirely extras/stretch goals) are moved out. Be sure the "Outbox" column is *not* marked for any kind of automation, as it isn't meant to be counted toward the project status.
+GitHub project boards have a progress bar that counts cards in the columns flagged as todo, in progress, and done. This progress bar should be filling up nicely toward the end, especially as the backlog is being emptied out (worked or moved to the Outbox). Be sure the Outbox column is *not* marked for any kind of automation, as it isn't meant to be counted toward the project status.
 
 Some steps to be sure to get done to the project board
 
 * Start with the automated kanban template board. This results in three automated columns (as per May 2018)
-* Configure the board to be publicly viewable with org members having write access
+* Configure the board to be publicly viewable with org members having write access (Menu -> ... -> Settings)
 * Rename the default "ToDo" column to "Backlog" (since there will be multiple todo columns)
 * Add three month columns for the three major segments of the work period. These should be marked as todo but not involve automatically moving issues into them
-* Delete the month columns as they are spent and have been emptied out
+* Delete the month columns over time as they are spent and have been emptied out
 * Create an "Outbox" column at some point toward the end of the project to hold cards that will not be completed on time
 
-The final ordering of the columns should be (from left being furthest out to right being closest to or beyond completion): Backlog, Month 3, Month 2, Month 1, In Progress, Done
+The final ordering of the columns should be (from left being furthest out to right being closest to or beyond completion): [Outbox,] Backlog, Month 3, Month 2, Month 1, In Progress, Done
 
 ## Pre-GSOC (Bonding Period)
 
 This time is ideal for filling out the summary info, making sure everything is ready for the project to start. It is also good for any remaining (re)planning needed if the proposal doesn't translate 100% exactly to a set of story cards for the project board. It should be possible to copy the following list into a Trello checklist to create one item per line (although we should have a template card / an initial student to just copy off - plagiarizing is great for building checklists!)
 
-* GitHub board created - an initial board has been set up on GitHub as detailed in its section above
-* GitHub board populated
-* GitHub board planning finalized
-* Slack channel ready
-* Forum thread posted
-* Weekly meeting scheduled
-* Blog arranged / approach chosen
-* Availability confirmed / detailed
-* API impact considered
-* Slack channel reminder set with channel ping
+* GitHub board created - an initial empty board has been set up on GitHub as detailed in its section above
+* GitHub board populated - the proposal is roughly represented on the board via cards in months 1-3
+* GitHub board planning finalized - feedback from planning sessions have been applied to the board (add, remove, modify)
+* Slack channel ready - there is a dedicated channel on Slack with the student + mentor team present
+* Forum thread posted - student has posted a project thread in our [student forum](https://forum.terasology.org/forum/student-programs-gsoc-gci.64/)
+* Weekly meeting scheduled - the team has agreed on an ideal weekly time to meet (can use a [Doodle Poll](https://doodle.com) to figure out ideal times) and a calendar invite has been sent out (include terasology@gmail.com to add it to the overall project calendar)
+* Blog arranged / approach chosen - student has had a chance to set up a blog if desired, if not then can just use forum
+* Availability confirmed / detailed - has been filled in for the summary
+* API impact considered - has been filled in for the summary
+* Slack channel reminder set with channel ping - use `/remind #channel-name about weekly GSOC @channel meeting at 4 pm EDT every Sunday` to set the reminder in the given channel
 
 ## GSOC work period
 
