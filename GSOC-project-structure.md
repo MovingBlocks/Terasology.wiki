@@ -1,4 +1,4 @@
-This page contains a suggested outline with explanations for how to handle an accepted GSOC project from the time of acceptance to the final evaluation and beyond. We've tried using [Trello](trello.com) for keeping track of things and for 2018 are taking in a step deeper with a [GSOC column on a Trello roadmap with a step-by-step checklist](https://trello.com/b/E6PfiSX8/roadmap-and-volunteers). We naturally also use GitHub heavily along with our forum.
+This page contains a suggested outline with explanations for how to handle an accepted GSOC project from the time of acceptance to the final evaluation and beyond. We've tried using [Trello](trello.com) for keeping track of things and for 2018 are taking in a step deeper with a [GSOC column on a Trello roadmap with a step-by-step checklist](https://trello.com/b/E6PfiSX8/roadmap-and-volunteers). We, naturally, also use GitHub heavily along with our forum.
 
 ## GitHub
 
