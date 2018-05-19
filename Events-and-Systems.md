@@ -13,7 +13,7 @@ Event processing methods must have the following method signature:
 * They must be public
 * The type of the first argument must implement `Event`
 * The second argument must be of type `EntityRef`
-* The rest of the arguments if there are some must implement `Component`
+* The rest of the arguments (if there are any) must implement `Component`
 
 The signature determines when the method will be called
 * The first argument controls for which type of event the method will be called.
