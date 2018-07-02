@@ -50,6 +50,9 @@
   - Translation
     - [[Translation Guide|Translation-Guide]]
     - [[Weblate Setup]]
+  - Record & Replay
+    - [[How to Use]]
+   
 
 ### Tutorial Modules
   - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
