@@ -51,7 +51,7 @@
     - [[Translation Guide|Translation-Guide]]
     - [[Weblate Setup]]
   - Record & Replay
-    - [[How to use]]
+    - [[How to Use Record & Replay]]
    
 
 ### Tutorial Modules
