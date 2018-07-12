@@ -52,6 +52,7 @@
     - [[Weblate Setup]]
   - Record & Replay
     - [[How to Use Record and Replay]]
+    - [[Replay Tests]]
    
 
 ### Tutorial Modules
