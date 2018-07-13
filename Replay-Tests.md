@@ -9,17 +9,17 @@ This wiki page has the purpose to explain how Replay Tests work and also how to 
 
 ## Writing Replay Tests
 
-To make a replay test, simply create a class and make it extend `ReplayTestingEnvironment`. This environment class is responsible for starting the game in a replay state while using an instance of TerasologyEngine that can be accessed by the test class for testing purposes.
+To make a replay test, simply create a class and make it extend `ReplayTestingEnvironment`. This environment class is responsible for starting the game in a replay state while using an instance of TerasologyEngine that can be accessed by the test class.
 
-The next step should be to create an anonymous static thread which calls `ReplayTestingEnvironment`'s `openReplay` method, so when the thread run, it will open a replay while the testing can be done in the main thread.
+The next step should be to create a thread that runs `ReplayTestingEnvironment`'s `openReplay` method with the name of the recording to be played, so when the thread run, it will open a replay while the testing can be done in the main thread.
 
 ![](https://github.com/iaronaraujo/images/blob/master/testingWiki1.png)
 
-After the first two steps, write a public method with `@Test` annotation as you would with a normal JUnit test. In this test, make the thread call its `run` method and then open a `try-catch` block. The assertions will be inside the `try-catch` block. As it can be seen in `ReplayTestTemplate` and in the image below, there are two important `while` statements that divide the code and therefore should be in every replay test. The first `while` runs until the replay is fully loaded. The tests that check the initial values of a replay should be done right after this `while`. The second `while` runs while the replay is playing and only stops when the replay finishes. Therefore, the tests that check values in the middle of a replay should be inside this `while`, and the ones that test things right after a replay is finished should be placed right after it.
+After the first two steps, write a public method with `@Test` annotation as you would with a normal JUnit test. In this test, make the thread call its `run` method and then open a `try-catch` block. The assertions will be inside the `try-catch` block. As it can be seen in `ReplayTestTemplate` and in the image below, there are two important `while` statements that divide the code and therefore should be in every replay test. The first `while` runs until the replay is fully loaded. The tests that check the initial values of a replay should be written right after this `while`. The second `while` runs while the replay is playing and only stops when the replay finishes. Therefore, the asserts that check values in the middle of a replay should be inside this `while`, and the ones that test things right after a replay is finished should be placed right after it.
 
 ![](https://github.com/iaronaraujo/images/blob/master/testingWiki2.png)
 
-When the tests finish their execution, it is important to close replay properly. To do this, it is necessary to create a new public method with the `@After` annotation that calls the engine's `shutdown` method and then waits for the thread to end by calling its `join` method.
+When the tests finish their execution, it is important to close the replay properly. To do this, it is necessary to create a new public method with the `@After` annotation that calls the engine's `shutdown` method and then waits for the thread to end by calling its `join` method.
 
 ![](https://github.com/iaronaraujo/images/blob/master/testingWiki3.png)
 
