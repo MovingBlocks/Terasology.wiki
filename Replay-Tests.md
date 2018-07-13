@@ -25,3 +25,7 @@ When the tests finish their execution, it is important to close replay properly.
 
 ## Suggestions and Important notes
 
+* It is generally better to test things only in the beginning and in the ending of a replay since the replay doesn't stop while the asserts are being checked, which may result in a weird behaviour.
+* As of now, the Replay Tests should also have the `@Ignore` annotation since Jenkins cannot run headed tests.
+* There is a known issue that happens when more than one replay test is selected to run. The first test runs fine but the ones that come after it get stuck during the initialization of a replay.
+* Besides the `openReplay` method in the `ReplayTestingEnvironment` class, there is also an `openMainMenu` method, which opens the game in the main menu instead of opening the replay. To test replays using this method, the user has to manually select the replay to run
