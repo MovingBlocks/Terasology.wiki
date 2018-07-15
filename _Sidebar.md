@@ -15,6 +15,9 @@
   - [[Depend on Modules|Module-Dependencies]]
   - [[Using IRC|Using-Irc]]
 
+## Contributor Information
+  - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
+
 ### Developer/Modder Guides
   - Art
     - [Creation of animated models with Blender](https://github.com/MovingBlocks/TeraMisc/blob/master/blender_addons/io_md5_exporter/tutorial/Tutorial.md)
