@@ -30,6 +30,7 @@ We have several ways to get the word out on updates, and likewise there are seve
 
 * [Forum](http://forum.terasology.org/) - new development / game topics will be posted here, and any questions answered.
 * [GitHub](https://github.com/MovingBlocks/Terasology) - "Watch" the official project here to be able to easily spot commits and changes.
+* [Discord](https://discordapp.com/invite/terasology) - Alternative option to IRC, although all conversation is mirrored between the two
 * [Twitter](http://twitter.com/#!/Terasology) - we'll tweet regularly about significant commits or new discussion topics posted, so "Follow" us for updates.
 * [Facebook](http://www.facebook.com/pages/Terasology/248329655219905) - if you prefer to keep updated via Facebook you can "Like" us on there to keep up.
 * [Google+](https://plus.google.com/b/103835217961917018533/103835217961917018533) - help prove people actually use G+ ! ;-)
