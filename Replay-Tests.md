@@ -2,7 +2,8 @@
 
 ## Overview
 
-With the addition of the Record & Replay feature, a new module that uses replays for testing purposes was created: [TestReplayModule](https://github.com/Terasology/TestReplayModule). With this module, it is now possible to record a play session and then replay them in a testing environment to test the game. This type of test is called "Replay Test". These tests are JUnit tests that check the game right after a replay is loaded, during a replay and also when the replay ends.
+With the addition of the Record & Replay feature, a new module that uses replays for testing purposes was created: [TestReplayModule](https://github.com/Terasology/TestReplayModule). With this module, it is now possible to record a play session and then replay them in a testing environment to test the game. This type of test is called "Replay Test" and they 
+ are JUnit tests that check the game right after a replay is loaded, during a replay and also when the replay ends.
 
 This wiki page has the purpose to explain how Replay Tests work and also how to write one of these tests. There is also a [template test](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/templates/ReplayTestTemplate.java) and an [example test](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/ExampleReplayTest.java) in the module's main repository.
 
