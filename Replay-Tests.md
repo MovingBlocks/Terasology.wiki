@@ -47,7 +47,7 @@ After creating a class that extends `AcceptanceTestEnvironment`, it is necessary
         assertEquals(finalPosition, location.getLocalPosition()); // checks final position
     }
 
-Notice that to make efficient tests during a replay it is necessary to add "checkpoints" with `waitUntil` so that something can be tested after a certain event is reproduced.
+Notice that to make efficient tests in `testDuringReplay` it is necessary to add "checkpoints" with `waitUntil` so that something can be tested after a certain event is reproduced.
 
 With the three methods implemented, the only thing left is to create a test method that will call `AcceptanceTestEnvironment`'s `runTest` method. This method receives two parameters: The title of the recording and a boolean that indicates if the engine created for the test should be headless.
 
