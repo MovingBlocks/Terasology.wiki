@@ -15,5 +15,5 @@ To replay a game, just click on the "Replay" button on the main menu and then se
 
 ## Important Information
 
-* As of now, making a recording outside of "BuilderSampleGameplay" may cause issues, since the only events supported are the ones in the "engine". Therefore, making a recording using "Core" module and recording a game that sends "ToolbarNextButton" event will cause the recording to not work and maybe crash. The same happens for other modules that try to send InputEvents that do not exist in the "engine"
-* It is known that sometimes "right click" causes some issues in a recording and may result in a few blocks being placed on wrong locations during a replay.
+* As of now, recording the game that uses a Module that implements new types of InputEvents that are not BindButtonEvent or BindAxisEvent may cause issues in the replay if said events are executed during a recording.
+* It is known that sometimes "right click" causes some issues in a recording, especially if the button is held during a replay, which may result in a few blocks being placed on wrong locations during a replay.
