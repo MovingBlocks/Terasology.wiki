@@ -56,6 +56,7 @@
   - Record & Replay
     - [[How to Use Record and Replay]]
     - [[Replay Tests]]
+    - [[Record and Replay Code Details]]
    
 
 ### Tutorial Modules
