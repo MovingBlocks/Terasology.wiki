@@ -16,11 +16,11 @@ Since each class can only have access to one `DirectionAndOriginPosRecorder` and
 
 ### EventCatcher
 
-This class is responsible for getting the events sent in the `EventSystem` and adding their copies to the `RecordedEventStore` if they are of a type selected to be recorded.
+Gets the events sent in the `EventSystem` and adding their copies to the `RecordedEventStore` if they are of a type selected to be recorded.
 
 ### EventCopier
 
-This class is responsible for making deep copies of the events to be recorded. It is necessary to record copies instead of the events themselves since the events change through side effect during the game.
+Responsible for making deep copies of the events to be recorded. It is necessary to record copies instead of the events themselves since the events change through side effect during the game.
 
 ### EventSystemReplayImpl
 
@@ -44,15 +44,29 @@ An enum with the status of Record and Replay. There are six statuses:
 - REPLAYING: Replay is activated and a recording should be replayed during this state.
 - REPLAY_FINISHED: The Replay finished but the game world in which the Replay was played is still open.
 
-###
+### RecordAndReplayUtils
 
-###
+Saves some variables important for Record and Replay. These variables are:
+- `gameTitle`: The title of the game that is being recorded.
+- `shutdownRequested`: If a game shutdown was requested.
+- `fileCount`: The number of the current event file that is being recorded or replayed.
+- `fileAmount`: The total amount of event files of a record or replay.
 
-###
+### RecordedEntityRef
 
-###
+This class is used instead of other EntityRef types during RecordedEvent deserialization because, during `RecordedEvent` deserialization, it is not possible to correctly deserialize EntityRef fields since they do not exist yet, so `RecordedEntityRef` is responsible for saving its id and then try to get the real EntityRef when it is necessary.
 
-###
+### RecordedEvent
+
+Saves a recorded event, the id of the entity it was sent against, the component it was sent with, the timestamp it was sent and its index. This is the class that's serialized and deserialized in the "event" files.
+
+### RecordedEventSerializer
+
+Serializes and Deserializes events of the type to be recorded.
+
+### RecordedEventStore
+
+Stores the `RecordedEvents`.
 
 ## Other Record and Replay classes not on the "recording" package
 
