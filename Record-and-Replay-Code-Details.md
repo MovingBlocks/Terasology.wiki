@@ -26,11 +26,23 @@ This class is responsible for making deep copies of the events to be recorded. I
 
 Event System used during a replay. It works almost the same as `EventSystemImpl`, with most methods being exactly the same, with the exception of 'send' and 'process'. On the 'process' method, the recorded events are loaded from a file to the `RecordedEventStore` and then they are processed for a certain amount of time. The 'send' filters which events can be sent by the engine during a replay. This is important to ensure that the recorded events are replayed correctly and that the player does not interfere with the replay.
 
-###
+### RecordAndReplayCurrentStatus
 
-###
+Stores the current `RecordAndReplayStatus`.
 
-###
+### RecordAndReplaySerializer
+
+Responsible for serializing and deserializing every data important to Record and Replay.
+
+### RecordAndReplayStatus
+
+An enum with the status of Record and Replay. There are six statuses: 
+- NOT_ACTIVATED: Neither Record nor Replay is activated.
+- PREPARING_RECORD: The game is in a state where the classes and variables necessary for a recording to work is being initialized.
+- RECORDING: Recording is activated and the events selected to record are being recorded as the game is played.
+- PREPARING_REPLAY: The game is in a state where the classes and variables necessary for a replay to work is being initialized.
+- REPLAYING: Replay is activated and a recording should be replayed during this state.
+- REPLAY_FINISHED: The Replay finished but the game world in which the Replay was played is still open.
 
 ###
 
