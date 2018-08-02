@@ -86,7 +86,11 @@ Contains the logic of the Record Screen.
 
 ### Recording a Game
 
+When the user clicks on the "Record" button in the main menu, the `RecordAndReplayCurrentStatus` is set to  PREPARING_RECORD. When a game is loaded from the "Record Screen" and the game is completly loaded, the `RecordAndReplayCurrentStatus` will be set to RECORDING by the `InitialiseRecordAndReplay` load process, which will make the `EventSystemImpl` to call the `EventCatcher` every time an event is sent. The RECORDING status will also make the `DirectionAndOriginPosRecorder` and `CharacterStateEventPositionMap` record the data they are supposed to. When the game shutdowns with the RECORDING status, the `RecordAndReplayUtils`'s `shutdownRequested` is set to true and then every recorded data that was not stored yet will be serialized and stored once `SaveTransaction`'s `saveRecordingData()` method is called right after the game is saved. Once this is done, the `RecordAndReplayCurrentStatus` is set to NOT_ACTIVATED.
+
 ### Replaying a Recording
+
+When the user clicks on the "Replay" button in the main menu, the `RecordAndReplayCurrentStatus` is set to PREPEARING_REPLAY. During the load process of a Replay, the `InitialiseWorld` class gets the game path from the "recordings" folder instead of the "saves" one, and the `EntitySystemSetupUtil` creates an `EventSystemReplayImpl` is instead of `EventSystemImpl`. When the game is loaded, the `InitialiseRecordAndReplay` load process will set `RecordAndReplayCurrentStatus` to REPLAYING and deserialize the recorded data, updating `RecordedEventStore`, `RecordAndReplayUtils`, . With the status as RECORDING, the `EventSystemReplayImpl` will 
 
 ## Record and Replay classes in the Context
 
@@ -97,7 +101,7 @@ Contains the logic of the Record Screen.
 - RecordAndReplayCurrentStatus
 - RecordAndReplayUtils
 
-## Added on `EntitySystemSetupUtil`
+### Added on `EntitySystemSetupUtil`
 
 - EventSystem (`EventSystemReplayImpl` if it's a Replay)
 - RecordAndReplaySerializer
