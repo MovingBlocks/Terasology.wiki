@@ -89,3 +89,15 @@ Contains the logic of the Record Screen.
 ### Replaying a Recording
 
 ## Record and Replay classes in the Context
+
+### Added on `TerasologyEngine`
+
+- CharacterStateEventPositionMap
+- DirectionAndOriginPosRecorderList
+- RecordAndReplayCurrentStatus
+- RecordAndReplayUtils
+
+## Added on `EntitySystemSetupUtil`
+
+- EventSystem (`EventSystemReplayImpl` if it's a Replay)
+- RecordAndReplaySerializer
