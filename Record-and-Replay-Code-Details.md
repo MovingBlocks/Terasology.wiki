@@ -12,15 +12,15 @@ During Record and Replay development, it was noticed that sometimes holding the 
 
 ### DirectionAndOriginPosRecorderList
 
-Since each class can only have access to one `DirectionAndOriginPosRecorder` and currently two classes uses it, it was necessary to create `DirectionAndOriginPosRecorderList` to store the instances of `DirectionAndOriginPosRecorder`
+Since each class should only have access to one `DirectionAndOriginPosRecorder` and currently two classes uses it, it was necessary to create `DirectionAndOriginPosRecorderList` to store the instances of `DirectionAndOriginPosRecorder`
 
 ### EventCatcher
 
-Gets the events sent in the `EventSystem` and adding their copies to the `RecordedEventStore` if they are of a type selected to be recorded.
+Gets the events sent in the `EventSystem` and adds their copies to the `RecordedEventStore` if they are of a type selected to be recorded.
 
 ### EventCopier
 
-Responsible for making deep copies of the events to be recorded. It is necessary to record copies instead of the events themselves since the events change through side effect during the game.
+Responsible for making deep copies of the events to be recorded. It is necessary to record copies instead of the events themselves since the events can change during the game.
 
 ### EventSystemReplayImpl
 
@@ -58,7 +58,7 @@ This class is used instead of other EntityRef types during RecordedEvent deseria
 
 ### RecordedEvent
 
-Saves a recorded event, the id of the entity it was sent against, the component it was sent with, the timestamp it was sent and its index. This is the class that's serialized and deserialized in the "event" files.
+Saves a recorded event, the id of the entity it was sent against, the component it was sent with, the timestamp in which it was sent and its index. This is the class that's serialized and deserialized in the "event files".
 
 ### RecordedEventSerializer
 
@@ -68,7 +68,7 @@ Serializes and Deserializes events of the type to be recorded.
 
 Stores the `RecordedEvents`.
 
-## Other Record and Replay classes not on the "recording" package
+## Other Record and Replay classes outside of the "recording" package
 
 ### ReplayScreen
 
@@ -86,11 +86,11 @@ Contains the logic of the Record Screen.
 
 ### Recording a Game
 
-When the user clicks on the "Record" button in the main menu, the `RecordAndReplayCurrentStatus` is set to  PREPARING_RECORD. When a game is loaded from the "Record Screen" and the game is completely loaded, the `RecordAndReplayCurrentStatus` will be set to RECORDING by the `InitialiseRecordAndReplay` load process, which will make the `EventSystemImpl` to call the `EventCatcher` every time an event is sent. The RECORDING status will also make the `DirectionAndOriginPosRecorder` and `CharacterStateEventPositionMap` record the data they are supposed to. Every time the game is saved during the recording, `SaveTransaction`'s `saveRecordingData()` is called and the events in the `RecordedEventStore` are saved in an "event file", reseting the store and updating `RecordAndReplayUtils`. When the game shutdowns with the RECORDING status, the `RecordAndReplayUtils`'s `shutdownRequested` is set to true and then every recorded data that was not stored yet will be serialized and stored once `SaveTransaction`'s `saveRecordingData()` method is called right after the game is saved. Once this is done, the `RecordAndReplayCurrentStatus` is set to NOT_ACTIVATED.
+When the user clicks on the "Record" button in the main menu, the `RecordAndReplayCurrentStatus` is set to  PREPARING_RECORD. When a game is selected to be loaded from the "Record Screen" and the game is completely loaded, the `RecordAndReplayCurrentStatus` will be set to RECORDING by the `InitialiseRecordAndReplay` load process, which will make the `EventSystemImpl` call the `EventCatcher` every time an event is sent. The RECORDING status will also make the `DirectionAndOriginPosRecorder` and `CharacterStateEventPositionMap` record the data they are supposed to. Every time the game is saved during the recording, `SaveTransaction`'s `saveRecordingData()` is called and the events in the `RecordedEventStore` are saved in an "event file", reseting the store and updating `RecordAndReplayUtils`. When the game shutdowns with the RECORDING status, the `RecordAndReplayUtils`'s `shutdownRequested` is set to true and then every recorded data that was not stored yet will be serialized and stored once `SaveTransaction`'s `saveRecordingData()` method is called right after the game is saved. Once this is done, the `RecordAndReplayCurrentStatus` is set to NOT_ACTIVATED.
 
 ### Replaying a Recording
 
-When the user clicks on the "Replay" button in the main menu, the `RecordAndReplayCurrentStatus` is set to PREPEARING_REPLAY. During the load process of a Replay, the `InitialiseWorld` class gets the game path from the "recordings" folder instead of the "saves" one, and the `EntitySystemSetupUtil` creates an `EventSystemReplayImpl` is instead of `EventSystemImpl`. When the game is loaded, the `InitialiseRecordAndReplay` load process will set `RecordAndReplayCurrentStatus` to REPLAYING and deserialize the recorded data, updating `RecordedEventStore`, `RecordAndReplayUtils`, `CharacterStateEventPositionMap` and `DirectionAndOriginPosRecorderList`. With the status as REPLAYING, the `EventSystemReplayImpl` will load the events from the `RecordedEventStore` and play them according to the timestamp, while blocking these events from being sent normally by the user. When the event system replays every event in the store, it checks to see if there are more "event files". If there are, the store is updated and the event system continues to replay the events. It is important to notice that the REPLAYING status also makes the `DirectionAndOriginPosRecorderList` and `CharacterStateEventPositionMap` to replace some variables for the recorded ones. Once there is no more events to be replayed, the `CurrentRecordAndReplay` status is set to REPLAY_FINISHED and the `EventSystemReplayImpl` will work exactly like `EventSystemImpl`. When the game is shutdown during this state, `RecordAndReplayUtils`'s `shutdownRequested` variable is set to true, and then when `SaveTransaction`'s `run()` method is called, the `RecordAndReplay` current status will be set to NOT_ACTIVATED and the `RecordAndReplay` utils will be reset. It is important to know that during the REPLAYING and REPLAY_FINISHED state the game is not saved since this is blocked by those statuses.
+When the user clicks on the "Replay" button in the main menu, the `RecordAndReplayCurrentStatus` is set to PREPEARING_REPLAY. During the load process of a Replay, the `InitialiseWorld` class gets the game path from the "recordings" folder instead of the "saves" one, and the `EntitySystemSetupUtil` creates an `EventSystemReplayImpl` instead of `EventSystemImpl`. When the game is loading, the `InitialiseRecordAndReplay` load process will set `RecordAndReplayCurrentStatus` to REPLAYING and deserialize the recorded data, updating `RecordedEventStore`, `RecordAndReplayUtils`, `CharacterStateEventPositionMap` and `DirectionAndOriginPosRecorderList`. With the game loaded and the status as REPLAYING, the `EventSystemReplayImpl` will load the events from the `RecordedEventStore` and play them according to the timestamp, while blocking these events from being sent normally by the user. When the event system replays every event in the store, it checks to see if there are more "event files". If there are, the store is updated and the event system continues to replay the events. It is important to notice that the REPLAYING status also makes the `DirectionAndOriginPosRecorderList` and `CharacterStateEventPositionMap` to replace some variables for the recorded ones. Once there is no more events to be replayed, the `CurrentRecordAndReplay` status is set to REPLAY_FINISHED and the `EventSystemReplayImpl` will work exactly like `EventSystemImpl`. When the game is shutdown during this state, `RecordAndReplayUtils`'s `shutdownRequested` variable is set to true, and then when `SaveTransaction`'s `run()` method is called, the `RecordAndReplay` current status will be set to NOT_ACTIVATED and the `RecordAndReplayUtils` will be reset. It is important to know that during the REPLAYING and REPLAY_FINISHED state the game is not saved since this is blocked by those statuses.
 
 ## Record and Replay classes in the Context
 
