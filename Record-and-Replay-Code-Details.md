@@ -70,11 +70,17 @@ Stores the `RecordedEvents`.
 
 ## Other Record and Replay classes not on the "recording" package
 
-###
+### ReplayScreen
 
-###
+Contains the logic of the Replay Screen.
 
-###
+### RecordScreen
+
+Contains the logic of the Record Screen.
+
+### InitialiseRecordAndReplay
+
+`LoadProcess` responsible for initializing the Record and Replay.
 
 ## Recording and Replay workflow
 
