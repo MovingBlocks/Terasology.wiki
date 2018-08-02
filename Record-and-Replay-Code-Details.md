@@ -4,7 +4,7 @@
 
 ### CharacterStateEventPositionMap
 
-When a `CharacterMoveInputEvent` is sent, a new `CharacterStateEvent` is created and processed without passing through the EventSystem. Since this event is important to reproduce the player's location, the `CharacterStateEventPositionMap` was created to record its `position` attribute and update it during a Replay.
+When a `CharacterMoveInputEvent` is caught by `ServerCharacterPredictionSystem`, a new `CharacterStateEvent` is created and processed without passing through the EventSystem. Since this event is important to reproduce the player's location, the `CharacterStateEventPositionMap` was created to record its `position` attribute and update it during a Replay.
 
 ### DirectionAndOriginPosRecorder
 
