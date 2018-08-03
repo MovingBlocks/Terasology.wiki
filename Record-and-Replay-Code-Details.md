@@ -1,32 +1,5 @@
 # Record and Replay Code Details
 
-## The Record and Replay Classes
-
-### The "recording" package
-
-- CharacterStateEventPositionMap
-- DirectionAndOriginPosRecorder
-- DirectionAndOriginPosRecorderList
-- EventCatcher
-- EventCopier
-- EventSystemReplayImpl
-- RecordAndReplayCurrentStatus
-- RecordAndReplaySerializer
-- RecordAndReplayStatus
-- RecordAndReplayUtils
-- RecordedEntityRef
-- RecordedEvent
-- RecordedEventSerializer
-- RecordedEventStore
-
-### Classes outside of the "recording" package
-
-- ReplayScreen
-- RecordScreen
-- InitialiseRecordAndReplay
-
-`LoadProcess` responsible for initializing the Record and Replay.
-
 ## Recording and Replay workflow
 
 For more details about the workflow, check [RecordAndReplayCurrentStatus](https://github.com/MovingBlocks/Terasology/blob/develop/engine/src/main/java/org/terasology/recording/RecordAndReplayCurrentStatus.java)'s Javadoc.
