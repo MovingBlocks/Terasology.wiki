@@ -5,18 +5,23 @@
 With the addition of the Record & Replay feature, a new module that uses replays for testing purposes was created: [TestReplayModule](https://github.com/Terasology/TestReplayModule). With this module, it is now possible to record a play session and then replay them in a testing environment to test the game. This type of test is called "Replay Test" and they 
  are JUnit tests that check the game right after a replay is loaded, during a replay and also when the replay ends.
 
-This wiki page has the purpose to explain how Replay Tests work and also how to write one of these tests. There is also an [examples package](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/examples) with some examples and a template in the module's main repository.
+This wiki page has the purpose to explain how Replay Tests work and also how to write one of these tests. There is also an [examples package](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/examples) with some examples in the module's main repository.
 
 
 ## Writing Replay Tests
 
 First, it is necessary to download the TestReplayModule since it has the classes necessary to create a ReplayTest. Instructions on how to fetch a module [here](https://github.com/MovingBlocks/Terasology/wiki/Developing-Modules). It is also important to put the recording that will be tested in the "assets/recordings" module's folder. The replay tests should be created in the [replayTest package](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests)
 
-There are two ways of writing replay tests: making the test class extend [AcceptanceTestEnvironment](https://github.com/Terasology/TestReplayModule/blob/master/src/main/java/org/terasology/AcceptanceTestEnvironment.java) or [ReplayTestingEnvironment](https://github.com/Terasology/TestReplayModule/blob/master/src/main/java/org/terasology/ReplayTestingEnvironment.java)
+There are two ways of writing replay tests: making the test class extend [AcceptanceTestEnvironment](https://github.com/Terasology/TestReplayModule/blob/master/src/main/java/org/terasology/AcceptanceTestEnvironment.java) or by having a class have a [ReplayTestingEnvironment](https://github.com/Terasology/TestReplayModule/blob/master/src/main/java/org/terasology/ReplayTestingEnvironment.java).
 
 ### Using AcceptanceTestEnvironment
 
-After creating a class that extends `AcceptanceTestEnvironment`, it is necessary to implement three abstract methods. Each method is supposed to have checks that will happen in a distinct moments of a replay: right after a replay is loaded, during the replay or on its ending. Note that it is not necessary to fill every one of the three methods since it may not be desired to test the replay on each of these phases.
+After creating a class that extends `AcceptanceTestEnvironment`, it is necessary to implement three abstract methods. Each method is supposed to have checks that will happen in a distinct moment of a replay:
+- Right after a replay is loaded, which means the RecordAndReplayCurrentStatus changes from PREPEARING_REPLAY to REPLAYING;
+- During the replay, right after the initial checks are done and the status is still REPLAYING.
+- On its ending, when the status changes from REPLAYING to REPLAY_FINISHED.
+
+Note that it is not necessary to fill every one of the three methods since it may not be desired to test the replay on each of these phases.
 
 **Example:**
 
@@ -24,7 +29,7 @@ After creating a class that extends `AcceptanceTestEnvironment`, it is necessary
     @Override
     protected void testOnReplayStart() throws Exception {
         LocalPlayer localPlayer = CoreRegistry.get(LocalPlayer.class);
-        waitUntil(() -> localPlayer.isValid());
+        TestUtils.waitUntil(() -> localPlayer.isValid());
         character = localPlayer.getCharacterEntity();
         initialPosition = new Vector3f(19.79358f, 13.511584f, 2.3982882f);
         LocationComponent location = character.getComponent(LocationComponent.class);
@@ -35,7 +40,7 @@ After creating a class that extends `AcceptanceTestEnvironment`, it is necessary
     @Override
     protected void testDuringReplay() throws Exception {
         EventSystemReplayImpl eventSystem = (EventSystemReplayImpl) CoreRegistry.get(EventSystem.class);
-        waitUntil(() -> eventSystem.getLastRecordedEventIndex() >= 1810); // tests in the middle of a replay needs "checkpoints" like this.
+        TestUtils.waitUntil(() -> eventSystem.getLastRecordedEventIndex() >= 1810); // tests in the middle of a replay needs "checkpoints" like this.
         LocationComponent location = character.getComponent(LocationComponent.class);
         assertNotEquals(initialPosition, location.getLocalPosition()); // checks that the player is not on the initial position after they moved.
     }
@@ -57,14 +62,16 @@ With the three methods implemented, the only thing left is to create a test meth
         runTest("Example", true);
     }
 
-Since `AcceptanceTestEnvironment` is a `ReplayTestingEnvironment`'s subclass, it is possible to use `ReplayTestingEnvironment`'s protected methods in the test.
+Since `AcceptanceTestEnvironment` has a `ReplayTestingEnvironment`'s subclass, it is possible to use `ReplayTestingEnvironment`'s public methods in the test.
 
 ### Using ReplayTestingEnvironment
 
-This approach is more complex than the previous one, but offers more control. First create a class and make it extend `ReplayTestingEnvironment`. This environment class is responsible for starting the game in a replay state while using an instance of TerasologyEngine that can be accessed by the test class.
+This approach is more complex than the previous one but offers more control. First create a class and make it have an instance of `ReplayTestingEnvironment`. This environment class is responsible for starting the game in a replay state while using an instance of TerasologyEngine that can be accessed by the test class.
 
 The next step should be to create a thread that runs `ReplayTestingEnvironment`'s `openReplay` method with the name of the recording to be played, so when the thread run, it will open a replay while the testing can be done in the main thread.
 
+
+    private ReplayTestingEnvironment environment = new ReplayTestingEnvironment();
  
     /** To test the replay while it is executing, it is necessary to create a thread that will run the replay. */
     private Thread replayThread = new Thread() {
@@ -76,41 +83,39 @@ The next step should be to create a thread that runs `ReplayTestingEnvironment`'
                 String replayTitle = "REPLAY_TITLE";
 
                 /*
-                This opens the game and execute the replay desired for testing. It is always
-                'TEST_CLASS_NAME.super.openReplay'. The first parameter of this method is the replay title,
+                This opens the game and executes the replay desired for testing. The first parameter of the "openReplay" 
+ method is the replay title,
                 and the second one is if the replay should be headless.
                  */
-                ReplayTestTemplate.super.openReplay(replayTitle, true);
+                environment.openReplay(replayTitle, true);
             } catch (Exception e) {
-                e.printStackTrace();
+                throw new RuntimeException(e);
             }
         }
     };
 
 
-Write a public method with `@Test` annotation as you would with a normal JUnit test. In this test, make the thread call its `start` method and then open a `try-catch` block since the assertions will be inside this block. As it can be seen in `ReplayTestTemplate` and in the code below, there are two important `waitUntil` statements that divide the code and therefore should be in every replay test. The first `waitUntil` waits for the replay to be fully loaded. The asserts that check the initial values of a replay should be written right after this `waitUntil`. The second `waitUntil` runs until the replay ends. Therefore, the asserts that check values after a replay is finished should be placed right after it. It is also possible to check something in the middle of a replay. To do that, it is necessary to write tests with "check points" between the two `waitUntil`. These "checkpoints" are `waitUntil` that waits for a certain event to be sent during a replay. For an example of one of these tests, check [ReplayTestTemplate](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/examples/ReplayTestTemplate.java) and [ExampleReplayTest](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/examples/ExampleReplayTest).
+Write a public method with `@Test` annotation as you would with a normal JUnit test. In this test, make the thread call its `start` method. As it can be seen in the code below, there are two important `waitUntil` statements that divide the code and therefore should be in every replay test. The first `waitUntil` waits for the replay to be fully loaded. The asserts that check the initial values of a replay should be written right after this `waitUntil`. The second `waitUntil` runs until the replay ends. Therefore, the asserts that check values after a replay is finished should be placed right after it. It is also possible to check something in the middle of a replay. To do that, it is necessary to write tests with "check points" between the two `waitUntil`. These "checkpoints" are `waitUntil` that waits for a certain event to be sent during a replay. For an example of one of these tests, check [ExampleReplayTest](https://github.com/Terasology/TestReplayModule/blob/master/src/test/java/org/terasology/replayTests/examples/ExampleReplayTest).
 
 
     @Test
     public void testTemplate() {
         replayThread.start();
-        try {
-            waitUntil(() -> (isInitialised() && getRecordAndReplayStatus() == RecordAndReplayStatus.REPLAYING));
 
-            waitUntil(() -> getRecordAndReplayStatus() == RecordAndReplayStatus.REPLAY_FINISHED);
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
+        TestUtils.waitUntil(() -> (environment.isInitialised() && environment.getRecordAndReplayStatus() == RecordAndReplayStatus.REPLAYING));
+
+        TestUtils.waitUntil(() -> environment.getRecordAndReplayStatus() == RecordAndReplayStatus.REPLAY_FINISHED);
+        
     }
 
 
-When the tests finish their execution, it is important to close the replay properly. To do so, it is necessary to create a new public method with the `@After` annotation that calls the engine's `shutdown` method, resets the `GameThread` then waits for the thread to end by calling its `join` method.
+When the tests finish their execution, it is important to close the replay properly. To do so, it is necessary to create a new public method with the `@After` annotation that calls the environment's `shutdown` method, resets the `GameThread` then waits for the thread to end by calling its `join` method.
 
 
     @After
     public void closeReplay() throws Exception {
         //these last three lines are important to correctly shutdown the game after the tests are done.
-        super.getHost().shutdown();
+        environment.getHost().shutdown();
         GameThread.reset();
         replayThread.join();
     }
