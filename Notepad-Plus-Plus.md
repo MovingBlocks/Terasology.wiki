@@ -1,4 +1,4 @@
-![Notepad++ Logo](http://www.transitionblog.com/wp-content/uploads/2015/10/Best-Notepad-Alternatives.jpg)
+![Notepad++ Logo](https://upload.wikimedia.org/wikipedia/commons/0/0f/Notepad%2B%2B_Logo.png)
 
 **Software Name:** Notepad++
 
