@@ -30,6 +30,7 @@
     - [[Notepad Plus Plus]]
     - [[GIMP]]
     - [[JSON Editor Online]]
+    - [[Aseprite]]
   - Code
     - Architecture
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
