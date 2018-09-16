@@ -1,8 +1,10 @@
 IRC can be a bit strange if you've never used it before. Somewhere in between email and instant messaging the most important tool is patience :-)
 
+Other live chat tools like Slack and Discord are becoming popular as well, and for our purposes are roughly used the same, yet they have nicer and newer features. You can join our Discord using this invite: https://discord.gg/4uKbB8J
+
 Many users connect and let themselves idle in a *channel* like ours at `#terasology` on the [Freenode IRC network](https://freenode.net) - that doesn't mean they're watching the screen for new messages every moment. Please do not feel like people are ignoring you if you do not get a response right away as it may take a few hours before somebody looks for messages.
  
-Ultimately the forum is better for guaranteed response if needed.
+Ultimately the forum is better for guaranteed response if needed. Discord has nice chat history regardless of whether a person was logged in at the time or not.
 
 You can join via webchat in a browser at https://webchat.freenode.net - just enter your desired nickname and `#terasology` for the channel to join.
 
