@@ -28,7 +28,9 @@ GooeyJr is our friendly local IRC bot, the next generation of our previous IRC b
  
 For help with GooeyJr simply enter `GooeyJr help` in `#terasology` on Freenode, or even open a private message with the bot and use plain `help` to interact more quietly.
 
-gooey-bridge is the bot connects our IRC channel to our Slack and Discord channels, replicating messages from all the platforms to each other. As such, all messages sent on IRC are stored on the other platforms as well.
+We use [matterbridge](https://github.com/42wim/matterbridge) to link IRC, Slack, and Discord, so messages will bridge from one service to another. This is limited to our general channels at the moment but may be expanded.
+
+_Note:_ If you have a Slack account with an empty display name your **OS username** may end up attached to your bridged messages. And if you keep spaces in your display name your messages may fail to bridge entirely with only a `@` showing. Avatars might end up looking different, but if your display name equals your account name that helps matterbridge sync you better.
 
 ## See also
 
