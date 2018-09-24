@@ -1,4 +1,4 @@
-IRC can be a bit strange if you've never used it before. Somewhere in between email and instant messaging the most important tool is patience :-)
+IRC and other chat services like Slack and Discord can be a bit strange if you've never used anything like them before. Somewhere in between email and instant messaging the most important tool is patience :-)
 
 Other live chat tools like Slack and Discord are becoming popular as well, and for our purposes are roughly used the same, yet they have nicer and newer features. You can join our Discord using this invite: https://discord.gg/4uKbB8J
 
