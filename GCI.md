@@ -133,3 +133,13 @@ This section will be updated with links to our beginner tasks
 ### Intermediate tasks
 
 This section will be updated to contain very useful and well understood tasks that should be easy to get help with if needed
+
+### Content focus areas
+
+Terasology has a series of gameplay templates that provide a content base for playing the game in a particular way. Tasks in these areas will tend to be both useful and fairly easy. Here are some introductions to a few such areas.
+
+#### Master of Oreon
+
+Also known as "MOO" this setting has the player serving as a care taker for some "Oreon" creatures that can perform a variety of tasks like constructing buildings, farming, practicing their skills, researching new abilities, and so on. This is our main take on gameplay like that found in Dwarf Fortress or Dungeon Keeper and it was [heavily updated as part of GSOC 2018](https://forum.terasology.org/threads/master-of-oreon.1015/post-16075) now needing further expansion on available tasks, structures, food, behavior, etc.
+
+Some sample tasks will be linked here.
