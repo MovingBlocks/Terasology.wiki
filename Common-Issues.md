@@ -41,7 +41,7 @@ If you encounter an issue not mentioned below try to check Google real quick, th
 * Watch out for line-ending issues. For instance, the `gradlew` script might throw an error like `bash: ./gradlew: /bin/bash^M: bad interpreter: No such file or directory` if it somehow ends up with Windows-style line endings.
 * If having issues with SSL when using `gradlew`, run `update-ca-certificates -f` as root (or using `sudo`).
 
-## Arch/Gentoo random problems
+### Arch/Gentoo random problems
 
 Both Arch and Gentoo do not include java jfx (needed for the launcher) by default when installing java.
 
@@ -49,3 +49,12 @@ On Arch you need to install the `java-openjfx` package, and on Gentoo you need t
 
 
 xrandr is a generic linux dependency for terasology, but the cases where you have it uninstalled usually only happen on arch and gentoo. 
+
+## Windows
+
+It is possible to end up getting Gradle into a fight with the Windows specific `Thumbs.db` files. If it is not an option to disable the generation of these files (relates to icon previewing) or even once after it is disabled you can clean a directory and its subdirs with one of the following commands:
+
+* `del /s /q /f /a:h Thumbs.db` while in the top-level directory in a plain command prompt
+* `Get-ChildItem -Path . -Include Thumbs.db -Recurse -Name -Force | Remove-Item -Force` likewise, with Powershell
+
+Solutions sourced from https://github.com/MarcusBarnes/mik/wiki/Cookbook:-Removing-.Thumbs.db-files-from-a-directory
