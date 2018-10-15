@@ -5,7 +5,7 @@ Terasology has a easy-to-edit shape format for blocks allowing anyone, with a sm
 ## Get set up: Installing the Terasology Block Shape Addon
 
 * Download Blender. Blender 2.60 was used when developing the addon, but as it has been updated for Blender 2.63, you need Blender 2.63 at least.
-* Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other shape_exporter_importer.zip is used for exporting block shapes. 
+* Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other shape exporter is used for exporting block shapes. 
 * additional example shapes can be found [here](https://github.com/MovingBlocks/BlenderAddon/tree/master/examples/shapes)
 
 ## Fundamentals
