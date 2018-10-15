@@ -7,6 +7,11 @@ Terasology has a easy-to-edit shape format for blocks allowing anyone, with a sm
 * Download Blender. Blender 2.60 was used when developing the addon, but as it has been updated for Blender 2.63, you need Blender 2.63 at least.
 * Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other shape_exporter_importer.zip is used for exporting block shapes. 
 * Open **User Prefrences** (Ctrl+Alt+U) and under Add-ons, click install from file. then navigate to the downloaded zip and select that. 
+
+![install blender addon](install_addon_blender.png)
+
+![activate blender addon](activate_addon.png)
+
 * additional example shapes can be found [here](https://github.com/MovingBlocks/BlenderAddon/tree/master/examples/shapes)
 
 ## Fundamentals
