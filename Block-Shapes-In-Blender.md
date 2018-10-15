@@ -5,9 +5,9 @@ Terasology has a easy-to-edit shape format for blocks allowing anyone, with a sm
 ## Get set up: Installing the Terasology Block Shape Addon
 
 * Download Blender. Blender 2.60 was used when developing the addon, but as it has been updated for Blender 2.63, you need Blender 2.63 at least.
-* Download the TeraMisc project from https://github.com/MovingBlocks/TeraMisc. You can download the full source straight from github. This is recommended, as it contains all the current shapes to inspect and all of the currently used textures. As a last option, you could download the addon manually from  https://github.com/MovingBlocks/TeraMisc/tree/master/blender_addons.
-* Install the Blender addon. In the TeraMisc project, you will find a directory called 'blender_addons', with a sub directory called 'io_mesh_terasology'. Copy this entire directory into `[your blender install directory]/[your blender version]/scripts/addons` (typically something like `C:\Program Files\Blender Foundation\Blender\2.60\scripts\addons`). 
-* Enable the addon in Blender. Start Blender, and open the user preferences page (under the File menu). On the Addons tab find the "Import-Export: Terasology Block Shape Export" addon (which you can easily do using the search bar on the left side of the window) and activate it by checking the box on the right. You will then want to save the user preferences so that the addon stays enabled after you close Blender and then restart. Otherwise, you will have to re-enable the addon every time you start up Blender.
+* Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other shape_exporter_importer.zip is used for exporting block shapes. 
+* Open **User Prefrences** (Ctrl+Alt+U) and under Add-ons, click install from file. then navigate to the downloaded zip and select that. 
+* additional example shapes can be found [here](https://github.com/MovingBlocks/BlenderAddon/tree/master/examples/shapes)
 
 ## Fundamentals
 
