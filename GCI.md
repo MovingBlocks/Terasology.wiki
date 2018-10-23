@@ -128,7 +128,10 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
 
 ### Beginner tasks
 
-This section will be updated with links to our beginner tasks
+* [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/tasks/6648523383635968/)
+* [DestSol - Set up a local workspace and run Destination Sol from source](https://codein.withgoogle.com/tasks/5232249579503616/)
+* [World Generation Chain (I) : Make a Basic World Generator](https://codein.withgoogle.com/tasks/6019808739983360/)
+* [Set up a Terasology server, provide usability feedback](https://codein.withgoogle.com/dashboard/tasks/4908127657918464/)
 
 ### Intermediate tasks
 
