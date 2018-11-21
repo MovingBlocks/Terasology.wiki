@@ -38,7 +38,7 @@ When creating a block shape, you need to keep the following in mind:
 
 ## Terasology Exporter Addon Properties
 
-The Terasology Block Shape addon adds two panes to the 3d view properties side panel in Blender. 
+The Terasology Block Shape addon adds two panes to the 3d view properties side panel in Blender.(By default the shortcut is "N" while hovering over the 3D view window)
 
 The first pane, Terasology Scene Properties, contains settings that are universal (not based on what mesh you have selected):
 * Author - Your name here
