@@ -1,6 +1,8 @@
 Welcome to the Terasology Wiki!
 
-This is a wiki for those interested in contributing to the development of the project. It doesn't cover game content, although we'll eventually link to places that do.
+This is a wiki for those interested in contributing to the development of the project.
+
+It doesn't cover game content or how to play the game much, check out the docs on [Playing](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Playing.md) (including hot keys etc) and [Modules](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Modules.md) for some of that.
 
 Use the sidebar to arrive at the most central topics this wiki covers.
 
@@ -12,7 +14,13 @@ Interested in getting involved with working on the game? Check the Intro links i
  
 There is a [[Quick Start | Dev Setup]] for those already familiar with development.
 
-We also apply for [[GSOC]] every year - [Google Summer of Code](https://developers.google.com/open-source/gsoc). So if you're a student and it is that time of the year maybe check it out!
+How can you talk to others working on Terasology? See our [chat system details](https://github.com/MovingBlocks/Terasology/wiki/Using-IRC) for information on IRC and Discord. Consider making an account on the [forums](https://forum.terasology.org/forum/) as well.
+
+How do you know what to work on? There is a [suggestions forum](https://forum.terasology.org/forum/suggestions.21/) on the website where you can get some ideas. Also, take a look at the open issues on the [main repository](https://github.com/MovingBlocks/Terasology) or module repositories. Issues tagged as [good first issues](https://github.com/MovingBlocks/Terasology/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22) are good starting points.
+
+Why isn't _____ working? Try making a post in the [support forum](https://forum.terasology.org/forum/support.20/) to get help for your specific issue. Or ask in chat if anybody is available.
+
+We also apply for [[GSOC]] - [Google Summer of Code](https://developers.google.com/open-source/gsoc) and [[GCI]] - [Google Code-In](https://codein.withgoogle.com/) every year. So if you're a student and it is that time of the year maybe check it out!
 
 ## Architecture
 
