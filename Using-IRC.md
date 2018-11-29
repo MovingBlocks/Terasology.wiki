@@ -3,7 +3,7 @@
 
 IRC and other chat services like Slack and Discord can be a bit strange if you've never used anything like them before. Somewhere in between email and instant messaging the most important tool is patience :-)
 
-Other live chat tools like Slack and Discord are becoming popular as well, and for our purposes are roughly used the same, yet they have nicer and newer features. You can join our Discord using this invite: https://discord.gg/4uKbB8J
+Other live chat tools like Slack and Discord are becoming popular as well, and for our purposes are roughly used the same, yet they have nicer and newer features. You can join our Discord using this invite: https://discord.gg/terasology
 
 Many users connect and let themselves idle in a *channel* like ours at `#terasology` on the [Freenode IRC network](https://freenode.net) - that doesn't mean they're watching the screen for new messages every moment. Please do not feel like people are ignoring you if you do not get a response right away as it may take a few hours before somebody looks for messages.
  
