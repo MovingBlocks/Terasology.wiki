@@ -184,7 +184,7 @@ While we still lack key features in combat and meaningful PvP to achieve full re
 
 * https://github.com/MovingBlocks/Terasology/issues/2078
 * Difficulty: Moderate
-* Contacts: [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215), [Cervator](http://forum.terasology.org/members/cervator.2)
+* Contacts: [Cervator](http://forum.terasology.org/members/cervator.2)
 * Helpful skills: AI, UI
 
 The MOO module contains a basic command menu akin to how you manage your dwarves in Dwarf Fortress. While a few very basic functions work most of the menu options remain unimplemented (and somewhat awkward to use).
@@ -266,7 +266,7 @@ This item might go well with our VR item.
 
 * https://github.com/MovingBlocks/Terasology/issues/929
 * Difficulty: Moderate
-* Contacts: [Immortius](http://forum.terasology.org/members/immortius.35), [mkienenb](http://forum.terasology.org/members/mike-kienenberger.1215)
+* Contacts: [Immortius](http://forum.terasology.org/members/immortius.35)
 * Helpful skills: mobile development (Android, _maybe_ iOS), web services, server software administration, user interface design
 
 You can launch a Terasology server easily enough, but configuration is still pretty manual. We need to start expanding administrative options available and it would be very convenient (and a novel experiment to break into mobile land with) to also offer a small utility for smart phones and tablets to interact with a server, from managing users to viewing logs and maybe even observing from a map view (the AWT facade could hold some premise here)
