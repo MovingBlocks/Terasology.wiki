@@ -1,4 +1,4 @@
-# Mentoring roles:
+# Mentoring roles
 
 ## Concept
 In the past we've mostly leaned on community volunteers to sign up to be a "primary mentor" that could pretty much be paraphrased to the mythical "full-stack developer" as they'd be responsible for all the things and might even have to stand up and volunteer for that not yet knowing what project they might pick.
@@ -34,6 +34,7 @@ On our Trello board where we organize possible student projects each student car
 
 If more mentors join the same role the process should be followed again to double check that all mentors are committed and happy to work on the project together.
 
+Note that the Trello board mentioned here is a private mentor-only board. We also have a [public Trello board listing GSOC ideas](https://trello.com/b/5QQGHuTt/gsoc-ideas)
 
 ## Relation to project departments
 
