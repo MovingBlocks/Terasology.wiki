@@ -30,13 +30,13 @@ A "party over here!" team (flock of mentors on a popular item) should focus on e
 
 ## When to check the boxes?
 
-Still some uncertainties here. If the roles are a checkbox each with a list of people per role, at what point do you check the checkbox to indicate "Yep! All set" ?
+On our Trello board where we organize possible student projects each student card (which eventually defines a project) has a set of checkboxes for the Mentor Roles. Idea is that mentors signing on to a role adds their name to that role's line. An org administrator should verify with that mentor that they understand what they're committing to and "sign off" on that role by checking the checkbox.
 
-If following this approach from the very beginning of a GSOC probably you start out just adding yourself to one or more role lists on one or more items, leaving comments on each card with further details. When a student has a viable proposal, has proven themselves (gone contributor), and the mentor team has 2-3 people or more, probably team members (especially a Bureaucrat?) or even GSOC staff can check the boxes for roles that seem sufficiently filled for the item
+If more mentors join the same role the process should be followed again to double check that all mentors are committed and happy to work on the project together.
 
-We haven't had enough time for GSOC 2018 to test this approach.
 
 ## Relation to project departments
+
 Maybe "Department" is a better word than "teams" to think of the badges in the forum, should we get more serious about them. Then those departments map neatly to the mentor roles, providing additional indicators or who to maybe recruit to fill a given role.
 
 * Architect == Architect. No surprise there
