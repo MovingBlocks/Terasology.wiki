@@ -4,7 +4,7 @@ To get started with coding for Terasology just have a Java 8 SDK handy, and idea
 ## Quick start
 
 * Fork https://github.com/MovingBlocks/Terasology and clone your fork to a local workspace
-* If you want to work on any modules fetch them using `goovyw module get ModuleName` or type `groovyw module create ModuleName` to create a new one
+* If you want to work on any modules fetch them using `groovyw module get ModuleName` or type `groovyw module create ModuleName` to create a new one
   * For instance you can run `groovyw moduel get Portals Spawning Oreons` to get all three in one go
 * Run `gradlew idea` and load the resulting project into IntelliJ (don't import via Gradle!)
 * Code code code, test locally.
