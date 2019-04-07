@@ -51,6 +51,7 @@
     - [[How to make interactive blocks]]
     - [[Developing Commands|Developing-Commands]]
     - [[Modding API]]
+    - [[IO API for Modules]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
     - [[Weblate Setup]]
