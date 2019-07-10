@@ -41,6 +41,5 @@ We have several ways to get the word out on updates, likewise, there are several
 * [Discord](https://discordapp.com/invite/terasology) - Alternative option to IRC, although all conversation is mirrored between the two.
 * [Twitter](http://twitter.com/#!/Terasology) - We'll tweet regularly about significant commits or new discussion topics posted, so "Follow" us for updates.
 * [Facebook](http://www.facebook.com/pages/Terasology/248329655219905) - If you prefer to keep updated via Facebook you can "Like" us on there to keep up.
-* [Google+](https://plus.google.com/b/103835217961917018533/103835217961917018533) - Help prove people actually use G+ ! ;-)
 * [IRC](http://webchat.freenode.net/) - #terasology on Freenode
 * [Jenkins RSS](http://jenkins.terasology.org/rssAll) - If you really want to know when something has just been built ;-)
