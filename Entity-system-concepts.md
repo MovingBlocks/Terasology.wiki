@@ -30,11 +30,19 @@ This provides two valuable features:
 
 ## Prefabs
 
-A prefab is a recipe for creating entities. Prefabs mimic the an actual entity - they have components with all the usual values - but are not processes by systems.  Instead they can be used to create an entity with the same components and the same settings.
+A prefab is a recipe for creating entities. Prefabs mimic an actual entity - they have components with all the usual values - but are not processes by systems.  Instead, they can be used to create an entity with the same components and the same settings. 
+
+In Terasology, prefabs can be defined in a JSON format and included in modules. A prefab file is a set of components with their respective parameters and values described in a JSON structure. 
 
 Additionally, prefabs can be used as a read-only source of information, without ever making entities from them. They could be used to describe crafting recipes for instance.
 
-In Terasology, prefabs can be defined in a JSON format and included in modules.
+Prefabs can also be inherited within the same module, or from other modules. A few thumb rules for prefab inheritance are:
+
+* When a prefab inherits another, all of the parent components are inherited as well. It is enough to create a `.prefab` file containing only the tag `{ "parent": "<parentPrefabName>"}`
+
+* Duplicated components are overwritten: if the parent contains the same component as the child but with different values, the child's component description will prevail/overwrite the original. Similarly, components cannot be removed in the child's prefab: if a component is described in the parent prefab but not in the child, the entity created from the child prefab will contain the missing module as described in the parent prefab.
+
+* Components can only be described and inherited in full. If a component described in the parent prefab possess more than one parameter but it is only necessary to change one of the values, all other parameters and values must be repeated in the child prefab. 
 
 ## Persistence
 
