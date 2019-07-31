@@ -1,10 +1,12 @@
+- **[[Home]]**
+- [[Troubleshooting]]
+
 ### Player Guides
-  - **[[Home]]**
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
-  - [[Common Issues]]
   - [[Setup a headless server]]
+  - [[Troubleshooting for Players|Troubleshooting-Player]]
 
 ### Developer/Modder Intro
   - [[Quick Start|Dev-Setup]]
@@ -14,6 +16,7 @@
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
   - [[Using IRC|Using-Irc]]
+  - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 ## Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]

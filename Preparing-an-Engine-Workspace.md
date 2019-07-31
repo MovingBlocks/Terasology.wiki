@@ -14,7 +14,7 @@ Okay, you might want a little more than that. The only mandatory requirement is 
 
 * [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) - pick the appropriate flavor for your OS
 * [OpenJDK](http://openjdk.java.net) - find out how to get the right version for your OS here
-  * *Note:* Using OpenJDK has a slightly higher risk for encountering [[Common Issues]] - for instance the [Launcher](https://github.com/MovingBlocks/TerasologyLauncher) requires JavaFX which isn't always bundled with OpenJDK.
+  * *Note:* Using OpenJDK has a slightly higher risk for encountering [[common issues|Troubleshooting]] - for instance the [Launcher](https://github.com/MovingBlocks/TerasologyLauncher) requires JavaFX which isn't always bundled with OpenJDK.
 
 Beyond that you might want an IDE and some IDE plugins, see below. Maybe even a tool like [YourKit](https://www.yourkit.com) to help profile game performance. But everything else really is optional!
  
@@ -25,7 +25,7 @@ Most our automation and project setup happens through [Gradle](http://gradle.org
 
 As long as you have the code and Java 8 you can run the game from source simply with `gradlew game`. Note that, if when you try to create a world or run a game, you run into missing classes or assets, you may need to employ a workaround by adding the `jar` tasks to the build, e.g., `gradlew jar game`.
 
-Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java. See [[Common Issues]] for more.
+Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java. See [[Troubleshooting|Troubleshooting-Developer]] for more.
 
 If the game itself behaves funny or crashes see if the [normal release download](https://github.com/MovingBlocks/Terasology/releases) works. If not check the [[Minimum Requirements]] and make sure your graphics card driver is up to date.
 
