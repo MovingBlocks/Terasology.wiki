@@ -2,16 +2,16 @@ Not everything succeeds on the first try. When that happens check this page to s
 
 <table align="center">
   <thead><tr>
-    <th width="50%">[[Troubleshooting-Player]]</th>
-    <th width="50%">[[Troubleshooting-Developer]]</th>
+    <th width="50%">[[Players | Troubleshooting-Player]]</th>
+    <th width="50%">[[Developers | Troubleshooting-Developer]]</th>
   </tr></thead>
   <tr>
-    <td width="50%" align="center"><img style="width:96px" src="icons/baseline-bug_report-24px.svg" /></td>
-    <td width="50%" align="center"><img style="width:96px" src="icons/baseline-videogame_asset-24px.svg" /></td>
+    <td width="50%" align="center">[[icons/baseline-videogame_asset-24px.svg | width=96px]]</td>
+    <td width="50%" align="center">[[icons/baseline-bug_report-24px.svg | width=96px]]</td>
   </tr>
   <tr>
-    <td width="50%">A crashing game is not enough entertainment? :boom:<br />Search no more, we can help! ... at least we try :wink:</td>
-    <td width="50%">You're finding bugs instead of bytes? :nerd_face:<br />This is our private stack-overflow! ... kind of :sweat_smile:</td>
+    <td width="50%">A crashing game is not enough entertainment? :boom: Search no more, we can help! ... at least we try :wink:</td>
+    <td width="50%">You're finding bugs instead of bytes? :nerd_face: This is our private stack-overflow! ... kind of :sweat_smile:</td>
   </tr>
 </table>
 
