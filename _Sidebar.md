@@ -20,6 +20,7 @@
 
 ## Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
+  - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
 
 ### Developer/Modder Guides
   - Art
