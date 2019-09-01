@@ -45,6 +45,7 @@
       - [[Events]]
       - [[Events and Systems]]
       - [[Renderer]]
+      - [[Serialization Overview]]
     - Conventions
       - [[JavaDoc]]
       - [[Unit Testing]]
