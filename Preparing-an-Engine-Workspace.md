@@ -5,6 +5,7 @@ To set up the workspace is a fairly easy process:
 * Git clone or download a source zip from GitHub to some location on your computer 
   * See GitHub or Google for various Git tutorials. In short you'd clone with `git clone https://github.com/MovingBlocks/Terasology.git` into a local workspace directory
 * Run `gradlew` once in the root of the chosen directory via command prompt / terminal
+* Alternatively if you use Linux or Windows PowerShell, use `./gradlew`
 
 That's it, really! You now should have a functioning game workspace.
 
