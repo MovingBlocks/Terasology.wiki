@@ -23,6 +23,23 @@ You may notice that additional files and directories were created in the `Sample
 
 A quick side note: Sometimes `gradlew idea` does not add the module for you. To do this, simply press (ModuleName).iml file and "Import (ModuleName) Module" or try again (sometimes the restart doesn't quite do it)
 
+## Contributing to existing module
+
+To add a new feature or fix a bug follow the steps - 
+
+- Fork the repository and clone it to your local workspace.
+- Make sure your local workspace is up-to-date with the main repository.
+    - Add the original repository as `upstream` in you local git remote `git remote add upstream repo_link`
+    - Fetch the latest code `git fetch upstream`
+    - Checkout to your local master branch `git checkout master`
+    - Merge changes from `upstream/master` to sync `git merge upstream/master`
+- Create a new branch to work on the new feature or bug via the updated master branch `git checkout -b "branch_name"`
+- Work on feature/bug and stage all the files to commit it on that branch `git add .` > `git commit -m "Commit Message"`
+- Push the branch to your fork `git push -u origin branch_name`
+- Create a pull request.
+
+For detailed explaination on dealing with forks checkout the [See also](#see-also) section
+
 ## Create a new module
 
 For new modules there is an additional step or two. Start with a slightly different command:
@@ -33,7 +50,18 @@ The will create a module named "MySample" at `modules/MySample`
 
 As with fetching a module be sure to adjust your workspace after your module lineup has changed. `gradlew` is enough if you're working with pure command line, but usually for IntelliJ you again would do:
 
-`gradlew idea`
+`gradlew idea`o add a new feature or fix a bug follow the steps - 
+
+- Fork the repository and clone it to your local workspace.
+- Make sure your local workspace is up-to-date with the main repository.
+    - Add the original repository as `upstream` in you local git remote `git remote add upstream repo_link`
+    - Fetch the latest code `git fetch upstream`
+    - Checkout to your local master branch `git checkout master`
+    - Merge changes from `upstream/master` to sync `git merge upstream/master`
+- Create a new branch to work on the new feature or bug via the updated master branch `git checkout -b "branch_name"`
+- Work on feature/bug and stage all the files to commit it on that branch `git add .` > `git commit -m "Commit Message"`
+- Push the branch to your fork `git push -u origin branch_name`
+- Create a pull request.
 
 Then let IntelliJ finish and prompt you to restart to update the project structure.
  
