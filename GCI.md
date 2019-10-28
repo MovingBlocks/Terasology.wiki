@@ -24,7 +24,7 @@ Our second game is [DestSol](https://github.com/MovingBlocks/DestinationSol) - a
 
 ## Task Categories
 
-For each project or sub project you will find a variety of types of tasks. GCI contains 6 primary categories although tasks may involve several at once. The below categories refer mostly to Terasology specific tasks but should give you an idea of what to inspect in general as well.
+For each project or sub project you will find a variety of types of tasks. GCI contains 5 primary categories although tasks may involve several at once. The below categories refer mostly to Terasology specific tasks but should give you an idea of what to inspect in general as well.
 
 ### Coding
 
