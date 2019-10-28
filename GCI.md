@@ -6,6 +6,8 @@ GCI groups tasks for students into five categories. Below are some general guida
 
 **BIG NOTE**: Terasology is _Alpha level software_ - expect bugs and crashes! Just about any task could potentially be blocked if a bug gets in the way. If you see something that doesn't seem right or makes a task unexpectedly difficult, reach out to a mentor or ask on [chat](https://github.com/MovingBlocks/Terasology/wiki/Using-IRC) to find out if you're on the right track or hitting a problem we may need to check on. Don't fret - ask! :-)
 
+**Curious about what you can do?** Check our live tasks list on Trello [here](https://trello.com/b/nkNiMPSa/gci-2019)
+
 **Need help in finding an easy next task?**: Head over [here](https://github.com/MovingBlocks/Terasology/wiki/GCI#recommended-tasks).
 
 ## Projects
