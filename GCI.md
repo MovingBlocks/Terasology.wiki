@@ -12,6 +12,8 @@ GCI groups tasks for students into five categories. Below are some general guida
 
 ## Projects
 
+### Terasology
+
 Terasology has grown over the years and has hundreds of repos across different GitHub organizations at this point as well as multiple websites/services. We have a whole other game now and also consider options to be an umbrella org for smaller open source groups interested in GCI :-)
 
 The game engine project and all our content modules remain our primary focus for GCI and make up most the tasks. There will be a lot of introductory tasks for base systems and research tasks on trying or testing something out and writing about the experience. Attempting to make some cool new content via other tasks is popular as well. Side tasks like looking at secondary projects/tool can be found as well.
@@ -22,7 +24,7 @@ Our second game is [DestSol](https://github.com/MovingBlocks/DestinationSol) - a
 
 ## Task Categories
 
-For each project or sub project you will find a variety of types of tasks. GCI contains 5 primary categories although tasks may involve several at once. The below categories refer mostly to Terasology specific tasks but should give you an idea of what to inspect in general as well.
+For each project or sub project you will find a variety of types of tasks. GCI contains 6 primary categories although tasks may involve several at once. The below categories refer mostly to Terasology specific tasks but should give you an idea of what to inspect in general as well.
 
 ### Coding
 
