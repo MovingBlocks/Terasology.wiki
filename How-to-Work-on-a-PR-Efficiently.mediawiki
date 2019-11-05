@@ -13,11 +13,11 @@ This page intends to offer some clear guidelines on how to structure your PR pro
 * Use GitHub well
 
 == How To Work on a PR Efficiently ==
-===Step Zero for an efficient PR: before you even start writing code===
+===Step 0 for an efficient PR: before you even start writing code===
 * '''Talk to the people who would be in the position to review and approve the changes you have in mind.'''
 ** Ideally these are people who are actively working in that area or have worked on it in the past.
 * '''Make sure they agree with the general direction of the changes you intend to propose.'''
-** Work out with them, in written form (diagrams, bullet points), the broad strokes of you intend to do.
+** Work out with them, in written form (diagrams, bullet points), the broad strokes of what you intend to do.
 ** You will waste your time if you don't.
 ** Changes envisioned by contributors that are known to be good at handling feedback are more readily embraced.'''
 * Some areas have been left "orphan" by the ebb and flow of contributors over time.
