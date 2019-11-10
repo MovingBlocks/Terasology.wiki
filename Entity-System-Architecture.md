@@ -46,7 +46,8 @@ Components may only contain specific data types - this is used to support persis
 
 This list can be extended - see Component Library section below.
 
-In general usage you use EntityRef's addComponent method to attach a component to an entity, and `removeComponent` to remove it. `getComponent` can be used to retrieve a component for inspection or modification. At the moment, after modifying a component `saveComponent` should be used to save it back to the EntityRef - this causes an event to be sent. Future implementations may require this call for the component changes to actually occur though.
+### Modifying Components
+In general usage you use EntityRef's `addComponent` method to attach a component to an entity, and `removeComponent` to remove it. `getComponent` can be used to retrieve a component for inspection or modification. At the moment, after modifying a component `saveComponent` should be used to save it back to the EntityRef - this causes an event to be sent. Future implementations may require this call for the component changes to actually occur though.
 
 
 ### Systems
