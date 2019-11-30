@@ -6,7 +6,7 @@ Things which are not handled as entities: GUI and blocks (although some blocks m
 
 ### Interfaces and Implementation
 
-Most parts of the Entity System in Terasology are defined as interfaces, and then implemented though a set of classes starting with POJO (for Plain Old Java Object). This allows for the possibility of replacing the implementation with something more exotic in the future for improved performance. Where possible code should be developed against the interfaces. The information below describes how things are done in the POJO implementation.
+Most parts of the Entity System in Terasology are defined as interfaces, and then implemented through a set of classes starting with POJO (for Plain Old Java Object). This allows for the possibility of replacing the implementation with something more exotic in the future for improved performance. Where possible code should be developed against the interfaces. The information below describes how things are done in the POJO implementation.
 
 ### Entity and EntityRef
 
