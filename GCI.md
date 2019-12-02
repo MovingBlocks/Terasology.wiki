@@ -155,4 +155,7 @@ Terasology has a series of gameplay templates that provide a content base for pl
 
 Also known as "MOO" this setting has the player serving as a care taker for some "Oreon" creatures that can perform a variety of tasks like constructing buildings, farming, practicing their skills, researching new abilities, and so on. This is our main take on gameplay like that found in Dwarf Fortress or Dungeon Keeper and it was [heavily updated as part of GSOC 2018](https://forum.terasology.org/threads/master-of-oreon.1015/post-16075) now needing further expansion on available tasks, structures, food, behavior, etc.
 
-Some sample tasks will be linked here.
+Here are some of the tasks related to MOO:
+
+* [Create a new building of your choice!](https://codein.withgoogle.com/dashboard/tasks/6465370823589888/)
+* [Create new crops for planting (I)](https://codein.withgoogle.com/dashboard/tasks/5057108660191232/)
