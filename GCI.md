@@ -132,14 +132,20 @@ Here's a list of easy, suggested and easily approachable tasks that can be compl
 
 ### Beginner tasks
 
-* [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/tasks/6648523383635968/)
-* [DestSol - Set up a local workspace and run Destination Sol from source](https://codein.withgoogle.com/tasks/5232249579503616/)
-* [World Generation Chain (I) : Make a Basic World Generator](https://codein.withgoogle.com/tasks/6019808739983360/)
-* [Set up a Terasology server, provide usability feedback](https://codein.withgoogle.com/dashboard/tasks/4908127657918464/)
+* [Set up a local workspace and run Terasology from source](https://codein.withgoogle.com/dashboard/tasks/5667069010378752/)
+* [DestSol - Set up a local workspace and run Destination Sol from source](https://codein.withgoogle.com/dashboard/tasks/5667069010378752/)
+* [World Generation Chain (I) : Make a Basic World Generator](https://codein.withgoogle.com/dashboard/tasks/6630038057779200/)
+* [Set up a Terasology server, provide usability feedback](https://codein.withgoogle.com/dashboard/tasks/6456084567425024/)
+* [Create your owh GitHub module repository](https://codein.withgoogle.com/dashboard/tasks/5980461365460992/)
+* [Research events for theming DestSol](https://codein.withgoogle.com/dashboard/tasks/5534877064101888/)
 
 ### Intermediate tasks
 
-This section will be updated to contain very useful and well understood tasks that should be easy to get help with if needed
+* [Behavior Chain (I): Create behaviors for characters](https://codein.withgoogle.com/dashboard/tasks/5656125752475648/)
+* [Tutorial ECS: Learn how Terasology works and write about it!](https://codein.withgoogle.com/dashboard/tasks/6507050293526528/)
+* [Write unit tests for the TeraMath project](https://codein.withgoogle.com/dashboard/tasks/4824882966167552/)
+* [DestSol: Make your own faction!](https://codein.withgoogle.com/dashboard/tasks/4965113916817408/)
+
 
 ### Content focus areas
 
