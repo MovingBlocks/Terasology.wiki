@@ -1,16 +1,15 @@
 To work with modules you need to either fetch existing ones or create new ones. We have utility tasks in Groovy to make this process easier.
 
-Let us use the `Sample` module from https://github.com/Terasology/Sample for the examples below.
+When working on modules there are two things that you can do
 
+1. [Contribute to an existing Module](#contributing-to-existing-module)
+2. [Create a new Module](#create-a-new-module)
 
-## Fetch an existing module
+## Contributing to existing module
 
-As long as you have [set up the main Terasology workspace](https://github.com/MovingBlocks/Terasology/wiki/Preparing-an-Engine-Workspace), you can fetch existing modules without working directly with Git. Simply execute the following in the root of your workspace:
- 
+Let us use the `Sample` module from https://github.com/Terasology/Sample for the examples below. 
 `groovyw module get Sample`
-
-Where `Sample` is the name of the module you want. In the case of the `Sample` module Groovy will fetch the existing GitHub repo from https://github.com/Terasology/Sample and place it in your local workspace where it should go at:
-
+Where `Sample` is the name of the module you want to contribute to. In the case of the `Sample` module Groovy will fetch the existing GitHub repo from https://github.com/Terasology/Sample and place it in your local workspace where it should go at:
 `modules/Sample`
 
 To properly adjust your workspace you need to run Gradle again, usually by regenerating your IntelliJ project files:
@@ -19,11 +18,9 @@ To properly adjust your workspace you need to run Gradle again, usually by regen
 
 After execution finishes IntelliJ should notice (may take a moment or two) and prompt you to restart to pick up changed project files. Do so.
 
-You may notice that additional files and directories were created in the `Sample` directory. This includes the `build.gradle` needed to build the module, along with placeholder dirs for all asset types and such.
+You may notice that additional files and directories were created in the `Sample` directory. This includes the `build.gradle` needed to build the module, along with placeholder folders for all asset types and such.
 
 A quick side note: Sometimes `gradlew idea` does not add the module for you. To do this, simply press (ModuleName).iml file and "Import (ModuleName) Module" or try again (sometimes the restart doesn't quite do it)
-
-## Contributing to existing module
 
 To add a new feature or fix a bug follow the steps - 
 
@@ -38,7 +35,7 @@ To add a new feature or fix a bug follow the steps -
 - Push the branch to your fork `git push -u origin branch_name`
 - Create a pull request.
 
-For detailed explaination on dealing with forks checkout the [See also](#see-also) section
+For detailed explanation on dealing with forks checkout the [See also](#see-also) section
 
 ## Create a new module
 
@@ -46,18 +43,12 @@ For new modules there is an additional step or two. Start with a slightly differ
 
 `groovyw module create MySample`
 
-The will create a module named "MySample" at `modules/MySample`
+This will create a module named "MySample" at `modules/MySample`
 
 As with fetching a module be sure to adjust your workspace after your module lineup has changed. `gradlew` is enough if you're working with pure command line, but usually for IntelliJ you again would do:
 
-`gradlew idea`o add a new feature or fix a bug follow the steps - 
-
-- Fork the repository and clone it to your local workspace.
-- Make sure your local workspace is up-to-date with the main repository.
-    - Add the original repository as `upstream` in you local git remote `git remote add upstream repo_link`
-    - Fetch the latest code `git fetch upstream`
-    - Checkout to your local master branch `git checkout master`
-    - Merge changes from `upstream/master` to sync `git merge upstream/master`
+To create a new module make sure that - 
+- Your local workspace is up-to-date with the main Terasology repository (even if you're working on a module).
 - Create a new branch to work on the new feature or bug via the updated master branch `git checkout -b "branch_name"`
 - Work on feature/bug and stage all the files to commit it on that branch `git add .` > `git commit -m "Commit Message"`
 - Push the branch to your fork `git push -u origin branch_name`
@@ -69,7 +60,7 @@ You'll notice the new module directory has been created with some placeholder fi
  
 Connecting your new module to a home on GitHub can be done in one of two ways, either of which needs you to create a new remote reference in the local Git repo.
 
-* You can ask project staff to please create a module repo for you under the [Terasology organization on GitHub](https://github.com/Terasology) and give you access.
+* You can kindly ask project staff to create a module repo for you under the [Terasology organization on GitHub](https://github.com/Terasology) and give you access.
 * You can create your own module repo on your personal GitHub account
 
 After you have a module repo on Github, `cd` to `modules/MySample` and execute `git remote add origin https://github.com/[username]/MySample`
