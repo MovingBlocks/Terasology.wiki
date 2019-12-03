@@ -46,6 +46,7 @@ For new modules there is an additional step or two. Start with a slightly differ
 This will create a module named "MySample" at `modules/MySample`
 
 As with fetching a module be sure to adjust your workspace after your module lineup has changed. `gradlew` is enough if you're working with pure command line, but usually for IntelliJ you again would do:
+`gradlew idea`
 
 To create a new module make sure that - 
 - Your local workspace is up-to-date with the main Terasology repository (even if you're working on a module).
