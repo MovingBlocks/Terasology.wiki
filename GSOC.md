@@ -16,6 +16,17 @@ A few typical game modes are available, like a content creation sandbox mode, a 
 
 Some inspiration has of course come from [Minecraft](https://minecraft.net), as well as other classics like [Dwarf Fortress](http://www.bay12games.com/dwarves) and [Dungeon Keeper](https://en.wikipedia.org/wiki/Dungeon_Keeper). One heavy focus is making sure the world contains more realistic creatures that'll interact with the player in a number of different ways as well as develop their own societies.
 
+## What is Destination Sol
+
+Destination Sol is an arcade space shooter, originally started by Milosh Petrov and a small team on [Steam](http://store.steampowered.com/app/342980/) and [SourceForge](http://sourceforge.net/projects/destinationsol).
+
+After receiving highly positive reviews launching as an indie title on Steam Milosh and the remaining team members wanted to focus on different projects, having made Destination Sol primarily to try out the involved technology.
+
+A call was put out to the player community for a new maintainer, and open source was an option praised by many and already somewhat in place on Sourceforge. The open source group MovingBlocks behind [Terasology](http://terasology.org) stepped in to offer infrastructure and maintenance.
+
+Since then, we have been actively improving the game with the mechanisms and technologies that we already use in Terasology. Destination Sol also uses a modular system for including new ships and assets to the game (with limited code support).
+
+
 ## Overall Requirements
 
 As an incoming student you should meet these general requirements:
