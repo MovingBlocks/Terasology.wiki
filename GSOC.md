@@ -53,7 +53,27 @@ If you have any questions don't hesitate to enter #terasology on [Freenode IRC](
 Here is a more step-by-step guide:
 
 * Check our [main site](https://terasology.org), look at the associated resources like our source code and read the various guidelines
-* Pick an idea that you think is interesting from the ideas list below or come up with your own idea
+* Pick an idea that you think is interesting from our ideas list (available on GSoC) or come up with your own idea
 * Get familiar with what exactly GSOC is! We can provide you with some information to get started, and most of the time give you some feedback, but its still *you* working out an idea
 * Post an introduction of yourself in our [intro forum](https://forum.terasology.org/forum/contributor-introductions.7) and of what your interests are, including what you might like to do for GSOC
-* After we get to know each other a bit and you've picked an item then write a draft proposal, posting updates for instance in your intro thread
+
+## Writing a proposal
+
+After we get to know each other a bit and you've picked an idea, the next step is to write and submit a _project proposal_. This proposal is meant to detail your work plan around the chosen idea - what are you planning to do, what you expect to achieve, and how you are going to achieve it. We suggest that you structure your proposal as follows:
+
+* *Project Summary*: explain the overall concepts about your idea, and why do you think it's important to the game in terms of contribution (improvements, additions, etc.).
+
+* *Goals*: the tangible contributions of your project, in the form of deliverables and milestones. All of your goals must be achieved within the GSoC timeline.
+
+* *Stretched goals*: in the case you have enough time *after* reaching your goals, anything else that you could add or improve (as long it is related to your main idea).
+
+* *Detailed work plan*: explain is as much detail as you can each of the goals and stretched goals you defined before. In order to do so, it is important to discuss your ideas with the community beforehand. This will allow you to have a better sense of the code/structure that will be impacted by your idea, some of the challenges you might find, and a clearer vision on how to implement your idea.
+
+* *Timeline*: Following GSoC's official timeline, place each of the proposed goals within the timeline. This will allow us to have a clearer view of how long you expect to take to implement each goal.
+
+* *Personal details*: We will be in touch beforehand through one of the chat channels, but we recommend that you include some information about you in the proposal: your technical background/experience, and why do you think you'd be a good fit as a contributor for Terasology.
+
+We encourage you to check our [ideas list](https://trello.com/b/5QQGHuTt/gsoc-gsod-ideas), but - as mentioned before - you can submit a brand new idea, as long as it is well justified. Also - you can find some examples of proposals accepted in past GSoC editions [here](https://docs.google.com/presentation/d/1b3In7gY69uhTapEytljaLj2njVgxa7wIKeWfhPaGW-w/edit#slide=id.g5614af9aa5_0_4) and [here](https://casals.io/docs/gsoc19/GSoC%202019%20-%20Arthur%20Casals.pdf).
+
+ 
+
