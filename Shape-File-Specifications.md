@@ -4,9 +4,9 @@ In Terasology, [[block shapes|Shape Architecture]] are defined in **.shape** fil
 
 This page lists the Shape File format's specification standards, and their history.
 
-# 2.0 - Unreleased, 2020
+# 1.1 - Unreleased, 2020
 
-The Shape File format is currently undergoing development to increase both versatility and efficiency. It retains partial backwards compatibility; 1.0 files remain fully valid in the 2.0 standard, but a parser that expects a 1.0 file will likely be unable to parse a 2.0 file.
+The Shape File format is currently undergoing development to increase both versatility and efficiency. It retains partial backwards compatibility; 1.0 files remain fully valid in the 1.1 standard, but a parser that expects a 1.0 file will likely be unable to parse a 1.1 file.
 
 Significant improvements over 1.0 include the ability to define multiple directions in which a section should be rendered, as opposed to either a single direction or always being rendered; the ability to define more than one section to be rendered in any given direction; and no longer requiring data to be duplicated when different points within a section share vertex, normal, or UV data with each other.
 
@@ -52,10 +52,10 @@ All first-level parameters are to be treated as optional. The absence of any fir
 
 - "colliders" (Type: Array<Collider Object>) A list of collider objects that represent the collision data for the shape. An empty list is valid, and will result in a simple full cube being used.
 - "convexHull" (Type: Boolean) If present (regardless of true OR false) the "colliders" parameter will be ignored, and a convex hull will be calculated for the shape. If neither "colliders" nor "convexHull" is present, a simple full cube will be used.
-- "symmetric" (Type: Boolean)
-- "pitchSymmetric" (Type: Boolean)
-- "rollSymmetric" (Type: Boolean)
-- "yawSymmetric" (Type: Boolean)
+- "symmetric" (Type: Boolean) If true, sets symmetry along all three axes and overrides pitch, roll, and yaw, if present.
+- "pitchSymmetric" (Type: Boolean) If true, sets symmetry around the X axis.
+- "rollSymmetric" (Type: Boolean) If true, sets symmetry around the Z axis.
+- "yawSymmetric" (Type: Boolean) If true, sets symmetry around the Y axis.
 
 ### Collider Object parameters
 
