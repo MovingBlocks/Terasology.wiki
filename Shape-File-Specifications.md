@@ -34,34 +34,44 @@ After the addition of the "displayName" parameter, the Shape File format as pars
 
 ### First-level parameters
 
-All first-level parameters are to be treated as optional. The absence of any first-level parameter should not result in an error. Likewise, the presence of any unexpected first-level parameter should not result in an error.
+All first-level parameters are to be treated as optional. The absence of any first-level parameter should not result in an error.
 
-- "author" (Type: String) This string represents the name of the person who created this block shape.
-- "collision" (Type: Collision Object) The collision parameter represents information about the rotational and collision data of the shape.
-- "displayName" (Type: String) This string is added to the end of a block's display name when the block is using this shape.
-- "exportDate" (Type: String) This is a [[RFC 3339|https://tools.ietf.org/html/rfc3339]] timestamp in the form of "YYYY-MM-DD hh:mm:ss", intended to display when the shape was last modified within an editing program (such as Blender).
-- "front" (Type: Section Object) Section data representing the front (Z-) side of the block.
-- "back" (Type: Section Object) Section data representing the back (Z+) side of the block.
-- "left" (Type: Section Object) Section data representing the left (X-) side of the block.
-- "right" (Type: Section Object) Section data representing the right (X+) side of the block.
-- "top" (Type: Section Object) Section data representing the top (Y+) side of the block.
-- "bottom" (Type: Section Object) Section data representing the bottom (Y-) side of the block.
-- "center" (Type: Section Object) Section data representing part of the block that should be rendered regardless of visible directions.
+| Parameter        | Type             | Description                                                          |
+| ---------------- |:----------------:| :--------------------------------------------------------------------|
+| **"author"**     | String           | This string represents the name of the person who created this block shape. |
+| **"collision"**  | Collision Object | The collision parameter represents information about the rotational and collision data of the shape. |
+| **"displayName"**| String           | This string is added to the end of a block's display name when the block is using this shape.        |
+| **"exportDate"** | String           | This is a [RFC 3339](https://tools.ietf.org/html/rfc3339) timestamp in the form of "YYYY-MM-DD hh:mm:ss", intended to display when the shape was last modified within an editing program (such as Blender).          |
+| **"front"**      | Section Object   | Section data representing the front (Z-) side of the block.          |
+| **"back"**       | Section Object   | Section data representing the back (Z+) side of the block.           |
+| **"left"**       | Section Object   | Section data representing the left (X-) side of the block.           |
+| **"right"**      | Section Object   | Section data representing the right (X+) side of the block.          |
+| **"top"**        | Section Object   | Section data representing the top (Y+) side of the block.            |
+| **"bottom"**     | Section Object   | Section data representing the bottom (Y-) side of the block.         |
+| **"center"**     | Section Object   | Section data representing part of the block that should be rendered regardless of visible directions.|
 
 ### Collision Object parameters
 
-- "colliders" (Type: Array<Collider Object>) A list of collider objects that represent the collision data for the shape. An empty list is valid, and will result in a simple full cube being used.
-- "convexHull" (Type: Boolean) If present (regardless of true OR false) the "colliders" parameter will be ignored, and a convex hull will be calculated for the shape. If neither "colliders" nor "convexHull" is present, a simple full cube will be used.
-- "symmetric" (Type: Boolean) If true, sets symmetry along all three axes and overrides pitch, roll, and yaw, if present.
-- "pitchSymmetric" (Type: Boolean) If true, sets symmetry around the X axis.
-- "rollSymmetric" (Type: Boolean) If true, sets symmetry around the Z axis.
-- "yawSymmetric" (Type: Boolean) If true, sets symmetry around the Y axis.
+As with first-level parameters, all collision object parameters should be treated as optional.
+
+| Parameter        | Type             | Description                                                          |
+| ---------------- |:----------------:| :--------------------------------------------------------------------|
+| **"colliders"**  |Array (Collider Object)| A list of collider objects that represent the collision data for the shape. An empty list is valid, and will result in a simple full cube being used. 
+| **"convexHull"** | Boolean          | If present (regardless of true OR false) the "colliders" parameter will be ignored, and a convex hull will be calculated for the shape. If neither "colliders" nor "convexHull" is present, a simple full cube will be used.               |
+| **"symmetric"**  | Boolean          | If true, sets symmetry along all three axes and overrides pitch, roll, and yaw, if present.           |
+| **"pitchSymmetric"** | Boolean      | If true, sets symmetry around the X axis.                            |
+| **"rollSymmetric"**  | Boolean      | If true, sets symmetry around the Z axis.                            |
+| **"yawSymmetric"**   | Boolean      | If true, sets symmetry around the Y axis.                            |
 
 ### Collider Object parameters
 
-- "type" (Type: String) Either "AABB" (axis-aligned bounding box) or "Sphere".
-- "position" (Type: Vector3F) The center (*not* origin) of the collider.
-- "extents" (Type: Vector3F) The full width (*not* distance from center) of the collider. Only valid for type "AABB".
-- "radius" (Type: Float) Only valid for type "Sphere".
+If the "type" parameter is omitted, the collider should be ignored entirely. If "type" is "AABB", omitting the "position" or "extents" parameters should result in an error. If the "type" is "Sphere", omitting the "radius" parameter should result in an error. 
+
+| Parameter        | Type             | Description                                                          |
+| ---------------- |:----------------:| :--------------------------------------------------------------------|
+| **"type"**       | String           | Either "AABB" (axis-aligned bounding box) or "Sphere".               |
+| **"position"**   | Vector3F         | The center (*not* origin) of the collider.                           |
+| **"extents"**    | Vector3F         | The full width (*not* distance from center) of the collider. Only valid for type "AABB".            |
+| **"radius"**     | Float            | Only valid for type "Sphere".                                        |
 
 ### Section Object parameters
