@@ -39,7 +39,7 @@ All first-level parameters are to be treated as optional. The absence of any fir
 - "author" (Type: String) This string represents the name of the person who created this block shape.
 - "collision" (Type: Collision Object) The collision parameter represents information about the rotational and collision data of the shape.
 - "displayName" (Type: String) This string is added to the end of a block's display name when the block is using this shape.
-- "exportDate" (Type: String) This is a [RFC 3339|https://tools.ietf.org/html/rfc3339] timestamp in the form of "YYYY-MM-DD hh:mm:ss", intended to display when the shape was last modified within an editing program (such as Blender).
+- "exportDate" (Type: String) This is a [[RFC 3339|https://tools.ietf.org/html/rfc3339]] timestamp in the form of "YYYY-MM-DD hh:mm:ss", intended to display when the shape was last modified within an editing program (such as Blender).
 - "front" (Type: Section Object) Section data representing the front (Z-) side of the block.
 - "back" (Type: Section Object) Section data representing the back (Z+) side of the block.
 - "left" (Type: Section Object) Section data representing the left (X-) side of the block.
@@ -58,5 +58,10 @@ All first-level parameters are to be treated as optional. The absence of any fir
 - "yawSymmetric" (Type: Boolean) If true, sets symmetry around the Y axis.
 
 ### Collider Object parameters
+
+- "type" (Type: String) Either "AABB" (axis-aligned bounding box) or "Sphere".
+- "position" (Type: Vector3F) The center (*not* origin) of the collider.
+- "extents" (Type: Vector3F) The full width (*not* distance from center) of the collider. Only valid for type "AABB".
+- "radius" (Type: Float) Only valid for type "Sphere".
 
 ### Section Object parameters
