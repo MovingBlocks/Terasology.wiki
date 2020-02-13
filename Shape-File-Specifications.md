@@ -75,3 +75,12 @@ If the "type" parameter is omitted, the collider should be ignored entirely. If 
 | **"radius"**     | Float            | Only valid for type "Sphere".                                        |
 
 ### Section Object parameters
+
+"vertices", "normals", and "texcoords" arrays must be identical in length, and if any of the three arrays is a different size, it will result in an error.
+
+| Parameter        | Type             | Description                                                          |
+| ---------------- |:----------------:| :--------------------------------------------------------------------|
+| **"vertices"**   | Array (Vector3F) | The list of vertex coordinates.                                      |
+| **"normals"**    | Array (Vector3F) | Normal data (-1 to 1) for each vertex.                               |
+| **"texcoords"**  | Vector2F         | The UV map coordinates (0 to 1) for each vertex,                     |
+| **"faces"**      | Array (Face Object) | The list of face information.                                     |
