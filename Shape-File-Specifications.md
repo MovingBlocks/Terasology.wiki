@@ -26,6 +26,8 @@ Significant improvements over 1.0 include the ability to define multiple directi
 
 ## Full Standard
 
+Coming soon.
+
 # 1.0 - Feb. 17, 2014
 
 After the addition of the "displayName" parameter, the Shape File format as parsed by Terasology would remain unchanged for 6 years. Thus it has been retroactively declared as Shape File 1.0, the standard specification in use prior to 2020.
@@ -82,5 +84,9 @@ If the "type" parameter is omitted, the collider should be ignored entirely. If 
 | ---------------- |:----------------:| :--------------------------------------------------------------------|
 | **"vertices"**   | Array (Vector3F) | The list of vertex coordinates.                                      |
 | **"normals"**    | Array (Vector3F) | Normal data (-1 to 1) for each vertex.                               |
-| **"texcoords"**  | Vector2F         | The UV map coordinates (0 to 1) for each vertex,                     |
-| **"faces"**      | Array (Face Object) | The list of face information.                                     |
+| **"texcoords"**  | Array (Vector2F) | The UV map coordinates (0 to 1) for each vertex,                     |
+| **"faces"**      | Array (Array(Int)) | The list of face information.                                      |
+
+### Face parameters
+
+The "faces" array of a section contains any number of face definitions. Faces consist of arrays of integers, where each integer is the index of an included vertex in the "vertices" list. All vertices in the face should be listed in clockwise order. If an integer is outside the bounds of the vertices list (either a negative number, or greater than the length of the vertices array), it should result in an error.
