@@ -21,6 +21,7 @@
 ## Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
   - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
+  - [[Common Style Points | Common-Style-Points]]
 
 ### Developer/Modder Guides
   - Art
