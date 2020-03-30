@@ -45,12 +45,14 @@ In the following diagram our mascot Gooey (GitHub username [GooeyHub](https://gi
 When you have two remotes defined (and use `git fetch --all` or Fetch under Git options in an IDE) you can now pull and push code between your local workspace and GitHub. A regular workflow then goes like (assume `origin` is your fork and `upstream` is `MovingBlocks/Terasology`):
 
 * Write some code
-* Make a local commit in your develop branch (or make a feature branch named after what you're changing)
+* Make a local commit in your develop branch 
+  * If the change is at all substantial consider using a topic branch instead - see note below
 * Push your local changes to your fork on GitHub: `git push origin develop`
 * Make a PR (look below)
 * Wait for it to be accepted, optionally submit more changes
 * After the PR is merged and other changes have happened you update your local workspace with `git pull upstream develop`
 
+**Note:** While this is easy and straight forward the concept of [topic branches](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows) has become more popular over time and should ideally be used for each substantial change you make. Essentially you make a new branch per change, so you can switch back and forth as needed, keeping `develop` clean in case you want to test without your change or make more independent branches from it. This also lets you simply delete "spent" branches.
 
 ## Creating a pull request (PR)
 
