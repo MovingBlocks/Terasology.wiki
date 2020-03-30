@@ -75,5 +75,19 @@ After we get to know each other a bit and you've picked an idea, the next step i
 
 We encourage you to check our [ideas list](https://trello.com/b/5QQGHuTt/gsoc-gsod-ideas), but - as mentioned before - you can submit a brand new idea, as long as it is well justified. Also - you can find some examples of proposals accepted in past GSoC editions [here](https://docs.google.com/presentation/d/1b3In7gY69uhTapEytljaLj2njVgxa7wIKeWfhPaGW-w/edit#slide=id.g5614af9aa5_0_4) and [here](https://casals.io/docs/gsoc19/GSoC%202019%20-%20Arthur%20Casals.pdf).
 
+### Review process (very, very important)
+
+Usually a proposal is reviewed by multiple contributors/future mentors. Here are a few pointers regarding the review process:
+
+* Terasology's contributors (and future mentors) are volunteers scattered around the world. That means we all have day jobs and live in different time zones, which means the reviews are all but synhronized. Whenever you write a first draft or review an existing one, we encourage you to reach us through the public chat channels - but please refrain from pinging the reviewers individually, and be aware that it might take a few hours before you receive any feedback (it might just be the case that everyone is sleeping). The public channels are constantly and we *will* get to your proposal - promise. :)
+
+* The vast majority of our past candidates chose Google Docs to write their proposal - it's easy to collaborate, shareable links, etc. However, the "comment" functionality is not perfect. Whenever the text linked to a comment is deleted, the comment vanishes as well - it's still kept in the history, but it makes it much harder to keep a focused discussion. If you need to completely delete a part of the text that has a linked comment, put it under parenthesis instead and mark it as "pending review"; when the comment is resolved you can then proceed to delete the old text.
+
+* Still on comments: regardless of the platform you are using, please refrain from marking any comments as "resolved" - leave it for the reviewer, as they might have additional points, doubts, or observations.
+
+* Avoid changing document links, even if there were radical changes on its structure. Multiple documents means broken review discussions, since it's not trivial to move a whole discussion history from one document to another.
+
+* Make sure you have your proposal on GSoC's website as soon as possible (even if it is still under review). 
+
  
 
