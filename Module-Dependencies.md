@@ -34,3 +34,12 @@ You can include version requirements. Usually this is just whatever is the lates
 Declaring an *optional* dependency isn't formally supported yet but in `.prefab` files you can place a Component from a class that's found in a module *not* listed as a dependency, and it'll be ignored gracefully.
 
 For example the `player.prefab` as of this writing has a `"Breather": {},` meaning the player is a "breather" and needs air to survive, but if the Breathing module is not enabled it has no effect and nothing crashes!
+
+
+## Visualizing module dependencies
+
+To inspect the direct and recursive dependencies of one specific or all locally (as source) available modules, you can use the `groovyw module createDependencyDotFile` command from inside the root folder of the Terasology repository.
+Append a module name to only create the dependency file for the direct and recursive dependencies of this module. Please note, the modules that are not available locally or only as .jar files are skipped.
+
+The resulting dependency file is stored as `dependency.dot`. DOT is a simple graph description language that allows to define nodes and edges. Based on these, a visualization program like GraphViz can create a visual graph.
+If you want to use GraphViz for the visualization, you can [download](https://www.graphviz.org/download/) and install it. Afterwards, you can run `dot -Tsvg <path-to>/dependency.dot > dependency.svg` on the dot file created earlier to create a vector graphic of the dependency graph described in `dependency.dot`. [Other formats](https://graphviz.gitlab.io/_pages/doc/info/output.html) are available as well.
