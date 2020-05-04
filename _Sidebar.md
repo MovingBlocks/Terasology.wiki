@@ -13,6 +13,7 @@
   - [[Prepare Workspace (Full)|Preparing-an-Engine-Workspace]]
   - [[Prepare Workspace (Light)|Setting-up-a-Light-Environment]]
   - [[Develop Modules|Developing-Modules]]
+  - [[Modding API]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
   - [[Using IRC|Using-Irc]]
