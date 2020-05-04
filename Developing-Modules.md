@@ -100,5 +100,6 @@ _See [#2445](https://github.com/MovingBlocks/Terasology/issues/2445) for more de
 
 ## See also
 
+* [[Modding API]] - the methods a module is allowed to call
 * [[Module Dependencies]] - how to deal with modules that depend on another
 * [[Dealing with Forks]] - work with your own copies of GitHub repos you can write to
