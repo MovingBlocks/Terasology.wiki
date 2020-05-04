@@ -17,4 +17,9 @@ For more information of how the module sandbox works see the [Gestalt Module San
 
 The `ApiScraper.java` class will output a list of all `@API` marked functionality. A sample is visible at https://github.com/MovingBlocks/Terasology/issues/1975#issuecomment-180944901 as of early February 2016 (more enhancements coming)
 
-As we improve our documentation system expect to eventually see a JavaDoc-like setup highlighting just the modding API related classes. Track status via [#2159](https://github.com/MovingBlocks/Terasology/issues/2159) and [#1975](https://github.com/MovingBlocks/Terasology/issues/1975) 
+As we improve our documentation system expect to eventually see a JavaDoc-like setup highlighting just the modding API related classes. Track status via [#2159](https://github.com/MovingBlocks/Terasology/issues/2159) and [#1975](https://github.com/MovingBlocks/Terasology/issues/1975)
+
+## See also
+
+* [[Developing Modules]] - how to edit an existing module or create a new one
+* [[Module Dependencies]] - how to deal with modules that depend on another
