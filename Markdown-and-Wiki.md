@@ -8,7 +8,7 @@ In addition to editing the wiki and README via the GitHub interface you can also
 IntelliJ Markdown
 ---------
 
-To set up IntelliJ to support Markdown syntax highligting and local preview follow these steps:
+To set up IntelliJ to support Markdown syntax highlighting and local preview follow these steps:
 
 * Go to Settings / Plugins
 * Browse repositories and search for "Markdown"
