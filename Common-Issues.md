@@ -16,11 +16,8 @@ If you encounter an issue not mentioned below try to check Google real quick, th
 
 
 ## IntelliJ
- 
-* Be sure to open an existing project and use project files generated with `gradlew idea` - importing via Gradle or other options can leave you with broken project config at worst and missing a bunch of utility at least.
-* For a first time install of IntelliJ you may not have a defined JDK available at a platform level. Look at `File -> Project Structure -> SDKs` and use the green + if needed to point to a local JDK 8. If not you may get errors about basic Java language features missing
-  * After setting this up or if you name your JDK 8 something other than the default "1.8" you may have to set that to the Project SDK, again on the Project Structure page
-* Any time you change the overall project structure by adding/deleting modules or pull updates from elsewhere that contain library changes you may have to run `gradlew idea` again to refresh your project config and get new dependencies.
+
+See [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 
 ## Java

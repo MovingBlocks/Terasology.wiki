@@ -41,12 +41,6 @@ Running from command line is good and fine and some enjoy simply working in a pl
 
 We have a series of customizations that prepare run configurations, Git integration, and so on for the project, specifically for IntelliJ. Eclipse has fewer of these but is still entirely usable, as is NetBeans, but you'll need to figure out some details there yourself.
 
-To prepare project files for IntelliJ simply run `gradlew idea` which as any `gradlew` also does the initial dependency fetch so you can go straight from source download to `gradlew idea` you don't need a separate plain `gradlew` step.
-
-Open the resulting `Terasology.ipr` as an existing project in IntelliJ - do *not* create a new project or attempt to import the project via Gradle. It is possible to get that working but it may miss customizations and cause confusion.
-
-The opened project should leave you with a series of run configurations to execute the game (and server) in various formats. It'll hook up our license header as a template, configure code analytics, and so on.
-
 Git will be enabled as source control, however going deeper into the details of using Git is outside the scope of this wiki. Please [see the excellent resources on GitHub for more](https://help.github.com/articles/good-resources-for-learning-git-and-github) like their [bootcamp](https://help.github.com/categories/bootcamp) series.
 
 

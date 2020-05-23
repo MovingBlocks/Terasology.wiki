@@ -15,7 +15,6 @@ Note: On Linux and Mac OS you may have to first mark the "gradlew" file as execu
 
 To speed up gradle on linux add org.gradle.daemon=true to ~/.gradle/gradle.properties
 
-For more details on our use of Gradle see [Fancy Gradle](Fancy-Git#wiki-fancy-gradle)
 
 Engine
 ---------
@@ -32,18 +31,17 @@ It also comes with several utility tasks, such as project file generation for [I
 
 You can also use [Eclipse](http://www.eclipse.org/), [NetBeans](https://netbeans.org/), or anything else you like, but you might have to figure out some of the setup details yourself - and if you do please post them in the [forum](http://forum.movingblocks.net/forums/developer-portal.5/) so we can improve the instructions to set up with alternative IDEs :-)
 
-`gradlew idea`
+IntelliJ (versions 2020.1 and newer) will load the configuration from gradle after you "Import Gradle Project." The portions of the project configuration not detected from gradle are stored in the `/.idea` directory.
 
-This creates the IntelliJ files you can then use to open the project. Always open using the .ipr file - we do not recommend opening using the directory or the Gradle file, that may require some extra setup and will miss on our customizations. You never need to create a new project from scratch or import anything. With this task you get:
+The configuration includes:
 
 * Several run configurations including "TerasologyPC" will be created and immediately be available for execution. These run configurations includes memory settings and the "-homedir" parameter that makes game data files save in the install directory rather than the data directory (easier for development)
-* Git will be mapped as the VCS of choice - as you add additional source modules they'll have their own "Git Root" and be set up likewise
 * [[Checkstyle]] integration with IntelliJ will be enabled. This allows you to catch style violations that clash with the project conventions. Please check these before committing :D
 * You'll be able to automatically insert the [[Project Header]] (copyright etc) in new files (TODO: More details)
-* Some compiler settings will be tweaked, such as "Make Automatically"
 * [[Annotations]], which are used extensively in the project, will get some special consideration when IntelliJ looks at whether code is used or not
 
 The biggest architectural piece of the engine is our [[Entity System|Entity System Architecture]] which powers just about everything, much more than just creatures (typically considered "movable entities" or "mobs")
+
 
 Facades
 ---------
