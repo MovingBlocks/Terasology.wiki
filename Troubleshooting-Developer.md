@@ -25,6 +25,20 @@
 * If having issues with SSL when using `gradlew`, run `update-ca-certificates -f` as root (or using `sudo`).
 * If xrandr is being used to set a custom resolution, the game could possibly crash on launch due to lwjgl's xrandr configuration parsing. To fix, make sure the configuration mode name follows the format `"3000x2000"` instead of `"3000x2000_60.00"` or `"3000by2000"`.
 
+### ld.so dl-lookup failures
+
+> Inconsistency detected by ld.so: dl-lookup.c: 111: check_match: Assertion version->filename == NULL || ! _dl_name_match_p (version->filename, map)' failed!
+
+The process quits with this error message when attempting to load the lwjgl library under _some_ OpenJDK distributions. Please consult the distributor of your JDK about this error. It may be useful to them to refer to previous bug reports on the topic:
+
+* [Ubuntu #1764701](https://bugs.launchpad.net/ubuntu/+source/gcc-7/+bug/1764701)
+* [Ubuntu #1838740](https://bugs.launchpad.net/ubuntu/+source/openjdk-lts/+bug/1838740)
+* ✍ (if you find a well-written bug report about this for your jdk, do add it here!)
+
+If one of those links is to the JDK you're using, you can let them know by clicking the bug tracker's "this affects me too" link.
+
+In the meantime, use a different JDK. We've found [AdoptOpenJDK](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot) to work well and it can be easily installed from [IntelliJ IDEA's Download JDK](https://www.jetbrains.com/help/idea/sdk.html#manage_sdks) menu. (Hotspot, version 11.)
+
 ### Arch/Gentoo random problems
 
 Both Arch and Gentoo do not include java jfx (needed for the launcher) by default when installing java.
