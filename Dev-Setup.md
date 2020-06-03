@@ -7,6 +7,7 @@ To get started with coding for Terasology just have a Java 11 SDK handy, and ide
 * Grab or create some modules - the bare engine no longer comes with any!
   * `groovyw module init` will get you a minimal gameplay sample (may be the same as `groovyw module get CoreSampleGameplay)
   * `groovyw module init iota` or `omega` will get you particular lines of modules - omega is also referred to as a "mega workspace" as it contains all modules in the formal lineup we ship with the game
+    * Iota, Omega, and other "distros" are defined at https://github.com/Terasology/Index/tree/master/distros - you can review that setup and submit issues there if you find any related problems
   * `groovyw module recurse JoshariasSurvival` will fetch all the modules used by JS in source form, ready to code on!
   * `groovyw module create MyNewCoolModule` will create an empty new module for you locally to start on 
 * Load your workspace directory into IntelliJ as a Gradle project; choose "Import Gradle Project" if prompted.
