@@ -4,14 +4,18 @@ To get started with coding for Terasology just have a Java 11 SDK handy, and ide
 ## Quick start
 
 * Fork https://github.com/MovingBlocks/Terasology and clone your fork to a local workspace
-* If you want to work on any modules fetch them using `groovyw module get ModuleName` or type `groovyw module create ModuleName` to create a new one
-  * For instance you can run `groovyw module get Portals Spawning Oreons` to get all three in one go
-* Load the resulting project into IntelliJ; choose "Import Gradle Project" if prompted.
+* Grab or create some modules - the bare engine no longer comes with any!
+  * `groovyw module init` will get you a minimal gameplay sample (may be the same as `groovyw module get CoreSampleGameplay)
+  * `groovyw module init iota` or `omega` will get you particular lines of modules - omega is also referred to as a "mega workspace" as it contains all modules in the formal lineup we ship with the game
+  * `groovyw module recurse JoshariasSurvival` will fetch all the modules used by JS in source form, ready to code on!
+  * `groovyw module create MyNewCoolModule` will create an empty new module for you locally to start on 
+* Load your workspace directory into IntelliJ as a Gradle project; choose "Import Gradle Project" if prompted.
+  * Alternatively other IDEs should work as well, maybe with a bit more assembly required, or even working directly with Gradle. Try `gradlew jar game` in that case!
 * Code code code, test locally.
 * Push to your fork for engine changes, create module forks or ask for write permissions and push module changes there
 * Make PRs, get them merged, revel in open source geek Nirvana!
   * To find some issues to work on, check out the [Bite-size](https://github.com/MovingBlocks/Terasology/labels/Good%20First%20Issue) (a few hours of work, fairly easy to do) and [Mentor-size](https://github.com/MovingBlocks/Terasology/labels/Mentor-size) (doable in a week or two with advice and assistance from a casual mentor) issue lists.
-* Come [introduce yourself in the forum](http://forum.terasology.org/forum/contributor-introductions.7) and let us know what you'd like to do!
+* Come [introduce yourself in the forum](http://forum.terasology.org/forum/contributor-introductions.7) or on [Discord](https://discord.gg/terasology) and let us know what you'd like to do!
 
 
 ## Going deeper
