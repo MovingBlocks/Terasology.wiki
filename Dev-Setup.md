@@ -10,7 +10,7 @@ To get started with coding for Terasology just have a Java 11 SDK handy, and ide
   * `groovyw module recurse JoshariasSurvival` will fetch all the modules used by JS in source form, ready to code on!
   * `groovyw module create MyNewCoolModule` will create an empty new module for you locally to start on 
 * Load your workspace directory into IntelliJ as a Gradle project; choose "Import Gradle Project" if prompted.
-  * Alternatively other IDEs should work as well, maybe with a bit more assembly required, or even working directly with Gradle. Try `gradlew jar game` in that case!
+  * Alternatively other IDEs should work as well, maybe with a bit more assembly required, or even working direct with Gradle. Try `gradlew jar game` in that case!
 * Code code code, test locally.
 * Push to your fork for engine changes, create module forks or ask for write permissions and push module changes there
 * Make PRs, get them merged, revel in open source geek Nirvana!
