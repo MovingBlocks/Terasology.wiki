@@ -4,7 +4,7 @@ Adding new languages to the game or helping out with translating single strings 
 
 There are currently two ways of translating the game:
 
-1. (**Recommended**) Using our [Weblate](http://weblate.org) web interface at [translate.terasology.org](http://translate.terasology.org/).
+1. ~(**Recommended**) Using our [Weblate](http://weblate.org) web interface at [translate.terasology.org](http://translate.terasology.org/).~ - broken
 2. Manually creating or editing text bundle files.
 
 The former is the better option, as it allows us to easily review new translations or suggested changes. 
