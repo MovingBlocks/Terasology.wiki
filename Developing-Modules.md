@@ -58,6 +58,20 @@ To create a new module make sure that -
 Then let IntelliJ finish and prompt you to restart to update the project structure.
  
 You'll notice the new module directory has been created with some placeholder files. Adjust [[module.txt|Module.txt]] accordingly to describe your module.
+
+One adjustment that is _mostly_ necessary, especially if you're not sure about it is adding CoreRendering as a dependency, which can be done in the [[module.txt|Module.txt]] like this-
+
+```json
+{
+    "id" : "MySample",
+    "version" : "0.1.0-SNAPSHOT",
+    "author" : "",
+    "displayName" : "MySample",
+    "description" : "",
+    "dependencies" : [ { "id": "CoreRendering", "minVersion": "1.0.0" } ],
+    "serverSideOnly" : false
+}
+```
  
 Connecting your new module to a home on GitHub can be done in one of two ways, either of which needs you to create a new remote reference in the local Git repo.
 
