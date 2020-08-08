@@ -9,8 +9,8 @@
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
 ### Maintainer Guides
-  - [[Release Management: Engine]]
-  - [[Release Management: Modules]]
+  - [[Release: Engine]]
+  - [[Release: Modules]]
 
 ### Development & Modding
 
