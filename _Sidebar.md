@@ -31,14 +31,14 @@
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 #### Tutorial Modules
-  - [Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
-  - [Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
-  - [Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
-  - [Events](https://github.com/Terasology/TutorialEventsInteractions/wiki)
-  - [I18N](https://github.com/Terasology/TutorialI18n/wiki)
-  - [Multiplayer](https://github.com/Terasology/TutorialMultiplayerExtras/wiki)
-  - [NUI](https://github.com/Terasology/TutorialNui/wiki)
-  - [World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
+  - [🔗 Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
+  - [🔗 Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
+  - [🔗 Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
+  - [🔗 Events](https://github.com/Terasology/TutorialEventsInteractions/wiki)
+  - [🔗 I18N](https://github.com/Terasology/TutorialI18n/wiki)
+  - [🔗 Multiplayer](https://github.com/Terasology/TutorialMultiplayerExtras/wiki)
+  - [🔗 NUI](https://github.com/Terasology/TutorialNui/wiki)
+  - [🔗 World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
 
 #### Guides
   - Art
