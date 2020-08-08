@@ -1,18 +1,18 @@
 - **[[Home]]**
 - [[Troubleshooting]]
 
-### Player Guides
+### 🕹️ Player Guides
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Setup a headless server]]
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
-### Maintainer Guides
+### 🤖 Maintainer Guides
   - [[Release: Engine]]
   - [[Release: Modules]]
 
-### Development & Modding
+### 🤓 Development & Modding
 
 #### Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
