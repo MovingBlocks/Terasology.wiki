@@ -68,6 +68,10 @@ Releasing a module involves a couple of manual steps to merge changes into the _
 
     > `chore: prepare snapshot builds for {{version}}`
 
+## Publish an Artifact Manually
+
+> 🚧 TODO: describe manual steps to build and publish an artifact manually, i.e., what steps does Jenkins do?
+
 <!-- References -->
 
 [artifactory]: http://artifactory.terasology.org
