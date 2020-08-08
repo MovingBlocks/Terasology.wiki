@@ -70,6 +70,8 @@ Releasing a module involves a couple of manual steps to merge changes into the _
 
 ## Publish an Artifact Manually
 
+The builds steps for modules are defined in the [Jenkinsfile](https://github.com/MovingBlocks/ModuleJteConfig/blob/master/Jenkinsfile) of the [ModuleJteConfig repository](https://github.com/MovingBlocks/ModuleJteConfig).
+
 > 🚧 TODO: describe manual steps to build and publish an artifact manually, i.e., what steps does Jenkins do?
 
 <!-- References -->
