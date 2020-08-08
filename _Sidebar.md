@@ -8,7 +8,14 @@
   - [[Setup a headless server]]
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
-### Developer/Modder Intro
+### Development & Modding
+
+#### Contributor Information
+  - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
+  - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
+  - [[Common Style Points | Common-Style-Points]]
+
+#### Intro
   - [[Quick Start|Dev-Setup]]
   - [[Prepare Workspace (Full)|Preparing-an-Engine-Workspace]]
   - [[Prepare Workspace (Light)|Setting-up-a-Light-Environment]]
@@ -19,12 +26,17 @@
   - [[Using IRC|Using-Irc]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
-## Contributor Information
-  - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
-  - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
-  - [[Common Style Points | Common-Style-Points]]
+#### Tutorial Modules
+  - [Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
+  - [Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
+  - [Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
+  - [Events](https://github.com/Terasology/TutorialEventsInteractions/wiki)
+  - [I18N](https://github.com/Terasology/TutorialI18n/wiki)
+  - [Multiplayer](https://github.com/Terasology/TutorialMultiplayerExtras/wiki)
+  - [NUI](https://github.com/Terasology/TutorialNui/wiki)
+  - [World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
 
-### Developer/Modder Guides
+#### Guides
   - Art
     - [Creation of animated models with Blender](https://github.com/MovingBlocks/TeraMisc/blob/master/blender_addons/io_md5_exporter/tutorial/Tutorial.md)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
@@ -68,13 +80,7 @@
     - [[Record and Replay Code Details]]
    
 
-### Tutorial Modules
-  - [Asset System](https://github.com/Terasology/TutorialAssetSystem)
-  - [World Generation](https://github.com/Terasology/TutorialWorldGeneration)
-  - [NUI](https://github.com/Terasology/TutorialNui)
-  - [I18N](https://github.com/Terasology/TutorialI18n)
-
-### Other
+### Programs
 
   - [Google Summer of Code](GSOC)
      - [[GSOC Mentoring]]
