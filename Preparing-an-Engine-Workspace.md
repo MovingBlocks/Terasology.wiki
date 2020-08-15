@@ -17,8 +17,8 @@ Okay, you might want a little more than that. The only mandatory requirement is 
 * [OpenJDK](http://openjdk.java.net) - find out how to get the right version for your OS here
   * *Note:* Using OpenJDK has a slightly higher risk for encountering [[common issues|Troubleshooting]] - for instance the [Launcher](https://github.com/MovingBlocks/TerasologyLauncher) requires JavaFX which isn't always bundled with OpenJDK.
 
-Beyond that you might want an IDE and some IDE plugins, see below. Maybe even a tool like [YourKit](https://www.yourkit.com) to help profile game performance. But everything else really is optional!
- 
+Beyond that you might want an IDE and some IDE plugins, see below. Maybe even a tool like [YourKit](https://www.yourkit.com) to help profile game performance. But everything else really is optional! This includes [Git](https://git-scm.com/downloads) - but really any serious attempt to code should include that as well, but you _could_ validate that the game runs OK from source on your system by just grabbing the Git repo as a zip file first.
+
 Most our automation and project setup happens through [Gradle](http://gradle.org) which the `gradlew` script downloads a version of if needed. The initial `gradlew` execution will download all project dependencies (Maven style - downloading half the internet). Just give it a while. Read more on [[Codebase Structure]] if interested. 
 
 
