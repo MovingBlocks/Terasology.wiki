@@ -5,6 +5,17 @@
   * After setting this up or if you name your JDK something other than the default "11" you may have to set that to the Project SDK, again on the Project Structure page.
 * Any time you change the overall project structure by adding/deleting modules or pull updates from elsewhere that contain library changes, IntelliJ will have to re-sync with gradle to learn about the new configuration. If it doesn't do so automatically, use the 🔄 _Load Gradle Changes_ action in the Gradle tool window.
 
+### Resetting a buggy IntelliJ Config
+
+Sometimes your workspace seems to be messed up, e.g. you're facing missing run configurations, buggy code navigation, or similar issues.
+In these cases, you can try to reset your IntelliJ config in order to get a clean state. You can do so by following these steps:
+1. Close your project inside IntelliJ and then close IntelliJ itself
+1. Run `gradlew cleanIdea` to wipe any existing IntelliJ config in your workspace
+1. Open IntelliJ (should be at its non-project screen with short-cuts to create or open a project)
+1. Click on "Open project" and select the build.gradle at the root of your Terasology workspace (make sure you open it as a project / allow it to import via Gradle)
+1. When it opens it will take some time to index all the files and import everything properly
+
+
 
 ## Java
 
