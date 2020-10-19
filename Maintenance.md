@@ -1,5 +1,3 @@
-# Maintenance Task Instructions
-
 ## How to archive a module?
 
 You moved the contents of a module into other modules and now the old one is empty?
