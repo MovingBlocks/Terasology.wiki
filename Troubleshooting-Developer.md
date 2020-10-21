@@ -5,6 +5,13 @@
   * After setting this up or if you name your JDK something other than the default "11" you may have to set that to the Project SDK, again on the Project Structure page.
 * Any time you change the overall project structure by adding/deleting modules or pull updates from elsewhere that contain library changes, IntelliJ will have to re-sync with gradle to learn about the new configuration. If it doesn't do so automatically, use the 🔄 _Load Gradle Changes_ action in the Gradle tool window.
 
+### Stale Build State
+
+Sometimes IntelliJ will end up in a stale build state. One of the symptoms you'll see if that is the case are problems with `/splash/splash_1.png` on trying to start / debug Terasology.
+
+In order to resolve this stale build state, go to the IntelliJ menu bar, click on "Build" and then on "Rebuild project".
+Wait until the project was rebuilt and then try to start / debug Terasology again.
+
 ### Resetting a buggy IntelliJ Config
 
 Sometimes your workspace seems to be messed up, e.g. you're facing missing run configurations, buggy code navigation, or similar issues.
@@ -14,6 +21,9 @@ In these cases, you can try to reset your IntelliJ config in order to get a clea
 1. Open IntelliJ (should be at its non-project screen with short-cuts to create or open a project)
 1. Click on "Open project" and select the build.gradle at the root of your Terasology workspace (make sure you open it as a project / allow it to import via Gradle)
 1. When it opens it will take some time to index all the files and import everything properly
+
+
+## Terasology
 
 
 
