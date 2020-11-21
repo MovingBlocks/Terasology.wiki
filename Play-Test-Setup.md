@@ -53,8 +53,8 @@ That is usually enough. The executables change exceedingly rarely, as do the nat
 If a desired build isn't handy and we need to trigger a new one this is the approach in the old/legacy Jenkins
 
 * Log in at http://jenkins.terasology.org - uses GitHub OAuth
-* Run the build for http://jenkins.terasology.org/job/Terasology/ to get a new engine build (doesn't auto-trigger anymore)
-* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip
+* Run the build for http://jenkins.terasology.org/job/Terasology/ to get a new engine build (doesn't auto-trigger anymore) - always builds the engine's `develop` branch
+* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip - this grabs the very latest module jars from our Artifactory
 * After about 20-25 minutes total you should have a shiny new Omega zip with a [permalink to latest here](http://jenkins.terasology.org/job/DistroOmega/lastSuccessfulBuild/artifact/distros/omega/build/distributions/TerasologyOmega.zip)
 
 Note: There is a small risk the Omega zip job will fail, as that Jenkins server is frail and malware-ridden (a stubborn crypto-miner refuses to leave, and is held in check by a high CPU utilization watcher than kills anything not Java - but there's a tiny phase to the omega zip that's a checksum cli step that may get caught by it). If that happens just run the Omega job itself again.
@@ -68,6 +68,7 @@ Occasionally we might need to do unusual things for builds
   * Module jars should be attached to their builds under http://jenkins.terasology.io/teraorg/job/Terasology/job/Modules
     * If you only see weird artifacts attached then simply rebuild the target branch/PR for the module to get new artifacts (changed 2020-11-20)
 * If wanting a formal release build rather than a dev build use the same process as normal but start with [TerasologyStable](http://jenkins.terasology.org/job/TerasologyStable/) and get the Omega zip from [DistroOmegaRelease](http://jenkins.terasology.org/job/DistroOmegaRelease/)
+  * This gets you the `master` branch for the engine, but the exact same modules (always very latest, no release management involved yet)
 
 ## Adjust configuration
 
