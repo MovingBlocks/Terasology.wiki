@@ -7,6 +7,7 @@ The involved phases will usually go like so:
 * Create the server
 * Expose the server (update DNS)
 * Upload the desired build
+  * Getting a desired build
 * Adjust configuration
 * Start server
 
@@ -46,6 +47,17 @@ Use a tool like WinSCP or any other SSH / file transfer tool of your choice
 * Copy the `libs` and `modules` from your local build to the server
 
 That is usually enough. The executables change exceedingly rarely, as do the natives - but they do change every once in a while! That's often when it is a good idea to make a whole new snapshot so you again only need to worry about `libs` and `modules` to get back up to date.
+
+### Getting a desired build
+
+If a desired build isn't handy and we need to trigger a new one this is the approach in the old/legacy Jenkins
+
+* Log in at http://jenkins.terasology.org - uses GitHub OAuth
+* Run the build for http://jenkins.terasology.org/job/Terasology/ to get a new engine build (doesn't auto-trigger anymore)
+* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip
+* After about 20-25 minutes total you should have a shiny new Omega zip with a [permalink to latest here](http://jenkins.terasology.org/job/DistroOmega/lastSuccessfulBuild/artifact/distros/omega/build/distributions/TerasologyOmega.zip)
+
+Note: There is a small risk the Omega zip job will fail, as that Jenkins server is frail and malware-ridden (a stubborn crypto-miner refuses to leave, and is held in check by a high CPU utilization watcher than kills anything not Java - but there's a tiny phase to the omega zip that's a checksum cli step that may get caught by it). If that happens just run the Omega job itself again.
 
 ## Adjust configuration
 
