@@ -59,6 +59,16 @@ If a desired build isn't handy and we need to trigger a new one this is the appr
 
 Note: There is a small risk the Omega zip job will fail, as that Jenkins server is frail and malware-ridden (a stubborn crypto-miner refuses to leave, and is held in check by a high CPU utilization watcher than kills anything not Java - but there's a tiny phase to the omega zip that's a checksum cli step that may get caught by it). If that happens just run the Omega job itself again.
 
+### Unusual builds
+
+Occasionally we might need to do unusual things for builds
+
+* If the server crashes with an error sounding like natives are out of date simply replace `natives/` on the server with the same from a local Omega zip
+* If you need to test a PR use the attached zip on a PR build from http://jenkins.terasology.io/teraorg/job/Terasology/job/engine/view/change-requests/ to update solely `libs/` on the server. Either leave the modules in place (if testing engine) or replace individual module jars in `modules/`
+  * Module jars should be attached to their builds under http://jenkins.terasology.io/teraorg/job/Terasology/job/Modules
+    * If you only see weird artifacts attached then simply rebuild the target branch/PR for the module to get new artifacts (changed 2020-11-20)
+* If wanting a formal release build rather than a dev build use the same process as normal but start with [TerasologyStable](http://jenkins.terasology.org/job/TerasologyStable/) and get the Omega zip from [DistroOmegaRelease](http://jenkins.terasology.org/job/DistroOmegaRelease/)
+
 ## Adjust configuration
 
 With a remote session open the `override.cfg` file at `/opt/terasology` and adjust the list of active modules and the target world. Easy enough. Typical modules to _usually_ enable
