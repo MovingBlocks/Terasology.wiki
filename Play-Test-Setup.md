@@ -19,7 +19,7 @@ At present we use DigitalOcean to host virtual machines, called droplets. There 
 
 With access acquired to our DO account (ask any logistically minded contributor that looks like they might know what they're doing):
 
-* Log in to DO and make sure you're on the "Terasology" project
+* Log in to [DO](https://cloud.digitalocean.com/projects/ef80fed5-434c-450c-848e-f76a6a38667a/resources?i=dae9f4) and make sure you're on the "Terasology" project
 * Go to "Create Droplets"
 * Go to the "Snapshots" tab
 * Pick the `testserver.terasology.net...` entry 
@@ -54,7 +54,7 @@ If a desired build isn't handy and we need to trigger a new one this is the appr
 
 * Log in at http://jenkins.terasology.org - uses GitHub OAuth
 * Run the build for http://jenkins.terasology.org/job/Terasology/ to get a new engine build (doesn't auto-trigger anymore) - always builds the engine's `develop` branch
-* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip - this grabs the very latest module jars from our Artifactory
+* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip - this grabs the very latest module jars from our [Artifactory](http://artifactory.terasology.org/artifactory/webapp/#/artifacts/browse/tree/General/terasology-snapshot-local/org/terasology/modules)
 * After about 20-25 minutes total you should have a shiny new Omega zip with a [permalink to latest here](http://jenkins.terasology.org/job/DistroOmega/lastSuccessfulBuild/artifact/distros/omega/build/distributions/TerasologyOmega.zip)
 
 Note: There is a small risk the Omega zip job will fail, as that Jenkins server is frail and malware-ridden (a stubborn crypto-miner refuses to leave, and is held in check by a high CPU utilization watcher than kills anything not Java - but there's a tiny phase to the omega zip that's a checksum cli step that may get caught by it). If that happens just run the Omega job itself again.
