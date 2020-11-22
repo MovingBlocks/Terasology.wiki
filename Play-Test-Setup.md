@@ -65,10 +65,10 @@ Occasionally we might need to do unusual things for builds
 
 * If the server crashes with an error sounding like natives are out of date simply replace `natives/` on the server with the same from a local Omega zip
 * If you need to test a PR use the attached zip on a PR build from http://jenkins.terasology.io/teraorg/job/Terasology/job/engine/view/change-requests/ to update solely `libs/` on the server. Either leave the modules in place (if testing engine) or replace individual module jars in `modules/`
-  * Module jars should be attached to their builds under http://jenkins.terasology.io/teraorg/job/Terasology/job/Modules
-    * If you only see weird artifacts attached then simply rebuild the target branch/PR for the module to get new artifacts (changed 2020-11-20)
+  * Module jars should be attached to their builds under http://jenkins.terasology.io/teraorg/job/Terasology/job/Modules and their `develop` branches are also [published to Artifactory](http://artifactory.terasology.org/artifactory/webapp/#/artifacts/browse/tree/General/terasology-snapshot-local/org/terasology/modules) during those builds
+    * If you only see weird artifacts attached in Jenkins then simply rebuild the target branch/PR for the module to get new artifacts (changed 2020-11-20) - Artifactory should always have latest and historical module jars, but generally only for `develop` branches
 * If wanting a formal release build rather than a dev build use the same process as normal but start with [TerasologyStable](http://jenkins.terasology.org/job/TerasologyStable/) and get the Omega zip from [DistroOmegaRelease](http://jenkins.terasology.org/job/DistroOmegaRelease/)
-  * This gets you the `master` branch for the engine, but the exact same modules (always very latest, no release management involved yet)
+  * This gets you the `master` branch for the engine, but the exact same modules (always very latest from Artifactory, no release management involved yet)
 
 ## Adjust configuration
 
