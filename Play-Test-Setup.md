@@ -42,7 +42,7 @@ Consider testing locally with `ipconfig -flushdns` or comparable if needed, then
 Use a tool like WinSCP or any other SSH / file transfer tool of your choice
 
 * Make sure you have the desired build available locally and extracted
-* Open an `ssh` session on the server and go to `/opt/terasology` if not already there
+* Open an `ssh` session for user "root" on the server and go to `/opt/terasology` if not already there
 * `rm -rf server libs modules` to reset current state
 * Copy the `libs` and `modules` from your local build to the server
 
