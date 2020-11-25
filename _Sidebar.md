@@ -9,7 +9,6 @@
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
 ### 🤖 Maintainer Guides
-  - [[Release: Engine]]
   - [[Release: Modules]]
   - [[Maintenance]]
   - [[Play Test Setup]]
@@ -29,7 +28,7 @@
   - [[Modding API]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
-  - [[Using IRC|Using-Irc]]
+  - [[Using Chat|Using-Chat]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 #### Tutorial Modules
