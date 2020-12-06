@@ -30,21 +30,29 @@ Releasing a module involves a couple of manual steps to merge changes into the _
     ```
     https://github.com/Terasology/{{module}}/compare/master...develop
     ```
+
+    _Make sure that your local state of `develop` is up to date:_
+
+    ```sh
+    git checkout develop
+    git pull
+    ```
+
     _If the version needs to be changed, just update it in `module.txt` and commit the change with the following message:_
 
-    > `release: version {{version}}`
+    > `chore: prepare release {{version}}`
 
 1. **Merge `develop` into `master`** • This triggers the actual release!
 
-    _The merge SHOULD happen with a **merge commit** to be able to identify when we merged to master, i.e., which commit is a release commit. To avoid [non-linear history][linear-git-history] we rebase `develop` on `master` before merging (this should be a no-op if `develop` is simply ahead of `master`). The final commit is done with `--no-ff` to prevent fast-forward merges and create a merge commit:_
+    _The merge SHOULD happen with a **merge commit** to be able to identify when we merged to master, i.e., which commit is a release commit. 
+    The final commit is done with `--no-ff` to prevent fast-forward merges and create a merge commit.
+    Use the following commit message for this commit:_
+    > `release: version {{version}}`
+    
     
     ```sh
     git checkout master
     git pull
-    git checkout develop
-    git pull
-    git rebase master
-    git checkout master
     git merge --no-ff develop
     git push origin master
     ```
@@ -53,8 +61,9 @@ Releasing a module involves a couple of manual steps to merge changes into the _
 
     ```sh
     git tag -a v1.2.3 -m "Release version 1.2.3"
-    git push --tags
+    git push origin v1.2.3
     ```
+
 1. **Prepare for next release** • Reset `develop` and bump version
 
     > 🚧 Is resetting `develop` really necessary ❓
