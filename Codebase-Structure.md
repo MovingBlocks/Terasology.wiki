@@ -106,6 +106,11 @@ For more on modules see:
 * [[Modding Guide]]
 * [[Gestalt Modules|https://github.com/MovingBlocks/gestalt/wiki/Modules]] - In-depth discussion of Modules (non-Terasology-specific)
 
+Libraries
+---------
+
+`libs/` is a directory you can use for including [[developing libraries|Using Locally Developed Libraries]].
+
 Other File Types
 ---------
 
