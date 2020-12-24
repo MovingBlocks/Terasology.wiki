@@ -1,4 +1,4 @@
-Terasology has close relationships with some of its dependencies, such as [TeraNUI](https://github.com/MovingBlocks/TeraNUI) for the user interface and [Gestalt](https://github.com/MovingBlocks/gestalt) for its module system.
+Terasology has close relationships with some of its dependencies, such as [TeraNUI](https://github.com/MovingBlocks/TeraNUI) for the user interface and [gestalt](https://github.com/MovingBlocks/gestalt) for its module system.
 
 When you're developing a feature in one of those libraries and you want to see how Terasology runs with it, that's when to make use of Gradle's [composite builds](https://docs.gradle.org/current/userguide/composite_builds.html#composite_builds) feature.
 
