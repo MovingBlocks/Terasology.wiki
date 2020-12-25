@@ -76,6 +76,7 @@
     - [[Developing Commands|Developing-Commands]]
     - [[Modding API]]
     - [[IO API for Modules]]
+    - [[Using Locally Developed Libraries]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
     - [[Weblate Setup]]
