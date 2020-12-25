@@ -30,7 +30,7 @@ You can read through the intro topics for more details on exactly how to set up 
 * [[Dealing with Forks]] - gives you a quick overview of how to interact with multiple repositories on GitHub and submitting Pull Requests (PRs)
 * [[Module Dependencies]] - explains how you can have module `X` depend on module `Y` even at a specific version level
 
-Also check out the general [contributing guidelines](https://github.com/MovingBlocks/Terasology/blob/develop/.github/CONTRIBUTING.md)
+Also check out the general [contributing guidelines](https://github.com/MovingBlocks/Terasology/blob/develop/.github/CONTRIBUTING.md).
 
 
 ## A bit more Gradle
