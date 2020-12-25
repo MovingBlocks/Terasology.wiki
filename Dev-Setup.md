@@ -39,3 +39,4 @@ Also check out the general [contributing guidelines](https://github.com/MovingBl
 * Run the game from command line: `gradlew game`
 * Start a headless server: `gradlew server` (stores data in `/terasology-server` by default)
 * For even more: `gradlew tasks` and `groovyw usage`
+* [[Using Locally Developed Libraries]]
