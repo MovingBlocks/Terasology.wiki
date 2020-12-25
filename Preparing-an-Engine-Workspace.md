@@ -49,3 +49,4 @@ Git will be enabled as source control, however going deeper into the details of 
 * [[Developing Modules]] - if the engine is the heart of Terasology modules make up everything else. Learn about them here.
 * [[Module Dependencies]] - modules have a dependency system much like Gradle / Maven. Read about that here. 
 * [[Dealing with Forks]] - understand how to fork code repositories on GitHub and interact with several at once.
+* [[Using Locally Developed Libraries]] - to run Terasology against your local fork of a dependency such as TeraNUI.
