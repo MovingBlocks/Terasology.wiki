@@ -1,18 +1,16 @@
-# Supported Development Workflows
-
-## About
+# About
 
 This document is aimed at those who are testing the development environment itself, i.e. to make sure that a change to the build configuration hasn't broken another contributor's workflow.
 
-### Help Wanted: 🧩
+## Help Wanted: 🧩
 
 A 🧩 symbol in this document indicates an incomplete section. This is a wiki, please help here you can!
 
 If you have questions about what's needed or you want to someone to look over what you've written before you commit it, ask us in the `#logistics` channel of [[Discord|Home#communication]].
 
-## Engine, Subsystems, Facade
+# Engine, Subsystems, Facade
 
-### Gradle `game`
+## Gradle `game`
 
 `gradlew game` builds the PC facade, the engine, and its subsystems.
 
@@ -22,7 +20,7 @@ It does not spend time rebuilding things that have not changed.
 It starts a new process running the PC facade.
 All dependencies are provided on the classpath.
 
-### Run _TerasologyPC_
+## Run _TerasologyPC_
 
 In IntelliJ IDEA, running the `TerasologyPC` configuration serves the same purpose as `gradlew game` does.
 
@@ -32,29 +30,29 @@ Some implementation details may differ, such as:
 
 If IntelliJ is building after a previous gradle build, IntelliJ **MAY** decide to build some things itself rather than relying on gradle's previous build result, but it **SHOULD NOT** spend time re-building things it already built if they have not changed. (Unless you explicitly _Rebuild Project_.)
 
-### Distribution
+## Distribution
 
 🧩 notes about this in [#4347](https://github.com/MovingBlocks/Terasology/pull/4347).
 
 
-### Debugging
+## Debugging
 
-#### Breakpoints
-
-🧩
-
-#### Method Reloading
+### Breakpoints
 
 🧩
 
-### reflections.cache
+### Method Reloading
+
+🧩
+
+## reflections.cache
 
 🧩 Is currently [not built for local classes at all](https://github.com/MovingBlocks/Terasology/pull/4157#issuecomment-708589181), only for jars? That MAY be changed, but we might end up with an alternate implementation that uses something else before that happens.
 
 
-## Modules
+# Modules
 
-### Gradle `game`
+## Gradle `game`
 
 In addition to the subprojects mentioned in the **Engine** section above, `gradlew game` _also_ builds all module subprojects present in the `/modules/` directory.
 
@@ -66,12 +64,12 @@ All locally-built modules and the modules they depend on must appear in the Adva
 
 If a module is present as a local subproject, that **MUST** be the version of the module used by the game. (i.e. it must not load those classes from a jar on the classpath it got from another repository.)
 
-### Run _TerasologyPC_
+## Run _TerasologyPC_
 
 (same)
 
 
-### Asset Reloading
+## Asset Reloading
 
 🧩 TO DOCUMENT: there's some asset-reloading stuff that's supposed to happen _without_ using any IntelliJ debugger features and _without_ needing to (re)build a jar file.
 
@@ -79,12 +77,12 @@ Does it apply equally to all types of assets? e.g. prefabs, meshes, textures, tr
 
 See [note about asset location during editing](https://github.com/MovingBlocks/Terasology/pull/4157#issuecomment-735016251).
 
-### Versions
+## Versions
 
 The version number of a module is defined by the `version` field in its `module.txt`. Its version number **MUST** appear identically in `gradlew 🧩` and in-game in the Advanced Game Setup screen.
 
 
-## Other Dependencies
+# Other Dependencies
 
 Running Terasology while developing one of its dependencies outside of the `MovingBlocks/Terasology` project, such as TeraNUI.
 
