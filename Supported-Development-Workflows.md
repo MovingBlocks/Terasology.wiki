@@ -81,6 +81,10 @@ See [note about asset location during editing](https://github.com/MovingBlocks/T
 
 The version number of a module is defined by the `version` field in its `module.txt`. Its version number **MUST** appear identically in `gradlew 🧩` and in-game in the Advanced Game Setup screen.
 
+## Module Downloader
+
+🧩 something at runtime sometimes puts `.jar` files in `$homeDir/modules/`? and if they overlap with something provided by gradle dependencies, then it should explode, or use one, or the other?
+
 
 # Other Dependencies
 
