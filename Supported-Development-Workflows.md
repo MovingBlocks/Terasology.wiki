@@ -58,7 +58,7 @@ In addition to the subprojects mentioned in the **Engine** section above, `gradl
 
 When launching the game process, the result of all module subprojects _and their runtime dependencies_ are provided on the classpath.
 
-**⚠ Warning:** modules-on-classpath is under contention, see [https://github.com/MovingBlocks/Terasology/issues/4375](#4375).
+**⚠ Warning:** modules-on-classpath is under contention, see [#4375](https://github.com/MovingBlocks/Terasology/issues/4375).
 
 All locally-built modules and the modules they depend on must appear in the Advanced Game Setup screen.
 
