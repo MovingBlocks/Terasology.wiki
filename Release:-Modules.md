@@ -4,6 +4,12 @@ This is a guide for maintainers to explain how the [CI/CD pipeline](http://jenki
 
 Modules in the [Terasology :octocat: ](https://github.com/Tearsology) organization follow a **two-branch setup** with `master` and `develop`. Commits to these branches are automatically built and published to our [Artifactory], either as a release or as snapshots.
 
+**Note:** Between the engine, modules, and certain other repos this setup may be in flux.
+
+* The engine repo (this one) tends to use the two branch setup as noted
+* Modules have generally started using a single branch approach leaving release vs snapshot up to a version file, not a branch name
+* Specific release branches (like `releases/v#.x` may be present to support several release streams / fixes for old releases
+
 ### Branches
 
 - **`master`** • the _release_ branch 
@@ -76,6 +82,15 @@ Releasing a module involves a couple of manual steps to merge changes into the _
     _Finally, we have to increase the version number on `develop` to be able to get pre-release `-SNAPSHOT` builds for any progress on the development branch. Therefore, the version number MUST be a higher SemVer than the version just released on `master`. This will typically be a **minor** version bump. To do this, just update the version in `module.txt` and commit the change with the following message:_
 
     > `chore: prepare snapshot builds for {{version}}`
+
+### Special note for the engine
+
+While the engine follows a very similar approach there are a few additional things to note:
+
+* There may be more than one place to update the version (search for the current version number to find them - for instance one in `engine`, one in `engine-tests`)
+* There is a new and probably temporary inclusion of a maturity level for the overall project in `templates/version.txt` - it used to just list "alpha" for a label, but as of January 2021 also has an _increment_ for the alpha release. This was previously solely a manual name added on GitHub
+  * **Important:** When we release the engine and bump to a new snapshot version the increment should also be bumped. So `alpha-18` to `alpha-19` for instance
+* Whenever an engine build runs and succeeds it will trigger a packaging of a game Omega zip. This is the full game download including modules, and what we will also release on GitHub. See [the dev build Omega zip packager here](http://jenkins.terasology.io/teraorg/job/Terasology/job/Omega/job/develop/)
 
 ## How Publishing Works
 
