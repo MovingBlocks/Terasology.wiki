@@ -23,12 +23,9 @@ In these cases, you can try to reset your IntelliJ config in order to get a clea
 1. When it opens it will take some time to index all the files and import everything properly
 
 
-## Terasology
-
-
-
 ## Java
 
+* **Important:** Until https://github.com/MovingBlocks/Terasology/issues/4407 is resolved you may not be able to use a workspace *or* a Gradle cache location with spaces in the name, possibly only on Windows. Please help us fix this if able :-)
 * It can be tricky to make sure the right version of Java is being used in different situations (within an IDE, via command line, on a server ..) - check the following options if needed:
   * System `JAVA_HOME` environment variable
   * System `PATH` environment variable
