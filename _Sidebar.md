@@ -1,4 +1,5 @@
 - **[[Home]]**
+- [[Contributor Quick Start]]
 - [[Troubleshooting]]
 
 ### 🕹️ Player Guides
@@ -21,9 +22,7 @@
   - [[Code Conventions | Code Conventions]]
 
 #### Intro
-  - [[Quick Start|Dev-Setup]]
-  - [[Prepare Workspace (Full)|Preparing-an-Engine-Workspace]]
-  - [[Prepare Workspace (Light)|Setting-up-a-Light-Environment]]
+  - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
   - [[Develop Modules|Developing-Modules]]
   - [[Modding API]]
   - [[Deal with Forks|Dealing-with-Forks]]
