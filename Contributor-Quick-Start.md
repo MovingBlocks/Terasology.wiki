@@ -1,16 +1,16 @@
 ## Requirements
 
-* installed Java 11 JDK (e.g. [Oracle Java 11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or [OpenJDK](http://openjdk.java.net)<sup id="a1">[1](#f1)</sup>)
+* installed Java 11 JDK (e.g. [OpenJDK 11 from AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot))
 * command prompt / terminal or GUI Client (e.g. [GitKraken](https://www.gitkraken.com/)) for working with Git
-* command prompt / terminal or [Intellij](https://www.jetbrains.com/idea/download)<sup id="a2">[2](#f2)</sup> for compiling, starting and debugging the game
+* command prompt / terminal or [IntelliJ](https://www.jetbrains.com/idea/download)<sup id="a1">[1](#f1)</sup> for compiling, starting and debugging the game
 
 
 ## Set up your Terasology Development Workspace
 
 1. Fork https://github.com/MovingBlocks/Terasology and clone your fork to a local workspace
 1. Change into the new "Terasology" directory
-1. Grab our module foundation ("iota" line-up)<sup id="a3">[3](#f3)</sup>
-   * `groovyw module init iota`<sup id="a4">[4](#f4)</sup>
+1. Grab our module foundation ("iota" line-up)<sup id="a2">[2](#f2)</sup>
+   * `groovyw module init iota`<sup id="a3">[3](#f3)</sup>
 1. (Optional) Open your workspace directory into IntelliJ; choose "Import Gradle Project" if prompted.
    * _Note: Simply open the directory, don't pick "New Project". Our Gradle config will setup the project for you._
 1. Compile and start Terasology from source for the first time
@@ -64,10 +64,8 @@ You can read through the intro topics for more details on exactly how to set up 
 
 ## Notes
 
-<b id="f1">1</b> We recommend Intellij, because we have a series of customizations that prepare run configurations, Git integration, and so on for the project. You can use any IDE (or none at all) that you like, however you will not be able to benefit from these customizations. [↩](#a1)
+<b id="f1">1</b> We recommend IntelliJ, because we have a series of customizations that prepare run configurations, Git integration, and so on for the project. You can use any IDE (or none at all) that you like, however you will not be able to benefit from these customizations. [↩](#a1)
 
-<b id="f2">2</b> Using OpenJDK has a slightly higher risk for encountering [[common issues|Troubleshooting]] - for instance the [Launcher](https://github.com/MovingBlocks/TerasologyLauncher) requires JavaFX which isn't always bundled with OpenJDK. [↩](#a2)
+<b id="f2">2</b> To get all modules that are part of our release, grab the "omega" line-up instead. Please note, that this line-up requires more memory and time for compilation and start-up. Check our `Index` repo to see all available [line-ups](https://github.com/Terasology/Index/tree/master/distros). [↩](#a2)
 
-<b id="f3">3</b> To get all modules that are part of our release, grab the "omega" line-up instead. Please note, that this line-up requires more memory and time for compilation and start-up. Check our `Index` repo to see all available [line-ups](https://github.com/Terasology/Index/tree/master/distros). [↩](#a3)
-
-<b id="f4">4</b> Please note, that both `gradlew` and `groovyw` are scripts locally present in your workspace root directory. On *nix systems, you can execute them from within the root directory by prefixing them with `./`. [↩](#a4)
+<b id="f3">3</b> Please note, that both `gradlew` and `groovyw` are scripts locally present in your workspace root directory. On *nix systems, you can execute them from within the root directory by prefixing them with `./`. [↩](#a3)
