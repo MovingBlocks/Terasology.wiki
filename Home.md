@@ -2,25 +2,29 @@ Welcome to the Terasology Wiki!
 
 This is a wiki for those interested in contributing to the development of the project.
 
-It doesn't cover game content or how to play the game much, check out the docs on [Playing](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Playing.md) (including hotkeys etc) and [Modules](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Modules.md) for some of that.
+It doesn't cover game content or how to play the game much, but check out the docs on [Playing](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Playing.md) (including hotkeys etc) and [Modules](https://github.com/MovingBlocks/Terasology/blob/develop/docs/Modules.md) for some of that.
 
 Use the sidebar to arrive at the most central topics this wiki covers.
 
 See [[What is Terasology]] for some more background information.
 
+## Joining the Community & Asking for Help
+
+Our main place of communication is on our [Discord Server](https://discord.gg/terasology).
+Make sure to check in, introduce yourself and what you're interested in with regards to Terasology :wave:
+For any playing related issues, leave us a note in the `#play-terasology` channel.
+Troubleshooting workspace setup, compile / test issues or other development related issues can be raised in the `#terasology` channel or by [opening an issue on this repo](https://github.com/MovingBlocks/Terasology/issues/new/choose).
+
+Our [forum](https://forum.terasology.org/forum/) is currently mainly used to track progress of our GSoC student projects.
+However, it has a lot of more or less actionable ideas for improvement and a bunch of history of our current gameplays floating around, so feel free to roam around a bit and get inspired :wink: 
+
+
 ## Contributing
 
-Interested in getting involved with working on the game? Check the Intro links in the sidebar :-) 
- 
-There is a [[Quick Start | Dev Setup]] for those already familiar with the development.
-
-How can you talk to others working on Terasology? See our [chat system details](https://github.com/MovingBlocks/Terasology/wiki/Using-IRC) for information on IRC and Discord. Consider making an account on the [forums](https://forum.terasology.org/forum/) as well.
-
-How do you know what to work on? There is a [suggestions forum](https://forum.terasology.org/forum/suggestions.21/) on the website where you can get some ideas. Also, take a look at the open issues on the [main repository](https://github.com/MovingBlocks/Terasology) or module repositories. Issues tagged as [good first issues](https://github.com/MovingBlocks/Terasology/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22) are good starting points.
-
-Why isn't _____ working? Try making a post in the [support forum](https://forum.terasology.org/forum/support.20/) to get help for your specific issue. Or ask in chat if anybody is available.
+Interested in getting involved with working on the game? Make sure to check out the [[Contributor-Quick-Start]] for setting up your first workspace and starting the game from source. It also has useful links on how to start with your first contribution.
 
 We also apply for [[GSOC]] - [Google Summer of Code](https://developers.google.com/open-source/gsoc) and [[GCI]] - [Google Code-In](https://codein.withgoogle.com/) every year. So if you're a student and it is that time of the year maybe check it out!
+
 
 ## Architecture
 
@@ -32,13 +36,14 @@ These pages offer more advanced insight into how specific features of the game a
 * [[Entity System Architecture]] - describes the structure and usage of the entity system.
 * [[Events and Systems]] - describes how new game logic can be hooked in 
 
-## Communication
+## Announcement Channels
 
 We have several ways to get the word out on updates, likewise, there are several ways to contact us.
 
-* [Forum](http://forum.terasology.org/) - New development/game topics will be posted here, and any questions answered.
-* [GitHub](https://github.com/MovingBlocks/Terasology) - "Watch" the official project here to be able to easily spot commits and changes.
-* [Discord](https://discordapp.com/invite/terasology) - Alternative option to IRC, although all conversation is mirrored between the two.
+* [Discord](https://discordapp.com/invite/terasology) - New development/game topics will be posted in `#announcement`, and any questions answered.
+* [GitHub (Engine)](https://github.com/MovingBlocks/Terasology) - "Watch" the official project here to be able to easily spot core commits and changes.
+* [GitHub (Modules)](https://github.com/Terasology) - "Watch" the module repos to be able to keep track of game content fixes / changes.
+* [Forum](http://forum.terasology.org/) - Find the progress reports of ongoing and past GSoC projects along with a lot of gameplay ideas and lore
 * [Twitter](http://twitter.com/#!/Terasology) - We'll tweet regularly about significant commits or new discussion topics posted, so "Follow" us for updates.
 * [Facebook](http://www.facebook.com/pages/Terasology/248329655219905) - If you prefer to keep updated via Facebook you can "Like" us on there to keep up.
 * [IRC](http://webchat.freenode.net/) - #terasology on Freenode
