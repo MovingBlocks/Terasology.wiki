@@ -7,7 +7,7 @@
 
 ## Set up your Terasology Development Workspace
 
-1. Fork https://github.com/MovingBlocks/Terasology and clone your fork to a local workspace
+1. Clone https://github.com/MovingBlocks/Terasology to a local workspace
 1. Change into the new "Terasology" directory
 1. Grab our module foundation ("iota" line-up)<sup id="a2">[2](#f2)</sup>
    * `groovyw module init iota`<sup id="a3">[3](#f3)</sup>
