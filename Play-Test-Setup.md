@@ -41,23 +41,13 @@ Consider testing locally with `ipconfig -flushdns` or comparable if needed, then
 
 Use a tool like WinSCP or any other SSH / file transfer tool of your choice
 
-* Make sure you have the desired build available locally and extracted
+* Make sure you have the desired build available locally and extracted (see [[Release: Omega]] for instructions how to create a release)
 * Open an `ssh` session for user "root" on the server and go to `/opt/terasology` if not already there
 * `rm -rf server libs modules` to reset current state
 * Copy the `libs` and `modules` from your local build to the server
 
 That is usually enough. The executables change exceedingly rarely, as do the natives - but they do change every once in a while! That's often when it is a good idea to make a whole new snapshot so you again only need to worry about `libs` and `modules` to get back up to date.
 
-### Getting a desired build
-
-If a desired build isn't handy and we need to trigger a new one this is the approach in the old/legacy Jenkins
-
-* Log in at http://jenkins.terasology.org - uses GitHub OAuth
-* Run the build for http://jenkins.terasology.org/job/Terasology/ to get a new engine build (doesn't auto-trigger anymore) - always builds the engine's `develop` branch
-* Wait for it to finish and http://jenkins.terasology.org/job/DistroOmega/ will trigger automatically to create an Omega zip - this grabs the very latest module jars from our [Artifactory](http://artifactory.terasology.org/artifactory/webapp/#/artifacts/browse/tree/General/terasology-snapshot-local/org/terasology/modules)
-* After about 20-25 minutes total you should have a shiny new Omega zip with a [permalink to latest here](http://jenkins.terasology.org/job/DistroOmega/lastSuccessfulBuild/artifact/distros/omega/build/distributions/TerasologyOmega.zip)
-
-Note: There is a small risk the Omega zip job will fail, as that Jenkins server is frail and malware-ridden (a stubborn crypto-miner refuses to leave, and is held in check by a high CPU utilization watcher than kills anything not Java - but there's a tiny phase to the omega zip that's a checksum cli step that may get caught by it). If that happens just run the Omega job itself again.
 
 ### Unusual builds
 
@@ -67,8 +57,7 @@ Occasionally we might need to do unusual things for builds
 * If you need to test a PR use the attached zip on a PR build from http://jenkins.terasology.io/teraorg/job/Terasology/job/engine/view/change-requests/ to update solely `libs/` on the server. Either leave the modules in place (if testing engine) or replace individual module jars in `modules/`
   * Module jars should be attached to their builds under http://jenkins.terasology.io/teraorg/job/Terasology/job/Modules and their `develop` branches are also [published to Artifactory](http://artifactory.terasology.org/artifactory/webapp/#/artifacts/browse/tree/General/terasology-snapshot-local/org/terasology/modules) during those builds
     * If you only see weird artifacts attached in Jenkins then simply rebuild the target branch/PR for the module to get new artifacts (changed 2020-11-20) - Artifactory should always have latest and historical module jars, but generally only for `develop` branches
-* If wanting a formal release build rather than a dev build use the same process as normal but start with [TerasologyStable](http://jenkins.terasology.org/job/TerasologyStable/) and get the Omega zip from [DistroOmegaRelease](http://jenkins.terasology.org/job/DistroOmegaRelease/)
-  * This gets you the `master` branch for the engine, but the exact same modules (always very latest from Artifactory, no release management involved yet)
+
 
 ## Adjust configuration
 
