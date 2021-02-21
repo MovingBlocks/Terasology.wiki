@@ -2,20 +2,14 @@ This is a guide for maintainers to explain how the [CI/CD pipeline](http://jenki
 
 ## CI/CD Setup
 
-Modules in the [Terasology :octocat: ](https://github.com/Tearsology) organization follow a **two-branch setup** with `master` and `develop`. Commits to these branches are automatically built and published to our [Artifactory], either as a release or as snapshots.
-
-**Note:** Between the engine, modules, and certain other repos this setup may be in flux.
-
-* The engine repo (this one) tends to use the two branch setup as noted
-* Modules have generally started using a single branch approach leaving release vs snapshot up to a version file, not a branch name
-* Specific release branches (like `releases/v#.x` may be present to support several release streams / fixes for old releases
+Modules in the [Terasology :octocat: ](https://github.com/Tearsology) organization follow a **single-branch setup** with `develop`. Commits to this branch are automatically built and published to our [Artifactory], either as a release or as snapshots, depending on the version specified in `module.txt`.
 
 ### Branches
 
-- **`master`** • the _release_ branch 
-  > In the current state, modules only evolve forward and are not tied to a support or maintenance window. There is only a single track for releases (e.g., no bug fixes or patches on older releases). The release branch is infrequently updated with the latest state from the develop branch to form a new release. All commits on `master` SHOULD **pass tests and build successfully**. Release commits SHOULD NOT contain dependencies to unreleased modules (e.g., snapshot releases).
 - **`develop`** • central place for _active development_
-  > All active development happens on this branch. PRs SHOULD be directed against the `develop` branch. This branch is to be considered **unstable** and may hold experimental features and/or even fail compilation during active development. During development, a module MAY depend on unreleased modules.
+  > All active development happens on this branch. PRs SHOULD be directed against the `develop` branch. This branch is to be considered **unstable** and may hold experimental features and/or even fail compilation during active development. During development, a module MAY depend on unreleased modules. 
+  > In the current state, modules only evolve forward and are not tied to a support or maintenance window. There is only a single track for releases (e.g., no bug fixes or patches on older releases).
+  > Releases of modules SHOULD be tagged commits directly in the history of the main `develop` branch. Release commits SHOULD NOT contain dependencies to unreleased modules (e.g., snapshot releases).
 
 PRs against modules are built and checked by the pipeline, but not published to [Artifactory].
 
@@ -23,18 +17,18 @@ PRs against modules are built and checked by the pipeline, but not published to 
 
 Modules SHOULD be versioned according to [Semantic Versioning 2.0.0 (SemVer)](https://semver.org/). The module version is defined in the _version_ entry in `module.txt`.
 
-Builds from `develop` are appended with `-SNAPSHOT` for snapshot builds. Note, that there is only one snapshot build for a specific base version (e.g., `1.2.3-SNAPSHOT`) and subsequent snapshot builds will just override the artifact (read more about [What exactly is a Maven Snapshot and why do we need it?](https://stackoverflow.com/questions/5901378/what-exactly-is-a-maven-snapshot-and-why-do-we-need-it) on StackOverflow).
-Builds from `master` will use the exact version as specified in `module.txt`. If the module was already released with that version, publishing it to [Artifactory] again will fail and only the existing release will be available.
+Builds from `develop` directly use the version as defined in `module.txt`. Note, that there is only one snapshot build for a specific base version (e.g., `1.2.3-SNAPSHOT`) and subsequent snapshot builds will just override the artifact (read more about [What exactly is a Maven Snapshot and why do we need it?](https://stackoverflow.com/questions/5901378/what-exactly-is-a-maven-snapshot-and-why-do-we-need-it) on StackOverflow).
+If the module was already released with a specific version (e.g., there was no version bump after the last release), publishing it to [Artifactory] again will fail and only the existing release will be available.
 
 ## Module Release Process
 
-Releasing a module involves a couple of manual steps to merge changes into the _release branch_ and prepare the development branch for further contributions.
+Releasing a module involves a couple of manual steps bump the version accordingly.
 
 1. **Decide on release version** • Make sure `develop` has the intended next version in `module.txt`
 
-    _The version number MUST be a higher SemVer than the current version of `master`. The version bump SHOULD follow SemVer specifications, e.g., increase the major version for breaking changes, or do a patch release if only internal behavior was fixed. You can [compare commits or branches](https://docs.github.com/en/github/committing-changes-to-your-project/comparing-commits) on Github easily like this:_
+    _The version number MUST be a higher SemVer than the last release commit. The version bump SHOULD follow SemVer specifications, e.g., increase the major version for breaking changes, or do a patch release if only internal behavior was fixed. You can [compare commits or branches](https://docs.github.com/en/github/committing-changes-to-your-project/comparing-commits) on Github easily to get an overview of the changes:_
     ```
-    https://github.com/Terasology/{{module}}/compare/master...develop
+    https://github.com/Terasology/{{module}}/compare/{{latest_release_tag}}...develop
     ```
 
     _Make sure that your local state of `develop` is up to date:_
@@ -44,23 +38,14 @@ Releasing a module involves a couple of manual steps to merge changes into the _
     git pull
     ```
 
-    _If the version needs to be changed, just update it in `module.txt` and commit the change with the following message:_
+    _Change the version by updating it in `module.txt` and commit the change with the following message:_
 
-    > `chore: prepare release {{version}}`
-
-1. **Merge `develop` into `master`** • This triggers the actual release!
-
-    _The merge SHOULD happen with a **merge commit** to be able to identify when we merged to master, i.e., which commit is a release commit. 
-    The final commit is done with `--no-ff` to prevent fast-forward merges and create a merge commit.
-    Use the following commit message for this commit:_
     > `release: version {{version}}`
-    
+
+1. **Push `develop` to upstream** • This triggers the actual release!    
     
     ```sh
-    git checkout master
-    git pull
-    git merge --no-ff develop
-    git push origin master
+    git push origin develop
     ```
 
     Until we have automatic tagging or a tag-based release process it is recommended to manually [create and push an annotated tag][git-tag] for the respective version on `master`. For a module release v1.2.3 the tag process is:
@@ -70,27 +55,17 @@ Releasing a module involves a couple of manual steps to merge changes into the _
     git push origin v1.2.3
     ```
 
-1. **Prepare for next release** • Reset `develop` and bump version
+1. **Prepare for next release** • Bump version
 
-    > 🚧 Is resetting `develop` really necessary ❓
-
-    _After creating a merge commit to merge the develop branch into the release branch now reset `develop` to the latest state of `master` - both branches are even and we can start fresh with the next development goals. To reset the development branch, run the following command that pushes the state of `master` to `develop`._
-
-    ```sh
-    git push origin master:develop
-    ``` 
-    _Finally, we have to increase the version number on `develop` to be able to get pre-release `-SNAPSHOT` builds for any progress on the development branch. Therefore, the version number MUST be a higher SemVer than the version just released on `master`. This will typically be a **minor** version bump. To do this, just update the version in `module.txt` and commit the change with the following message:_
+    _We have to increase the version number on `develop` to be able to get pre-release `-SNAPSHOT` builds for any progress on the development branch. Therefore, the version number MUST be a higher SemVer than the version just released on `master`. This will typically be a **minor** version bump. To do this, just update the version in `module.txt` and commit the change with the following message:_
 
     > `chore: prepare snapshot builds for {{version}}`
 
-### Special note for the engine
+    _Finally, push the preparation commit and you are done!_
 
-While the engine follows a very similar approach there are a few additional things to note:
-
-* There may be more than one place to update the version (search for the current version number to find them - for instance one in `engine`, one in `engine-tests`)
-* There is a new and probably temporary inclusion of a maturity level for the overall project in `templates/version.txt` - it used to just list "alpha" for a label, but as of January 2021 also has an _increment_ for the alpha release. This was previously solely a manual name added on GitHub
-  * **Important:** When we release the engine and bump to a new snapshot version the increment should also be bumped. So `alpha-18` to `alpha-19` for instance
-* Whenever an engine build runs and succeeds it will trigger a packaging of a game Omega zip. This is the full game download including modules, and what we will also release on GitHub. See [the dev build Omega zip packager here](http://jenkins.terasology.io/teraorg/job/Terasology/job/Omega/job/develop/)
+    ```sh
+    git push origin develop
+    ```
 
 ## How Publishing Works
 
