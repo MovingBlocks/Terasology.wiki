@@ -10,6 +10,7 @@
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
 ### 🤖 Maintainer Guides
+  - [[Release: Omega]]
   - [[Release: Modules]]
   - [[Maintenance]]
   - [[Play Test Setup]]
