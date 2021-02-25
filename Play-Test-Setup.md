@@ -1,5 +1,14 @@
 We try to run a monthly play test session and may also run some ad hoc whenever there's a reason to. This page covers the logistics in setting up the test server.
 
+- [Overview](#overview)
+- [Create the server](#create-the-server)
+- [Expose the server](#expose-the-server)
+- [Upload build](#upload-build)
+  - [Unusual builds](#unusual-builds)
+- [Adjust configuration](#adjust-configuration)
+- [Start server](#start-server)
+- [Adjust Log Output](#adjust-log-output)
+
 ## Overview
 
 The involved phases will usually go like so:
@@ -79,3 +88,17 @@ In your `ssh` session:
 * To reattach SSH back in then use `screen -r` (if there are multiple screens instructions will be logged)
 
 After the play test is over you may or may not want to terminate the droplet server, based on who might need it in the near future. Does cost money to keep it running.
+
+## Adjust Log Output
+
+To adjust the logging configuration for the server update the `logback.xml` contained in `libs/Terasology.jar`. 
+To patch the JAR file the `jar` tool is required (part of the JDK).
+
+> If it is not installed on the server droplet, you may need to download `libs/Terasology.jar` and perform the steps locally.
+
+Perform the following steps to extract, patch, and update the Logback configuration file:
+
+* `jar xf Terasology.jar logback.xml` to extract the logback configuration from the JAR
+* `vi logback.xml` (or any other text editor) to adjust the logback configuration (see [The logback manual](https://logback.qos.ch/manual/))
+* `jar uf Terasology.jar logback.xml` to patch the JAR file with the updated configuration
+* (`rm logback.xml` to clean up the extract configuration file as it is no longer needed)
