@@ -1,3 +1,21 @@
+## Terasology
+
+### Failed to create window
+
+Symptom: You cannot start Terasology as it will crash and show you an error popup stating "Failed to create window"
+Logs:
+```
+[main] ERROR GLFW - Received error. Code: 65543, Description: GLX: Failed to create context: BadValue (integer parameter out of range for operation)
+[main] ERROR o.terasology.engine.TerasologyEngine - Failed to initialise Terasology
+java.lang.RuntimeException: Failed to create window
+    at org.terasology.engine.subsystem.lwjgl.LwjglGraphics.initWindow(LwjglGraphics.java:155)
+    at org.terasology.engine.subsystem.lwjgl.LwjglGraphics.postInitialise(LwjglGraphics.java:81)
+    at org.terasology.engine.TerasologyEngine.postInitSubsystems(TerasologyEngine.java:295)
+```
+
+This can happen if you switched monitors, reconfigured your monitor's resolution or updated your OS.
+To resolve this, you can try to restart your system, delete `config.cfg` from your Terasology workspace root directory and re-attempt to start it.
+
 ## IntelliJ
  
 * Do use IntelliJ's "Import Gradle Project" offering. Terasology supports this with IntelliJ IDEA versions 2020.1 and later.
