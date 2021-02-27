@@ -3,6 +3,7 @@
 ### Failed to create window
 
 Symptom: You cannot start Terasology as it will crash and show you an error popup stating "Failed to create window"
+
 Logs:
 ```
 [main] ERROR GLFW - Received error. Code: 65543, Description: GLX: Failed to create context: BadValue (integer parameter out of range for operation)
