@@ -54,17 +54,18 @@ If IntelliJ is building after a previous gradle build, IntelliJ **MAY** decide t
 
 ## Gradle `game`
 
-In addition to the subprojects mentioned in the **Engine** section above, `gradlew game` _also_ builds all module subprojects present in the `/modules/` directory.
+In addition to the subprojects mentioned in the **Engine** section above, `gradlew game` _also_ builds all module subprojects present in the `/modules` directory.
 
-When launching the game process, the result of all module subprojects _and their runtime dependencies_ are provided on the classpath.
+If a subproject under `/modules` depends on a module that is _not_ part of the current build,  
+a jar file for that dependency will be put in `/cachedModules`.
 
-**⚠ Warning:** modules-on-classpath is under contention, see [#4375](https://github.com/MovingBlocks/Terasology/issues/4375).
+The `/modules` projects and `/cachedModules` must _not_ be on the classpath of the game process. (Modules being on the classpath broke the sandbox, see [#4375](https://github.com/MovingBlocks/Terasology/issues/4375).)
 
 All locally-built modules and the modules they depend on must appear in the Advanced Game Setup screen.
 
 (🧩 and also in the logs somewhere?)
 
-If a module is present as a local subproject, that **MUST** be the version of the module used by the game. (i.e. it must not load those classes from a jar on the classpath it got from another repository.)
+If a module is present as a local subproject, that **MUST** be the version of the module used by the game. (i.e. it must not load those classes from a jar it got from another repository.)
 
 ## Run _TerasologyPC_
 
