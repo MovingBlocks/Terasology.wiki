@@ -59,7 +59,7 @@ In addition to the subprojects mentioned in the **Engine** section above, `gradl
 If a subproject under `/modules` depends on a module that is _not_ part of the current build,  
 a jar file for that dependency will be put in `/cachedModules`.
 
-The `/modules` projects and `/cachedModules` must _not_ be on the classpath of the game process. (Modules being on the classpath broke the sandbox, see [#4375](https://github.com/MovingBlocks/Terasology/issues/4375).)
+The `/modules` projects and `/cachedModules` **MUST NOT** be on the classpath of the game process. (Modules being on the classpath broke the sandbox, see [#4375](https://github.com/MovingBlocks/Terasology/issues/4375).)
 
 All locally-built modules and the modules they depend on must appear in the Advanced Game Setup screen.
 
