@@ -9,13 +9,6 @@
   - [[Setup a headless server]]
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
-### 🤖 Maintainer Guides
-  - [[Release: Omega]]
-  - [[Release: Modules]]
-  - [[Maintenance]]
-  - [[Play Test Setup]]
-  - [[Labels]]
-
 ### 🤓 Development & Modding
   - [[Architecture | Codebase Structure]]
     - [[Using Locally Developed Libraries]]
@@ -27,15 +20,10 @@
     - [[Develop Modules|Developing-Modules]]
     - [[Depend on Modules|Module-Dependencies]]
     - [[IO API for Modules]]
+  - [[Renderer]]
+  - [[Serialization | Serialization Overview]]
 
-#### Contributor Information
-  - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
-  - [[Code Conventions]]
-  - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
-  - [[Deal with Forks|Dealing-with-Forks]]
-  - [[Troubleshooting for Developers|Troubleshooting-Developer]]
-
-### 📚 Tutorial Modules
+### 👩‍🏫 Tutorial Modules
   - [🔗 Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
   - [🔗 Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
   - [🔗 Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
@@ -45,23 +33,28 @@
   - [🔗 NUI](https://github.com/Terasology/TutorialNui/wiki)
   - [🔗 World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
 
-#### Guides
+### ℹ️ Contributor Information
+  - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
+  - [[Code Conventions]]
+  - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
+  - [[Deal with Forks|Dealing-with-Forks]]
+  - [[Troubleshooting for Developers|Troubleshooting-Developer]]
+
+### 📚  Guides
   - [[Texture Guide | Textures]]
   - [[Translation Guide]]
   - [[Block Shape Guide | Block Shapes]]
-  - TODO
-    - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
-    - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
-    - [[Renderer]]
-    - [[Serialization Overview]]
-    - [[How to make interactive blocks]]
-    - [[Developing Commands|Developing-Commands]]
+  - [[Block Definition Guide | Block Definitions]]
+  - [[Interactive Blocks Guide | Interactive Blocks]]
+  - [[Command Guide | Developing-Commands]]
   - Record & Replay
     - [[How to Use Record and Replay]]
     - [[Replay Tests]]
     - [[Record and Replay Code Details]]
-   
-### Programs
 
-  - [Google Summer of Code](GSOC)
-     - [[GSOC Project Structure]]
+### 🤖 Maintainer Guides
+  - [[Release: Omega]]
+  - [[Release: Modules]]
+  - [[Maintenance]]
+  - [[Play Test Setup]]
+  - [[Labels]]
