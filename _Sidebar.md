@@ -35,7 +35,7 @@
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
-#### 📚 Tutorial Modules
+### 📚 Tutorial Modules
   - [🔗 Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
   - [🔗 Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
   - [🔗 Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
@@ -59,9 +59,7 @@
     - [[Versioning]]
     - [[How to make interactive blocks]]
     - [[Developing Commands|Developing-Commands]]
-  - Translation
-    - [[Translation Guide|Translation-Guide]]
-    - [[Weblate Setup]]
+  - [[Translation Guide]]
   - Record & Replay
     - [[How to Use Record and Replay]]
     - [[Replay Tests]]
