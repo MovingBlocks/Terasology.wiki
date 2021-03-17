@@ -46,20 +46,16 @@
   - [🔗 World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
 
 #### Guides
-  - Art
+  - [[Texture Guide | Textures]]
+  - [[Translation Guide]]
+  - [[Block Shape Guide | Block Shapes]]
+  - TODO
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
-    - [[Textures]]
-  - Code
-    - Architecture
-      - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
-      - [[Shape Architecture]]
-      - [[Block Shapes in Blender]]
-      - [[Renderer]]
-      - [[Serialization Overview]]
-    - [[Versioning]]
+    - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
+    - [[Renderer]]
+    - [[Serialization Overview]]
     - [[How to make interactive blocks]]
     - [[Developing Commands|Developing-Commands]]
-  - [[Translation Guide]]
   - Record & Replay
     - [[How to Use Record and Replay]]
     - [[Replay Tests]]
