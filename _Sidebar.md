@@ -47,16 +47,8 @@
 
 #### Guides
   - Art
-    - [Creation of animated models with Blender](https://github.com/MovingBlocks/TeraMisc/blob/master/blender_addons/io_md5_exporter/tutorial/Tutorial.md)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
     - [[Textures]]
-    - [Paint.NET](https://github.com/MovingBlocks/Terasology/wiki/Paint.NET)
-    - [[GifCam]]
-    - [[byzanz Gif Maker for Linux]]
-    - [[Notepad Plus Plus]]
-    - [[GIMP]]
-    - [[JSON Editor Online]]
-    - [[Aseprite]]
   - Code
     - Architecture
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
