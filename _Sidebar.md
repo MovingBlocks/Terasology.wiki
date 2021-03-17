@@ -54,7 +54,6 @@
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
       - [[Shape Architecture]]
       - [[Block Shapes in Blender]]
-      
       - [[Renderer]]
       - [[Serialization Overview]]
     - [[Versioning]]
@@ -68,7 +67,6 @@
     - [[Replay Tests]]
     - [[Record and Replay Code Details]]
    
-
 ### Programs
 
   - [Google Summer of Code](GSOC)
