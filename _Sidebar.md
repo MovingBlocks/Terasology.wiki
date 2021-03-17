@@ -2,27 +2,27 @@
 - [[Contributor Quick Start]]
 - [[Troubleshooting]]
 
-### 🕹️ Player Guides
+### 🕹️ Player Guides
   - [[What is Terasology]]
   - [[Why Terasology]]
   - [[Project Overview]]
   - [[Setup a headless server]]
   - [[Troubleshooting for Players|Troubleshooting-Player]]
 
-### 🤖 Maintainer Guides
+### 🤖 Maintainer Guides
   - [[Release: Omega]]
   - [[Release: Modules]]
   - [[Maintenance]]
   - [[Play Test Setup]]
+  - [[Labels]]
 
-### 🤓 Development & Modding
+### 🤓 Development & Modding
   - [[Architecture | Codebase Structure]]
     - [[Entity Component System (ECS) | Entity-System-Architecture]]
     - [[Event System]]
     - [[Module System]]
 
 #### Contributor Information
-  - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
   - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
   - [[Code Conventions]]
 
@@ -35,7 +35,7 @@
   - [[Using Chat|Using-Chat]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
-#### 📚 Tutorial Modules
+#### 📚 Tutorial Modules
   - [🔗 Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
   - [🔗 Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
   - [🔗 Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
