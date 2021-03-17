@@ -27,9 +27,12 @@ We also apply for [[GSOC]] - [Google Summer of Code](https://developers.google.c
 ## Architecture
 
 Terasology is build from many building bricks, that together turn into a game.
+
 The _engine_ forms the core, and resides alongside the default _facade_ and _subsystems_ in ([MovingBlocks/Terasology](https://github.com/MovingBlocks/Terasology)).
+
 This core is backed by several in-house _libraries_, such as([MovingBlocks/gestalt](https://github.com/MovingBlocks/gestalt)) providing the entity system and module management, or our own UI library ([MovingBlocks/TeraNUI](https://github.com/MovingBlocks/TeraNUI)).
 The actual game content is added by _modules_ on top of that.
+
 All Terasology modules reside in the [Terasology](https://github.com/Terasology) Github organization.
 
 ![Terasology - High Level Architecture](./architecture.png)
