@@ -16,6 +16,10 @@
   - [[Play Test Setup]]
 
 ### 🤓 Development & Modding
+  - [[Architecture | Codebase Structure]]
+    - [[Entity Component System (ECS) | Entity-System-Architecture]]
+    - [[Event System]]
+    - [[Module System]]
 
 #### Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
@@ -59,13 +63,10 @@
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
       - [[Shape Architecture]]
       - [[Block Shapes in Blender]]
-      - [[Entity System Architecture]]
       - [[Entities, Components and Events on the Network]]
-      - [[Events]]
       - [[Events and Systems]]
       - [[Renderer]]
       - [[Serialization Overview]]
-    - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
     - [[How to make interactive blocks]]
     - [[Developing Commands|Developing-Commands]]

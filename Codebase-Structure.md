@@ -140,10 +140,8 @@ Related Pages
 
 * [[Dev Setup]]
 * [[Contributor Guide]]
+* [[Code Conventions]]
 * [[Modding Guide]]
 * [[Modding API]]
 * [[Entity System Architecture]]
 * [[Shape Architecture]]
-* [[Checkstyle]]
-* [[Unit Testing]]
-* [[JavaDoc]]
