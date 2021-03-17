@@ -18,20 +18,21 @@
 
 ### 🤓 Development & Modding
   - [[Architecture | Codebase Structure]]
-    - [[Entity Component System (ECS) | Entity-System-Architecture]]
-    - [[Event System]]
-    - [[Module System]]
+    - [[Using Locally Developed Libraries]]
+  - [[Entity Component System (ECS) | Entity-System-Architecture]]
+    - [[Events and Systems]]
+    - [[Entities, Components and Events on the Network]]
+  - [[Module System]]
+    - [[Modding API]]
+    - [[Develop Modules|Developing-Modules]]
+    - [[Depend on Modules|Module-Dependencies]]
+    - [[IO API for Modules]]
 
 #### Contributor Information
   - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
   - [[Code Conventions]]
-
-#### Intro
   - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
-  - [[Develop Modules|Developing-Modules]]
-  - [[Modding API]]
   - [[Deal with Forks|Dealing-with-Forks]]
-  - [[Depend on Modules|Module-Dependencies]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 #### 📚 Tutorial Modules
@@ -53,16 +54,12 @@
       - [Block Attributes](https://github.com/Terasology/TutorialAssetSystem/wiki/Block-Attributes)
       - [[Shape Architecture]]
       - [[Block Shapes in Blender]]
-      - [[Entities, Components and Events on the Network]]
-      - [[Events and Systems]]
+      
       - [[Renderer]]
       - [[Serialization Overview]]
     - [[Versioning]]
     - [[How to make interactive blocks]]
     - [[Developing Commands|Developing-Commands]]
-    - [[Modding API]]
-    - [[IO API for Modules]]
-    - [[Using Locally Developed Libraries]]
   - Translation
     - [[Translation Guide|Translation-Guide]]
     - [[Weblate Setup]]
