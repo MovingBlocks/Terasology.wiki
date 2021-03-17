@@ -20,7 +20,7 @@
 #### Contributor Information
   - [[Labels and Usage | Labelling-Issues-and-Pull-Request]]
   - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
-  - [[Code Conventions | Code Conventions]]
+  - [[Code Conventions]]
 
 #### Intro
   - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
@@ -65,11 +65,6 @@
       - [[Events and Systems]]
       - [[Renderer]]
       - [[Serialization Overview]]
-    - Conventions
-      - [[JavaDoc]]
-      - [[Unit Testing]]
-      - [[Code Conventions]]
-      - [[Checkstyle]]
     - [[Structure|Codebase-Structure]] 
     - [[Versioning]]
     - [[How to make interactive blocks]]
