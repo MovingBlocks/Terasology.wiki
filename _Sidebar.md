@@ -32,7 +32,6 @@
   - [[Modding API]]
   - [[Deal with Forks|Dealing-with-Forks]]
   - [[Depend on Modules|Module-Dependencies]]
-  - [[Using Chat|Using-Chat]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
 #### 📚 Tutorial Modules
