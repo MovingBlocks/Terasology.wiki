@@ -35,7 +35,7 @@
   - [[Using Chat|Using-Chat]]
   - [[Troubleshooting for Developers|Troubleshooting-Developer]]
 
-#### Tutorial Modules
+#### 📚 Tutorial Modules
   - [🔗 Overview](https://github.com/Terasology?q=Tutorial&type=source&language=)
   - [🔗 Asset System](https://github.com/Terasology/TutorialAssetSystem/wiki)
   - [🔗 Entity System](https://github.com/Terasology/TutorialEntitySystem/wiki)
@@ -49,7 +49,6 @@
   - Art
     - [Creation of animated models with Blender](https://github.com/MovingBlocks/TeraMisc/blob/master/blender_addons/io_md5_exporter/tutorial/Tutorial.md)
     - [[Blender Assets|Using-Blender-Assets-as-Miniion-Models]]
-    - [[Collada Models]]
     - [[Textures]]
     - [Paint.NET](https://github.com/MovingBlocks/Terasology/wiki/Paint.NET)
     - [[GifCam]]

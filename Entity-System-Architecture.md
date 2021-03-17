@@ -12,7 +12,7 @@ We are going to give a brief overview of what those are, and how they work toget
 - [Events](#events)
   - [Events in Detail](#events-in-detail)
 - [Example modules](#example-modules)
-  - [Further Reading](#further-reading)
+- [Further Reading](#further-reading)
 
 ## Entities
 
@@ -239,7 +239,7 @@ Terasology's codebase can be daunting for somebody new to the project. Here are 
 1. **[Workstation](https://github.com/Terasology/Workstation)** (advanced) - use of components for defining flow, use of prefabs for defining new types of objects, complex interaction with inventory, both player and entity.
 1. **[BlockNetwork](https://github.com/Terasology/BlockNetwork)** and **[Signalling](https://github.com/Terasology/Signalling)** (fairly complex) - maintains a separate data structure for loaded entities to improve performance, listens on Component, Entity and Chunk life-cycle events to keep the data structure up-to-date, complex logic, delay handling of events.
 
-### Further Reading
+## Further Reading
 
 - [Block Entity Behavior](http://forum.terasology.org/threads/block-entity-behavior.792)
 - http://www.richardlord.net/blog/what-is-an-entity-framework
