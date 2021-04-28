@@ -1,3 +1,16 @@
+# Testing
+
+* The [Malicious] module executes its [malicious tests] when its system is initialized. Look for messages from this class in the Terasology log file.
+* The [Sample] module provides a `ReallyCrashGameBlock` that attempts [unauthorized use of System.out](https://github.com/Terasology/Sample/blob/develop/src/main/java/org/terasology/sample/crash/CrashGameBlockSystem.java) when you use it.
+  - use the console to `give ReallyCrashGameBlock`
+  - place the block on the ground
+  - hit the `Use` key
+
+[Malicious]: https://github.com/Terasology/Malicious
+[malicious tests]: https://github.com/Terasology/Malicious/blob/develop/src/main/java/org/terasology/maliciousUsageTests/MaliciousTestSystem.java
+[Sample]: https://github.com/Terasology/Sample
+
+
 # Threat Models
 
 ## Threats from local execution of untrusted modules
@@ -47,14 +60,13 @@ The restrictions of ModuleSecurityPolicy apply to classes which were loaded usin
 
 ⚠ This API is proposed for removal from a future version of the JDK ([JEP 411]). If it's first deprecated in JDK 17, it will be quite a while yet before it's removed entirely, but eventually will come a time when we'll want the features of a new JDK and the Security Manager is no longer available.
 
+[JEP 411]: https://openjdk.java.net/jeps/411 "JEP 411: Deprecate the Security Manager for Removal"
+
 
 ## Type Registry
 
 * The [nui-reflect TypeRegistry](https://github.com/MovingBlocks/TeraNUI/blob/ff5ec35083520d8bb986f410fda482ea6bb5ca93/nui-reflect/src/main/java/org/terasology/reflection/TypeRegistry.java#L73) uses lists of allowable classes and packages to guard against ⎵⎵⎵⎵⎵.
 * an `o.t.persistence.typeHandling.TypeHandlerLibrary` makes use of both a nui-reflect TypeRegistry _and_ a gestalt ModuleEnvironment.
-
-
-[JEP 411]: https://openjdk.java.net/jeps/411 "JEP 411: Deprecate the Security Manager for Removal"
 
 
 # Related:
