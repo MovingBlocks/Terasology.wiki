@@ -20,6 +20,7 @@
     - [[Develop Modules|Developing-Modules]]
     - [[Depend on Modules|Module-Dependencies]]
     - [[IO API for Modules]]
+    - [[Module Security]]
   - [[Renderer]]
   - [[Serialization | Serialization Overview]]
 
