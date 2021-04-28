@@ -20,7 +20,7 @@ However, it has a lot of more or less actionable ideas for improvement and a bun
 
 ## Contributing
 
-Interested in getting involved with working on the game? Make sure to check out the [[Contributor-Quick-Start]] for setting up your first workspace and starting the game from source. It also has useful links on how to start with your first contribution.
+Interested in getting involved with working on the game? Make sure to check out the [[Contributor Quick Start]] for setting up your first workspace and starting the game from source. It also has useful links on how to start with your first contribution.
 
 We also apply for [[GSOC]] - [Google Summer of Code](https://developers.google.com/open-source/gsoc) and [[GCI]] - [Google Code-In](https://codein.withgoogle.com/) every year. So if you're a student and it is that time of the year maybe check it out!
 
