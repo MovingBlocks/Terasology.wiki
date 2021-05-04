@@ -3,7 +3,7 @@
 ## Contents
 
 * _id_ - Machine-readable name of the module.  Used by the terasology engine and other modules to refer to the module.
-* _version_ - Version of the module. See [[Versioning]]
+* _version_ - Version of the module. See [[Module Versioning|Release:-Modules#versioning]]
 * _displayName_ - The name of the module isplayed to end-users
 * _description_ - Human-readable description of the module.
 * _dependencies_ - List of ids and minVersions of modules needed for this module to work. See [[Module-Dependencies]]

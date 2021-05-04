@@ -85,8 +85,6 @@ On the next execution of Gradle the new module will be detected and scanned. If 
 * If not then look for a local binary version present in the modules directory. If you later fetch a source module the binary version will be ignored.
 * If a dependency is still not found go to our [[Artifactory]] instance and look there. If found the binary is copied to the local modules directory to be available at runtime. This will resolve as a local binary next time.
 
-Note: Module versioning exists but is not yet widely used
-
 You can update all your modules to the latest source via the command:
 
 `groovyw module update-all`
@@ -102,7 +100,8 @@ After the next Gradle execution (like "gradlew idea" to regenerate IntelliJ file
 For more on modules see:
 
 * [[Module.txt]] the manifest for a module. Includes description stuff, author info, dependencies, etc.
-* [[Versioning]] - we follow [Semantic Versioning](http://semver.org) (SemVer).
+* [[Module Versioning|Release:-Modules#versioning]]
+* [Semantic Versioning](http://semver.org) (SemVer).
 * [[Modding Guide]]
 * [[Gestalt Modules|https://github.com/MovingBlocks/gestalt/wiki/Modules]] - In-depth discussion of Modules (non-Terasology-specific)
 

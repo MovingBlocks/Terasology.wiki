@@ -51,14 +51,28 @@ If the first major part of the version number is 0 like in the example, then the
     ],
 ```
 
-The above version range includes the version `0.54.0` and `0.54.0-SNAPSHOT` and excludes the version `0.55.0` and `0.55.0-SNAPSHOT`.
+The above version range includes the version `0.54.0` (but not `0.54.0-SNAPSHOT`) and excludes the version `0.55.0` and `0.55.0-SNAPSHOT`.
 Any other `0.54.*` version like `0.54.2` is also included.
 
-You can include version requirements. Usually this is just whatever is the latest at the time you declare the dependency. See [[Versioning]] to understand that piece better.
+You can include version requirements. Usually this is just whatever is the latest at the time you declare the dependency.
 
-Declaring an *optional* dependency isn't formally supported yet but in `.prefab` files you can place a Component from a class that's found in a module *not* listed as a dependency, and it'll be ignored gracefully.
 
-For example the `player.prefab` as of this writing has a `"Breather": {},` meaning the player is a "breather" and needs air to survive, but if the Breathing module is not enabled it has no effect and nothing crashes!
+All modules which are used directly should be listed as dependency.
+Direct use includes dependencies on code, but also prefabs listing components from other modules.
+
+A dependency can be declared as **optional** by adding `"optional": true` to the dependency information. 
+An optional module needs to be present at compile-time, but is not required at runtime. 
+
+```json
+    "dependencies" : [
+            {
+                "id" : "Gooey",
+                "minVersion" : "0.54.0",
+                "maxVersion" : "0.55.0",
+                "optional": true
+            }
+    ],
+```
 
 ## Visualizing module dependencies
 
