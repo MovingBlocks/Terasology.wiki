@@ -1,0 +1,148 @@
+Events are signals which are send by systems against entities for communication and collaboration.
+
+Events extend the entity component system (ECS) by explicit means of communication.
+You can find events everywhere in the code base - they notify about completed tasks, cause sounds to be played, and allow for decoupled extension and modification of behavior.
+
+> 💡 Keep in mind that events are processed synchronously, i.e., within the same tick of the game loop.
+
+We can categorize events by their _intent_ on sender side (similar to design patterns).
+
+- [Trigger Events](#trigger-events)
+- [🚧 Notification Events](#-notification-events)
+- [🚧 Collector Events](#-collector-events)
+
+## Trigger Events
+
+> Yo, please do this thing for me!
+
+The intent of a _trigger event_ is to make another system perform a specific action.
+You can see this event as a command or request.
+
+An advantage of using trigger events is the reuse of functionality while maintaining only a loose coupling between modules.
+A trigger event is a well-defined entry point for a process other systems can rely on.
+Therefore, a module or system should describe its trigger events in its contract.
+The sender is usually aware of (at least one) action that will be performed based on the event.
+
+> ⚠️ Keep in mind that a sending a trigger event does not guarantee the execution of an action.
+
+Examples for trigger events are inflicting damage to an entity (`DoDamageEvent`) or playing a specific sound asset (`PlaySoundEvent`).
+
+**Trigger events are _immutable_.**
+The content of the trigger event is fully defined by the sending system.
+No other system can alter the content.
+This ensures that, if the event reaches the system it is logically addressed to, it was not tampered with.
+
+**Trigger events can be _consumable_.**
+If a trigger event is consumable the command itself can be canceled before it reaches the target system.
+Vice versa, if the event is _not consumable_ it is guaranteed to reach the target system.
+If the [event flow] of an action offers a [Collector Event](#collector-events) the trigger should **not** be consumable. 
+
+A simplified version of the mentioned `DoDamageEvent` may look like this.
+The event is immutable but not consumable.
+
+```java
+public class DoDamageEvent implements Event {
+    // private member, cannot be modified after event creation
+    private final float amount;
+
+    public DoDamageEvent(float amount) {
+        this.amount = amount;
+    }
+
+    public float getAmount() {
+        return amount;
+    }
+}
+```
+
+When sending an instance of this trigger event to an entity, we want to express the intent of inflicting `amount` points of damage on an entity `entity`.
+
+```java
+entity.send(new DoDamageEvent(amount));
+```
+
+> 💡 The receiver system might specify additional requirements.
+> For instance, damage might only be inflicted if the affected entity has a health component.
+> These details should be stated in the module/system contract.
+
+Trigger events are often named in active form, e.g., `CloseDoorEvent` or `PlaySoundEvent`.
+Sometimes, the event name is prefixed with `Do...`, e.g., `DoDamageEvent`.
+You may also encounter event names ending on `...RequestEvent`.
+
+> 💡 When looking at trigger events from the receiver's perspective we can differentiate between _implicit_ and _explicit_ trigger events.
+> 
+> On the one hand, events which are deliberately sent by a system to trigger an action are _explicit triggers_. 
+> On the other hand, a system can react to any [Notification Event](#notification-events) or observed change to start a process. 
+> We consider these causes _implicit triggers_.
+
+
+- 🔗 [Sending Events](Events-and-Systems.md#sending-events)
+
+## 🚧 Notification Events
+
+> Hey, this thing happened.
+
+- intent: notify that something happened
+- make a statement about something that the system has observed
+  
+- sender is usually unaware of listeners
+
+- may just be short-hands for specific component changes, e.g., fully healed
+- may hold additional information to the state change, e.g., damage type when damage taken
+- may describe abstract events without (direct) representation in components, e.g., player entered a citiy
+
+- example: component changed
+- example: player moved to different biome
+- example: damage has been inflicted
+- example: a new (in-game) day started
+
+- notification events are _immutable_
+- notification events are _not consumable_
+
+```java
+public class OnDamagedEvent implements Event {
+    // private member, cannot be modified after event creation
+    private final float amount;
+
+    public OnDamagedEvent(float amount) {
+        this.amount = amount;
+    }
+
+    public float getAmount() {
+        return amount;
+    }
+}
+```
+
+- `On...` with past tense
+
+- 🔗 Processing Events
+
+
+## 🚧 Collector Events
+
+> I'm about to do a thing, any comments?
+
+- intent: ask systems to contribute to an action 
+- broadcast a question to collect contributions from other interested systems
+  
+- sender is usually performing a specific action it needs input for
+
+- example: movement speed
+- example: apply multipliers for a damage event 
+
+- collector events are _mutable_
+- collector events are _consumable_ to cancel the action without any effect
+
+- collector events should never be used as notifications or triggers (as they can be canceled)
+
+`Before...`
+
+--- 
+
+- the categorization is ambiguous (strict? unique?)
+- example: a notification event can be a trigger for some action
+
+<!-- References -->
+[entity]: Glossary.md#entity
+[event flow]: Event-Patterns.md
