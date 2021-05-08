@@ -8,7 +8,7 @@ You can find events everywhere in the code base - they notify about completed ta
 We can categorize events by their _intent_ on sender side (similar to design patterns).
 
 - [Trigger Events](#trigger-events)
-- [🚧 Notification Events](#-notification-events)
+- [Notification Events](#notification-events)
 - [🚧 Collector Events](#-collector-events)
 
 ## Trigger Events
@@ -38,7 +38,7 @@ Vice versa, if the event is _not consumable_ it is guaranteed to reach the targe
 If the [event flow] of an action offers a [Collector Event](#collector-events) the trigger should **not** be consumable. 
 
 A simplified version of the mentioned `DoDamageEvent` may look like this.
-The event is immutable but not consumable.
+The event is immutable and not consumable.
 
 ```java
 public class DoDamageEvent implements Event {
@@ -78,26 +78,36 @@ You may also encounter event names ending on `...RequestEvent`.
 
 - 🔗 [Sending Events](Events-and-Systems.md#sending-events)
 
-## 🚧 Notification Events
+## Notification Events
 
 > Hey, this thing happened.
 
-- intent: notify that something happened
-- make a statement about something that the system has observed
-  
-- sender is usually unaware of listeners
+The intent of a _notification event_ is to inform that something happened.
+The sending system makes a statement about something it has observed or done.
 
-- may just be short-hands for specific component changes, e.g., fully healed
-- may hold additional information to the state change, e.g., damage type when damage taken
-- may describe abstract events without (direct) representation in components, e.g., player entered a citiy
+Terasology comes with a basic set of [entity life cycle events]() which notify about state changes of entities (e.g., added, changed, or removed components).
+This allows other systems to react on these changes - our foundation for game logic.
 
-- example: component changed
-- example: player moved to different biome
-- example: damage has been inflicted
-- example: a new (in-game) day started
+The reasons for dedicated notification events are manifold.
+They can inform about the result of a process, a filtered view on a component change, or describe abstract events.
+In all cases, there is a single source of truth assembling the notification event. 
+This reduces code duplication, as systems can rely on notificaiton events instead of computing the information themselves.
 
-- notification events are _immutable_
-- notification events are _not consumable_
+The sending system is unaware of event listeners.
+Thus, it does not expect any action to follow the notification event.
+
+Examples for notification events are life cycle events (e.g., `OnAddedComponent`), filtered views on component changes (e.g., `OnHealthChangedEvent`), enriched process results (e.g., `OnDamagedEvent`), or abstract events without (direct) representation in components (e.g., `OnBiomeChangedEvent`).
+
+**Notification events are _immutable_.**
+The sending system wants to convey specific information which should not be altered.
+This ensures that all systems receive the same information.
+
+**Notification events are _not consumable_.**
+Notifications events inform about a completed action or event.
+Consuming the event would withold the information from other interested systems, and is seldom a good idea.
+
+A simplified version of the notification event informing that an entity received damage may look like follows.
+The event is immutable and not consumable.
 
 ```java
 public class OnDamagedEvent implements Event {
@@ -114,10 +124,16 @@ public class OnDamagedEvent implements Event {
 }
 ```
 
-- `On...` with past tense
+A system receiving an instance of this notification event can now react ot it.
+For instance, the audio system plays a sound asset based on the amount of damage that was dealt.
 
-- 🔗 Processing Events
+> 💡 The notification event acts as an implicit [trigger event](#trigger-events).
 
+Trigger events are often named in past tense, e.g. `MovedEvent`.
+Many notification events are prefixed with `On...`, e.g., `OnDamagedEvent`.
+Sometimes, they are named by the subject they describe, e.g, `CollisionEvent`.
+
+- 🔗 [Processing Events](Events-and-Systems.md#processing-events)
 
 ## 🚧 Collector Events
 
