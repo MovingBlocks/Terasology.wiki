@@ -58,4 +58,3 @@
   - [[Release: Modules]]
   - [[Maintenance]]
   - [[Play Test Setup]]
-  - [[Labels]]
