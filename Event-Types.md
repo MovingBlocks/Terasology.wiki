@@ -9,7 +9,7 @@ We can categorize events by their _intent_ on sender side (similar to design pat
 
 - [Trigger Events](#trigger-events)
 - [Notification Events](#notification-events)
-- [🚧 Collector Events](#-collector-events)
+- [Collector Events](#collector-events)
 
 ## Trigger Events
 
@@ -66,8 +66,8 @@ entity.send(new DoDamageEvent(amount));
 > These details should be stated in the module/system contract.
 
 Trigger events are often named in active form, e.g., `CloseDoorEvent` or `PlaySoundEvent`.
-Sometimes, the event name is prefixed with `Do...`, e.g., `DoDamageEvent`.
-You may also encounter event names ending on `...RequestEvent`.
+Sometimes, the event name is prefixed with `Do…`, e.g., `DoDamageEvent`.
+You may also encounter event names ending on `…RequestEvent`.
 
 > 💡 When looking at trigger events from the receiver's perspective we can differentiate between _implicit_ and _explicit_ trigger events.
 > 
@@ -130,34 +130,79 @@ For instance, the audio system plays a sound asset based on the amount of damage
 > 💡 The notification event acts as an implicit [trigger event](#trigger-events).
 
 Trigger events are often named in past tense, e.g. `MovedEvent`.
-Many notification events are prefixed with `On...`, e.g., `OnDamagedEvent`.
+Many notification events are prefixed with `On…`, e.g., `OnDamagedEvent`.
 Sometimes, they are named by the subject they describe, e.g, `CollisionEvent`.
 
 - 🔗 [Processing Events](Events-and-Systems.md#processing-events)
 
-## 🚧 Collector Events
+## Collector Events
 
 > I'm about to do a thing, any comments?
 
-- intent: ask systems to contribute to an action 
-- broadcast a question to collect contributions from other interested systems
-  
-- sender is usually performing a specific action it needs input for
+The intent of a _collector event_ is to ask systems for their contribution to an action.
+The sending system is broadcasting a question to collect contributions from other interested systems.
 
-- example: movement speed
-- example: apply multipliers for a damage event 
+Collector events are an extension mechanism to decouple external modifications from the base logic of an action.
+The leading system performing an action owns the logic of that action.
+The leading system offers controlled extension points via collector events.
 
-- collector events are _mutable_
-- collector events are _consumable_ to cancel the action without any effect
+An advantage of collector events is that they work well for temporary modifications.
+To revert a modiciation the respective system simply stops contributing to the collector event. 
 
-- collector events should never be used as notifications or triggers (as they can be canceled)
+By pushing the logic for contributions to downstream systems we can avoid complex orchestration of contributions in the leading sytem.
+The downstream systems act on the collector event independent of each other.
 
-`Before...`
+> To model explicit dependencies and collaboration between systems reacting to a collector event, consider a second level [event flow].
+
+Examples for collector events are frequent actions (e.g., health regeneration or movement speed) and one-time events with (potentially many) contributing systems (e.g., damage affected by buffs and reductions).
+
+**Collector events are _mutable_.**
+Collector events are meant to be modified by downstream systems.
+For numerical values the event usualyl extends `AbstractValueModifiableEvent`.
+The event handler priority defines the precedence order in which downstream systems receive the event.
+
+> Collector events may hold _immutable_ information as well to inform downstream systems about the context of the action.
+> If the event is sent just to allow cancellation, there may be no mutable properties at all.
+
+**Collector events are (often) _consumable_.**
+Collector events are often consumable to allow a downstream system to cancel the action without any effect.
+For more complex decision logic (e.g., majority vote) the collector event may be _not consumable_ but offer other means to express "cancellation".
+
+A simplified version of the collector event to allow downstream systems to contribute to a damage action.
+The event is partially mutable. It is consumable to allow for cancellation.
+
+```java
+public class BeforeDamage extends AbstractConsumableValueModifiableEvent {
+    // private member, cannot be modified after event creation
+    private final String damageType;
+
+    public OnDamagedEvent(float baseDamage, String damageType) {
+        // initialise the ValueModifiableEvent with the base damage value
+        super(baseDamage);
+        this.damageType = damageType;
+    }
+
+    // give additional context to downstream systems
+    public String getDamageType() {
+        return damageType;
+    }
+}
+```
+
+This event is sent against the entity that is about to receive damage.
+A system reacting to this event can use the additional (immutable) context given by `getDamageType()` to influence the action, e.g., reduce the damage amount by 2 points if the damage type is `"pierceDamage"`.
+
+> ⚠️ Collector events should never be used as notification events or trigger events as they can be canceled.
+
+Collector events are often prefixed with `Before…`, `Affect…`, or `Get…`.
 
 --- 
 
-- the categorization is ambiguous (strict? unique?)
-- example: a notification event can be a trigger for some action
+Not that the categorization of events is ambigious and depends on the point of view.
+For instance, an event sent out as notification event by one system may be treated as trigger event by another system.
+Some events may also fulfill the characteristics of several event types at once.
+
+Read more on [event flow] to learn about typical use cases of the different types in a bigger picture.
 
 <!-- References -->
 [entity]: Glossary.md#entity
