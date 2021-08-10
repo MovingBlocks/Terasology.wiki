@@ -56,5 +56,6 @@
 ### 🤖 Maintainer Guides
   - [[Release: Omega]]
   - [[Release: Modules]]
+  - [[Build Setup]]
   - [[Maintenance]]
   - [[Play Test Setup]]
