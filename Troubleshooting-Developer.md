@@ -52,7 +52,7 @@ In these cases, you can try to reset your IntelliJ config in order to get a clea
   * Use `java -version` to find out what you have. This in turn may also depend on your OS. For instance, Windows may default a command prompt to `C:\Windows\System32` which will give you bad info. Try from `C:\` or anywhere else instead.
   * The 64-bit version explicitly states it is 64-bit (like `64-Bit Server VM`) where 32-bit may call itself something like `Client VM`
 * If you do development and have something like Android Studio installed you may have had your system classpath modified. This can cause trouble if a system version of some Java dependency gets used in favor of a version we bundle. 
-  * Example: If you get an error like `Caused by: java.lang.UnsatisfiedLinkError: Can't obtain static method fromNative(Method, Object) from class com.sun.jna.Native` then try running the game with `java -Djna.nosys=true -jar libs/Terasology.jar -homedir` to ignore the system-provided version of JNA
+  * Example: If you get an error like `Caused by: java.lang.UnsatisfiedLinkError: Can't obtain static method fromNative(Method, Object) from class com.sun.jna.Native` then try running the game with `java -Djna.nosys=true -jar libs/Terasology.jar --homedir=.` to ignore the system-provided version of JNA
 * You can get the JVM in different implementations, e.g., _HotSpot_ or _OpenJ9_. Even though these Java virtual machine implementations are fully compliant with the JVM Specification this may lead to issues when running Terasology. **There is a known issue with OpenJ9 when starting a game** (April 2021). We recommend to us a JDK with a HotSpot JVM.
 
   ```
