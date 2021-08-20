@@ -2,15 +2,13 @@
 
 <dl>
 <dt>--max-data-size=N</dt>
-<dd><p>Enforced by the operating system instead of the Java Virtual Machine, this limits memory usage in a different way than setting Java's maximum heap size (the <code>-Xmx</code> [java option][j1]).
+<dd><p>Enforced by the operating system instead of the Java Virtual Machine, this limits memory usage in a different way than setting Java's maximum heap size (the <code>-Xmx</code> <a href="https://docs.oracle.com/en/java/javase/11/tools/java.html#GUID-3B1CE181-CD30-4178-9602-230B800D4FAE">java option</a>).
 Use this to prevent Terasology from gobbling all your system memory if it has a memory leak.
 
 Set this limit to a number larger than the maximum java heap size.
 It is normal for a process to need <em>some</em> additional memory outside the java heap.
 
 This value is in bytes, such as `2048M` or `4.7GB`.
-
-[j1]: https://docs.oracle.com/en/java/javase/11/tools/java.html#GUID-3B1CE181-CD30-4178-9602-230B800D4FAE
 
 This is currently only implemented on Linux.
 
