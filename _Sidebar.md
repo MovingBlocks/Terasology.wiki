@@ -8,6 +8,7 @@
   - [[Project Overview]]
   - [[Setup a headless server]]
   - [[Troubleshooting for Players|Troubleshooting-Player]]
+  - [[Advanced Options]]
 
 ### 🤓 Development & Modding
   - [[Architecture | Codebase Structure]]
