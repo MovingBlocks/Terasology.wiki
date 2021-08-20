@@ -1,7 +1,10 @@
+The `Terasology` command has some options to control its initial configuration. Run `Terasology -h` for a list. Some of the options are documented in more detail below.
+
+
 ## Memory Usage
 
 <dl>
-<dt>--max-data-size=N</dt>
+<dt id="max-data-size">--max-data-size=N</dt>
 <dd><p>Enforced by the operating system instead of the Java Virtual Machine, this limits memory usage in a different way than setting Java's maximum heap size (the <code>-Xmx</code> <a href="https://docs.oracle.com/en/java/javase/11/tools/java.html#GUID-3B1CE181-CD30-4178-9602-230B800D4FAE">java option</a>).
 Use this to prevent Terasology from gobbling all your system memory if it has a memory leak.
 
@@ -17,7 +20,7 @@ On Windows, you may be able to set a limit using one of these external tools:
  - <a href="https://github.com/lowleveldesign/process-governor">Process Governor (<code>procgov</code>)</a>, an open source third-party tool
 
 </dd>
-<dt>--oom-score=N</dt>
+<dt id="oom-score">--oom-score=N</dt>
 <dd><p>Make the Linux Out-of-Memory killer more likely to pick Terasology.
 
 When a Linux system runs out of available memory, it invokes the Out of Memory killer (aka <i>OOM killer</i>) to choose a process to terminate to free up some memory.
