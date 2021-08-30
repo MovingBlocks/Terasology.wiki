@@ -14,7 +14,7 @@
 1. (Optional) Open your workspace directory into IntelliJ; choose "Import Gradle Project" if prompted.
    * _Note: Simply open the directory, don't pick "New Project". Our Gradle config will setup the project for you._
 1. Compile and start Terasology from source for the first time
-   * On the command-line, use `gradle game`
+   * On the command-line, use `gradlew game`
    * In IntelliJ, run the "TerasologyPC" run configuration
 1. Select the "CoreSampleGameplay" gameplay
 1. Start the game
