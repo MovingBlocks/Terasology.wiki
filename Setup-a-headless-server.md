@@ -1,6 +1,6 @@
 # Setup a headless server
 
-This can be achieved with two approaches.
+This can be achieved with different approaches.
 
 1. For all operating systems with installed java8u40
   - Download the Omega Release
@@ -10,3 +10,6 @@ This can be achieved with two approaches.
 2. For Linux servers with installed **docker** daemon
   - Take a look at: https://hub.docker.com/r/qwick/terasology/
   - And please report any issues, **relating to the docker image**, at https://github.com/qwc/docker-terasology
+3. Start a headless server from source
+  - `gradlew server`
+  - or via Intellij run configuration `TerasologyPC (Headless)`
