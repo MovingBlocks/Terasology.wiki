@@ -31,6 +31,11 @@ _Please note, that you need to have permissions to create repositories in "Teras
 
 ## How to restart the Artifactory
 
+Prerequisites:
+* Access to Digital Ocean "Terasology" project
+* SSH key configured on the artifactory droplet
+
+Instructions:
 1. Log in to [Digital Ocean (DO)](https://cloud.digitalocean.com/projects/ef80fed5-434c-450c-848e-f76a6a38667a/resources?i=dae9f4) and make sure you're on the "Terasology" project
 1. Click on the "artifactory.terasology.org" droplet
 1. Copy the ipv4 address
