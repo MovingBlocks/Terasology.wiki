@@ -28,3 +28,13 @@ Modules that are broken or deprecated or whose contents were moved into other mo
 To archive such a module, you can (if you have the required permissions) go to the module' repository settings, scroll down to the very bottom and click on "Transfer". This will open up a form asking for the new organization this repository should be moved to. Enter "Terasology-Archived" and confirm.
 
 _Please note, that you need to have permissions to create repositories in "Terasology-Archived" to be able to do so._
+
+## How to restart the Artifactory
+
+1. Log in to [Digital Ocean (DO)](https://cloud.digitalocean.com/projects/ef80fed5-434c-450c-848e-f76a6a38667a/resources?i=dae9f4) and make sure you're on the "Terasology" project
+1. Click on the "artifactory.terasology.org" droplet
+1. Copy the ipv4 address
+1. Open a terminal and use SSH to connect to the droplet: `ssh root@<ipv4>`
+1. Optional: If there is an issue with the artifactory and you know what you're doing, try to investigate the issue
+1. Restart the artifactory: `service artifactory restart`
+1. End the SSH connection and log out of DO
