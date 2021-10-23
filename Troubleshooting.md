@@ -16,6 +16,5 @@ Not everything succeeds on the first try. When that happens check this page to s
 </table>
 
 If you encounter an issue not mentioned here try to check Google or ask us:
-- [Discord](http://discord.gg/Terasology)
+- [Discord](http://discord.gg/Terasology) (please be patient if nobody responds right away)
 - [Support Forum](http://forum.terasology.org/forum/support.20)
-- [`#terasology` on Freenode IRC](https://webchat.freenode.net/?channels=terasology) (please read [[Using IRC]] and be patient :wink:)
