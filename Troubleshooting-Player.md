@@ -2,7 +2,7 @@
 * If you're using a laptop that has a discrete NVIDIA GPU and Intel HD Graphics, the game may be attempting to run on the latter, causing a crash. To make the game use the discrete GPU,
   * Right-click on your desktop, select NVIDIA Control Panel. If the option doesn't show up, [install the latest NVIDIA drivers](http://www.geforce.com/drivers).
   * Select *Manage 3D settings*.
-  * Select *Program Settings*, then navigate to wherever the Terasology executive file is located and select it.
+  * Select *Program Settings*, then navigate to wherever the Terasology executable is located and select it.
     * **Note:** This used to work when Terasology shipped with a `.exe` file for Windows - we have since switched to a `.bat` which does not seem eligible for this workaround. Additionally it won't work when running the game from source (possibly unless you apply it system-wide to any execution of `java.exe` which is likely not ideal ..) - this may take some Googling and updating of this page if anybody finds better options!
   * In the processor selection dropdown, choose *High-performance NVIDIA processor* and click Apply.
 * You may run out of memory if your system doesn't have much available or you run the game with too little memory assigned and too high view distance. Especially with a 32-bit system or Java (has failed on even taking large screenshots in the past)
