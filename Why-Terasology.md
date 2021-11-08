@@ -28,7 +28,7 @@ For example:
 
 0. Community controlled and community ran. 
 
-0. It's in java8
+0. It's in Java.
 
 __For Mod Developers__ 
 
