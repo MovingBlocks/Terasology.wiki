@@ -61,4 +61,8 @@ This form of documentation should be very low-level and specific to the implemen
 - used to learn how a project is setup and works on a coarse-grained point of view
 - provides means for conceptual or learning-by-doing learning types
 - topics: patterns, tools, architecture
-- should ideally make use of diagrams to also enable visual learning types
+- should ideally make use of diagrams and examples to also enable visual learning types
+
+### Example
+
+For instance, this page.
