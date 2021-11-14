@@ -28,7 +28,7 @@ This form of documentation should be very low-level and specific to the implemen
     }
 ```
 
-Level of Detail 1 - JavaDoc & Code Comments
+## Level of Detail 1 - JavaDoc & Code Comments
 - updating should be part of PR, both author's and reviewers responsibility
 - less specific, but still rather detailed on what's happening
 - similar to a short summary of what a class, function, or section of code (pack of lines) does
@@ -43,7 +43,7 @@ Level of Detail 1 - JavaDoc & Code Comments
      */
 ```
 
-Level of Detail 2 - Module Documentation
+## Level of Detail 2 - Module Documentation
 
 - /docs folder
 - describe scope of systems, triggers for events, what components represent
@@ -55,7 +55,7 @@ Level of Detail 2 - Module Documentation
 
 > The Health Authority System handles changes of player health, but doesn't manage occurrences of damage. Changes in player health can originate from various sources, including damage, impairment effects, gameplay events, etc. None of these is relevant for the Health Authority System, it only cares about the actual change of the player health value and the associated events used to change it.
 
-Level of Detail 3 - Wiki / Tutorial
+## Level of Detail 3 - Engine Wiki / Tutorial Modules
 - hard to maintain as not part of the version control
 - conceptual, generalized
 - used to learn how a project is setup and works on a coarse-grained point of view
