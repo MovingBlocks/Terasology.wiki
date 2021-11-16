@@ -101,10 +101,14 @@ This is just a sample listing of assets - there are more types. See our [asset t
    * `/prefabs` - these JSON files describe entity recipes that can be used by the game engine to create objects in-game. This could for instance be a Portal describing what it is able to spawn, or a chest block able to hold items. See [[Entity system concepts]]
    * `/sounds` - another asset type example. You can place an audio file here in the OGG format and then reference it using the mod's namespace, such as `portals:spawn`
 * `/src` - actual source code for custom functionality goes under here. Usually this will be custom Components and Systems that make up the core content in our [[Entity System Architecture]]
+   * `/ui` - ui-related classes such as HUD widgets or screens (see our [Nui Tutorial](https://github.com/Terasology/TutorialNui/wiki))
+   * `/world` - world-related classes, for instance facets, providers, and rasterizers (see our [World Generation Tutorial](https://github.com/Terasology/TutorialWorldGeneration/wiki))
+   * `/topicA` - place components, events, and systems related to a specific topic into the same sub-package - this allows for the classes to access each other's package-private members and methods
+   * `/topicB` - try to cluster components, events, and systems based on the "thing" or "action" they represent, notify about, or manage
 
 ## Namespace
 
-The typical namespace for a module is `org.terasology.<nameOfTheModule>`. It is recommended to name the source packages accordingly, otherwise the modules may not be built or loaded as expected.  
+The typical namespace for a module is `org.terasology.module.<nameOfTheModule>`. It is recommended to name the source packages accordingly, otherwise the modules may not be built or loaded as expected.  
 
 _See [#2445](https://github.com/MovingBlocks/Terasology/issues/2445) for more details._
 
