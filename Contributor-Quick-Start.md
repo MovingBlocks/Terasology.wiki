@@ -1,8 +1,8 @@
 ## Requirements
 
-* installed Java 11 JDK (e.g. [OpenJDK 11 from AdoptOpenJDK](https://linkify.me/MkmgBv3))
+* installed Java 11 JDK (e.g. [OpenJDK 11 from AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot))
 * command prompt / terminal or GUI Client (e.g. [GitKraken](https://www.gitkraken.com/)) for working with Git
-* command prompt / terminal or [IntelliJ](https://linkify.me/QE6WOUD)<sup id="a1">[1](#f1)</sup> for compiling, starting and debugging the game
+* command prompt / terminal or [IntelliJ](https://www.jetbrains.com/idea/download)<sup id="a1">[1](#f1)</sup> for compiling, starting and debugging the game
 
 
 ## Set up your Terasology Development Workspace
