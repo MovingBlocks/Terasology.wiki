@@ -7,3 +7,11 @@
   * In the processor selection dropdown, choose *High-performance NVIDIA processor* and click Apply.
 * You may run out of memory if your system doesn't have much available or you run the game with too little memory assigned and too high view distance. Especially with a 32-bit system or Java (has failed on even taking large screenshots in the past)
   * To run with increased memory you can launch via command prompt / terminal with something like: `java -Xms128m -Xmx2048m -jar libs/Terasology.jar` which will assign a max of 2 GB (but crash with a 32-bit Java! Can't assign more than around 1.5 GB)
+
+## Proxy Settings
+
+**Prerequisite:** You are behind a proxy.
+
+**Symptoms:** You face connection issues in the Terasology Launcher or Terasology itself.
+
+**Solution:** Properly configure your proxy settings in your local *Java Control Panel*. For more information, please refer to https://www.java.com/en/download/help/proxy_setup.html.
