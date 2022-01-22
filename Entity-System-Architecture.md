@@ -88,7 +88,7 @@ This will inherit all of the parent components and settings and then add any add
   "name": "core:angryGelatinousCube",
   "parent": "core:gelatinousCube",
   "CharacterMovement": {
-    "maxGroundSpeed": 50
+    "speedMultiplier": 0.3
   }
 }
 ```
