@@ -1,16 +1,23 @@
-## Requirements
+## Required Knowledge
 
-* installed Java 11 JDK (e.g. [OpenJDK 11 from AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot))
-* command prompt / terminal or GUI Client (e.g. [GitKraken](https://www.gitkraken.com/)) for working with Git
-* command prompt / terminal or [IntelliJ](https://www.jetbrains.com/idea/download)<sup id="a1">[1](#f1)</sup> for compiling, starting and debugging the game
+* [Git Basics](https://git-scm.com/docs/gittutorial) - We use Git for version control, so you should be familiar with the concept of branches, fetching and committing changes, and pushing to a code repository.
+* [GitHub Basics](https://docs.github.com/en/get-started/quickstart/hello-world) - We host our code on and collaborate via GitHub, so you should be familiar with repositories, pull requests, and [forks](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks).
+* [Bash Basics](https://towardsdatascience.com/basics-of-bash-for-beginners-92e53a4c117a)<sup id="a0">[0](#f0)</sup> - While you can avoid the command-line in most situations, in some situations you'll need to use it, for instance to fetch additional modules into or update your workspace. Especially, any `groovyw` or `gradlew` commands you find in our documentation need to be executed from the command-line.
+
+
+## Required Tools
+
+* Java 11 JDK (e.g. [OpenJDK 11 from AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot))
+* Git Client (e.g. [Git for Windows](https://gitforwindows.org/) or [GitKraken](https://www.gitkraken.com/))<sup id="a1">[1](#f1)</sup>
+* IDE (e.g. [IntelliJ](https://www.jetbrains.com/idea/download)<sup id="a1">[2](#f2)</sup>)
 
 
 ## Set up your Terasology Development Workspace
 
 1. Clone https://github.com/MovingBlocks/Terasology to a local workspace
 1. Change into the new "Terasology" directory
-1. Grab our module foundation ("iota" line-up)<sup id="a2">[2](#f2)</sup>
-   * `groovyw module init iota`<sup id="a3">[3](#f3)</sup>
+1. Grab our module foundation ("iota" line-up)<sup id="a2">[3](#f3)</sup>
+   * `groovyw module init iota`<sup id="a3">[4](#f4)</sup>
 1. (Optional) Open your workspace directory into IntelliJ; choose "Import Gradle Project" if prompted.
    * _Note: Simply open the directory, don't pick "New Project". Our Gradle config will setup the project for you._
 1. Compile and start Terasology from source for the first time
@@ -64,8 +71,12 @@ You can read through the intro topics for more details on exactly how to set up 
 
 ## Notes
 
-<b id="f1">1</b> We recommend IntelliJ, because we have a series of customizations that prepare run configurations, Git integration, and so on for the project. You can use any IDE (or none at all) that you like, however you will not be able to benefit from these customizations. [↩](#a1)
+<b id="f0">0</b> If you feel more comfortable on other shell types, e.g. fish, zsh, powershell, etc. that's fine. [↩](#a0)
 
-<b id="f2">2</b> To get all modules that are part of our release, grab the "omega" line-up instead. Please note, that this line-up requires more memory and time for compilation and start-up. Check our `Index` repo to see all available [line-ups](https://github.com/Terasology/Index/tree/master/distros). [↩](#a2)
+<b id="f1">1</b> For Windows users, we highly recommend Git for Windows which comes with both, a GUI client and shell integration for Git, and in addition brings the Git Bash which allows Windows users a unix-style command-line experience. [↩](#a1)
 
-<b id="f3">3</b> Please note, that both `gradlew` and `groovyw` are scripts locally present in your workspace root directory. On *nix systems, you can execute them from within the root directory by prefixing them with `./`. [↩](#a3)
+<b id="f2">2</b> We recommend IntelliJ, because we have a series of customizations that prepare run configurations, Git integration, and so on for the project. You can use any IDE (or none at all) that you like, however you will not be able to benefit from these customizations. [↩](#a2)
+
+<b id="f3">3</b> To get all modules that are part of our release, grab the "omega" line-up instead. Please note, that this line-up requires more memory and time for compilation and start-up. Check our `Index` repo to see all available [line-ups](https://github.com/Terasology/Index/tree/master/distros). [↩](#a3)
+
+<b id="f4">4</b> Please note, that both `gradlew` and `groovyw` are scripts locally present in your workspace root directory. On *nix systems, you can execute them from within the root directory by prefixing them with `./`. [↩](#a4)
