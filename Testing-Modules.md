@@ -20,7 +20,7 @@ Terasology provides extensions to JUnit that will help set up a fully configured
 Terasology can produce a _lot_ of log output, especially during integration tests.
 
 You can edit the file `src/test/resources/logback-test.xml` to adjust which log messages will get recorded.
-This is a configuration file for Logback version 1.2. Refer to the [Logback manual](https://logback.qos.ch/manual/) for details.
+This is a configuration file for Logback-Classic version 1.2. Refer to the [Logback manual](https://logback.qos.ch/manual/) for details.
 
 If your module does not have `logback-test.xml` at all, 
 run `groovyw module refresh` to get a default configuration you can use as a starting point.
