@@ -38,7 +38,7 @@ A selection of libraries and frameworks has been created, to aid compatibility, 
 
 __For the average user__
 
-Switching between gameplay templates (a collection of modules, like a Minecraft modpack), is as simple as choosing between survival, creative, or hardcore in Minecraft. That is to say, it's completely handled through GUI with no external tools needed, and is managed perworld. This holds true for joining servers as well, no user setup needed.
+Switching between gameplay templates (a collection of modules, like a Minecraft modpack), is as simple as choosing between survival, creative, or hardcore in Minecraft. That is to say, it's completely handled through GUI with no external tools needed, and is managed per-world. This holds true for joining servers as well, no user setup needed.
 
 ![](https://i.imgur.com/OpmgYGP.png)
   
@@ -53,7 +53,7 @@ There exists a module button next to the template dropdown box, this allows for 
 
 _note: this is a preliminary  guide, more information can be found in the wiki_
 
-First get a working [dev enviroment](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) and continue on to creating or downloading a module. 
+First get a working [dev environment](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) and continue on to creating or downloading a module. 
 
 
 ___
