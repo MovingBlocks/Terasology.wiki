@@ -22,6 +22,7 @@ As we improve our documentation system expect to eventually see a JavaDoc-like s
 ## See also
 
 * [[Developing Modules]] - how to edit an existing module or create a new one
+* [[Testing Modules]] - test your module with unit tests and integration tests
 * [[Module Dependencies]] - how to deal with modules that depend on another
 * [[I/O API|IO API for Modules]] - reading and writing files from modules
 * [[Module Security]] - which threats does the module sandbox protect against, and how?
