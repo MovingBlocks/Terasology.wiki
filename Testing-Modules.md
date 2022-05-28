@@ -28,3 +28,10 @@ run `groovyw module refresh` to get a default configuration you can use as a sta
 Logback configuration files in your module will only apply when running tests,
 not while running the game itself.
 The configuration for the game is in [`/facades/PC/src/main/resources/logback.xml`](https://github.com/MovingBlocks/Terasology/blob/develop/facades/PC/src/main/resources/logback.xml).
+
+## See also
+
+* [[Developing Modules]] - how to edit an existing module, or create a new one
+* [[Modding API]] - the methods a module is allowed to call
+* [[Module Dependencies]] - how to deal with modules that depend on another
+* [[Dealing with Forks]] - work with your own copies of GitHub repos you can write to

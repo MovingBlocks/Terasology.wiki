@@ -19,6 +19,7 @@
   - [[Module System]]
     - [[Modding API]]
     - [[Develop Modules|Developing-Modules]]
+    - [[Testing Modules]]
     - [[Depend on Modules|Module-Dependencies]]
     - [[IO API for Modules]]
     - [[Module Security]]
