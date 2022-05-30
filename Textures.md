@@ -1,7 +1,7 @@
 This page should give you an overview of how Terasology uses textures and how you can use them on your own.
 
 # Location
-As textures are programme [[Assets|Assets]], they can be found in the `asset` folder of the main programme or some
+As textures are programme [[Assets]], they can be found in the `asset` folder of the main programme or some
 modules. The different textures are then ordered by their intended usage, e.g. `blockTiles` or model textures.
 
 # BlockTiles (subfolder)
@@ -26,16 +26,16 @@ directories. You can find several types of image files in there:
 
 # Override
 Because of the _Override Functionality_ for mods it is possible to override core textures. For more information see
- [[Override Functionality]].
+ [Deltas and Overrides](https://github.com/Terasology/TutorialAssetSystem/wiki/Deltas-and-Overrides).
 
  Since the texture that is loaded first is used in the game, the override process is not deterministic at the moment
  and one cannot guarantee which texture will take effect.
 
 # Known issues
-* Using greyscale textures for grass or fooliage works well for placed blocks (color grading),
+* Using greyscale textures for grass or foliage works well for placed blocks (color grading),
 but the icons still show up in grey color.
 * `effects.png` cannot be overriden because its early loaded by the shader. Therefore,
 custom texture packs need to use the default segmentation for `grassSide` to get the color grading right.
 
 # Related links
-* [[Asset System]]
+* [Asset System Tutorial](https://github.com/Terasology/TutorialAssetSystem/wiki)
