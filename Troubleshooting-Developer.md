@@ -1,5 +1,34 @@
 ## Terasology
 
+### How to enable debug logs
+
+When troubleshooting Terasology, debug logs can help you identify issues or get additional information you can use to narrow down the origin of an issue to then investigate further, for instance using the IntelliJ debugger.
+
+You can adjust the log level(s) for Terasology in `facades/PC/src/main/resources/logback.xml`.
+The default setting (currently) looks as follows:
+
+```xml
+  <logger name="org.terasology" level="${logOverrideLevel:-info}" />
+```
+
+The first part, `logOverrideLevel`, refers to the log level that can be configured in the launcher's advanced settings.
+When running Terasology from source, the second part will be used instead.
+
+To enable debug logs, set the second part to "debug":
+
+```xml
+  <logger name="org.terasology" level="${logOverrideLevel:-debug}" />
+```
+
+Debug logs for all of Terasology including the engine and all modules can be a bit overwhelming.
+This is why, you can add fine granular custom log-level overrides.
+This works in both ways, i.e., you can increase or decrease the log level for specific packages or classes by adding lines similar to the following:
+
+```xml
+  <logger name="org.terasology.engine.world" level="debug" />
+  <logger name="org.terasology.module.health.systems.HealthAuthoritySystem" level="error" />
+```
+
 ### Failed to create window
 
 Symptom: You cannot start Terasology as it will crash and show you an error popup stating "Failed to create window"
