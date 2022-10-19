@@ -33,13 +33,21 @@ _Please note, that you need to have permissions to create repositories in "Teras
 
 Prerequisites:
 * Access to Digital Ocean "Terasology" project
-* SSH key configured on the artifactory droplet
+* Optionally: SSH key configured on the artifactory droplet
 
 Instructions:
 1. Log in to [Digital Ocean (DO)](https://cloud.digitalocean.com/projects/ef80fed5-434c-450c-848e-f76a6a38667a/resources?i=dae9f4) and make sure you're on the "Terasology" project
 1. Click on the "artifactory.terasology.org" droplet
+1. If you have an SSH key configured on the artifactory droplet follow the steps below, otherwise go to [cheat-restart](#cheat-restart)
 1. Copy the ipv4 address
 1. Open a terminal and use SSH to connect to the droplet: `ssh root@<ipv4>`
 1. Optional: If there is an issue with the artifactory and you know what you're doing, try to investigate the issue
 1. Restart the artifactory: `service artifactory restart`
 1. End the SSH connection and log out of DO
+
+### Cheat Restart
+
+1. If not yet done, log in to [Digital Ocean (DO)](https://cloud.digitalocean.com/projects/ef80fed5-434c-450c-848e-f76a6a38667a/resources?i=dae9f4), make sure you're on the "Terasology" project and click on the "artifactory.terasology.org" droplet
+1. In the droplet sub-navigation on the left, go to "Power"
+1. Click on "Turn off" and wait until the droplet is successfully stopped
+1. Click on "Turn on" and wait until the droplet is successfully running again
