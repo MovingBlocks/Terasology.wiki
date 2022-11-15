@@ -72,6 +72,8 @@ This PAT may expire at some point in time leading to failures of the GitHub acti
 
    ![image](https://user-images.githubusercontent.com/29981695/201882840-e513c3be-0ea8-4626-8a28-6fd60aa47f2d.png)
 
+1. Remove the existing `PROJECT_GITHUB_TOKEN` secret.
+
 1. Create a new organization secret, name it `PROJECT_GITHUB_TOKEN`, leave the "Repository access" default and copy the token you generated earlier into the `Value` field
 
    ![image](https://user-images.githubusercontent.com/29981695/201883447-c3320bf2-d4e6-47e1-a405-0ddeba13b400.png)
