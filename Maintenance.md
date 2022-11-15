@@ -51,3 +51,29 @@ Instructions:
 1. In the droplet sub-navigation on the left, go to "Power"
 1. Click on "Turn off" and wait until the droplet is successfully stopped
 1. Click on "Turn on" and wait until the droplet is successfully running again
+
+## How to fix an expired GitHub Action token
+
+The [`project-autoadd`](https://github.com/MovingBlocks/Terasology/blob/develop/.github/workflows/project-autoadd.yml) GitHub action requires privileges on projects to do its work. For this, it uses a Personal Access Token (PAT) with project scope stored in the organization secrets as `PROJECT_GITHUB_TOKEN`.
+This PAT may expire at some point in time leading to failures of the GitHub action due to missing privileges. To fix this, you'll need to perform the following steps. Please note, that you'll require administration privileges on the [`MovingBlocks`](https://github.com/MovingBlocks?type=source) organization to modify the organization secrets.
+
+1. Go to your account's [Settings -> Developer settings -> Personal Access Tokens -> Tokens (classic)](https://github.com/settings/tokens)
+
+   ![image](https://user-images.githubusercontent.com/29981695/201881307-9b6165b4-3477-47f7-91c3-306f1ed6f98d.png)
+
+1. Generate a new classic token, give it a name, set an expiry date (recommended: 90 days) and enable the `project` scope (_Full control of projects_). Do not enable any other privileges, they are not needed.
+
+   ![image](https://user-images.githubusercontent.com/29981695/201881921-3c97da31-0c09-412b-a601-40ac88f68a85.png)
+
+1. **Note: Do not reload the resulting page before you created the org secret as you'll not be able to see the generated token again!**
+   
+   Go to the organization's [Settings -> Secrets -> Actions](https://github.com/organizations/MovingBlocks/settings/secrets/actions)
+   If you cannot access the settings or secrets, you're probably not an organization admin. Please approach one of the maintainers on our [Discord Server](https://discord.gg/terasology) to support you.
+
+   ![image](https://user-images.githubusercontent.com/29981695/201882840-e513c3be-0ea8-4626-8a28-6fd60aa47f2d.png)
+
+1. Create a new organization secret, name it `PROJECT_GITHUB_TOKEN`, leave the "Repository access" default and copy the token you generated earlier into the `Value` field
+
+   ![image](https://user-images.githubusercontent.com/29981695/201883447-c3320bf2-d4e6-47e1-a405-0ddeba13b400.png)
+
+1. Retrigger the last failed run of the `project-audoadd` GitHub action by selecting the run in the [Actions view](https://github.com/MovingBlocks/Terasology/actions/workflows/project-autoadd.yml) and clicking on "Re-run all jobs".
