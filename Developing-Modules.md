@@ -91,6 +91,8 @@ All that means is that you treat the two pieces independently when it comes to s
 
 ![One local workspace, two separate repos on GitHub](DevelopingModules.png)
 
+For more information, go to [[Terasology's-Multi-Repo-Workspace]]
+
 ## Structure of modules
 
 This is just a sample listing of assets - there are more types. See our [asset tutorial](https://github.com/Terasology/TutorialAssetSystem/wiki) for more
