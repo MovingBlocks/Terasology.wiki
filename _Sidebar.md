@@ -37,6 +37,7 @@
   - [🔗 World Generation](https://github.com/Terasology/TutorialWorldGeneration/wiki)
 
 ### ℹ️ Contributor Information
+  - [[Terasology's Multi-Repo Workspace]]
   - [[How to Work on a PR Efficiently | How-to-Work-on-a-PR-Efficiently]]
   - [[Code Conventions]]
   - [[Developing with GitHub UI / Desktop|Setting-up-a-Light-Environment]]
