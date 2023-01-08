@@ -91,7 +91,7 @@ All that means is that you treat the two pieces independently when it comes to s
 
 ![One local workspace, two separate repos on GitHub](DevelopingModules.png)
 
-For more information, go to [[Terasology's-Multi-Repo-Workspace]]
+For more information, go to [[Terasology's Multi-Repo Workspace]]
 
 ## Structure of modules
 
