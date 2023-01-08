@@ -28,3 +28,4 @@ Whenever you are in your workspace root or any of its sub-directories and execut
 
 Whenever you are in a sub-directory of `modules` and `libraries`, the `git` commands you execute will target the respective upstream module or library repository. For instance, when you're in the `modules/Health` sub-directory, your `git` commands will either target the original [`Health` repository](https://github.com/Terasology/Health) or your fork of it.
 
+![image](https://user-images.githubusercontent.com/29981695/211222153-5920d408-24a7-43cb-b68d-081a6f364209.png)
