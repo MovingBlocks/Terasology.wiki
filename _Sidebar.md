@@ -55,6 +55,7 @@
     - [[How to Use Record and Replay]]
     - [[Replay Tests]]
     - [[Record and Replay Code Details]]
+  - [[Outreach]]
 
 ### 🤖 Maintainer Guides
   - [[Release: Omega]]
