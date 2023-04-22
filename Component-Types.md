@@ -9,6 +9,8 @@ We can categorize events by the data they contain.
 - [Configuration Components](#configuration-components)
 - [Topic Components](#topic-components)
 
+Furthermore, components can be _internal_. Internal components should only be managed by their associated system. Any write accesses from module-external systems should be avoided.
+
 ## Marker Components
 
 > Yo btw, that thing is in a state!
