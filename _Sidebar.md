@@ -16,6 +16,7 @@
   - [[Entity Component System (ECS) | Entity-System-Architecture]]
     - [[Events and Systems]]
     - [[Event Types]]
+    - [[Component Types]]
     - [[Entities, Components and Events on the Network]]
   - [[Module System]]
     - [[Modding API]]
