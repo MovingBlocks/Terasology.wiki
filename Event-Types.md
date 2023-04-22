@@ -91,7 +91,7 @@ This allows other systems to react on these changes - our foundation for game lo
 The reasons for dedicated notification events are manifold.
 They can inform about the result of a process, a filtered view on a component change, or describe abstract events.
 In all cases, there is a single source of truth assembling the notification event. 
-This reduces code duplication, as systems can rely on notificaiton events instead of computing the information themselves.
+This reduces code duplication, as systems can rely on notification events instead of computing the information themselves.
 
 The sending system is unaware of event listeners.
 Thus, it does not expect any action to follow the notification event.
@@ -104,7 +104,7 @@ This ensures that all systems receive the same information.
 
 **Notification events are _not consumable_.**
 Notifications events inform about a completed action or event.
-Consuming the event would withold the information from other interested systems, and is seldom a good idea.
+Consuming the event would withhold the information from other interested systems, and is seldom a good idea.
 
 A simplified version of the notification event informing that an entity received damage may look like follows.
 The event is immutable and not consumable.
@@ -147,9 +147,9 @@ The leading system performing an action owns the logic of that action.
 The leading system offers controlled extension points via collector events.
 
 An advantage of collector events is that they work well for temporary modifications.
-To revert a modiciation the respective system simply stops contributing to the collector event. 
+To revert a modification the respective system simply stops contributing to the collector event. 
 
-By pushing the logic for contributions to downstream systems we can avoid complex orchestration of contributions in the leading sytem.
+By pushing the logic for contributions to downstream systems we can avoid complex orchestration of contributions in the leading system.
 The downstream systems act on the collector event independent of each other.
 
 > To model explicit dependencies and collaboration between systems reacting to a collector event, consider a second level [event flow].
@@ -158,7 +158,7 @@ Examples for collector events are frequent actions (e.g., health regeneration or
 
 **Collector events are _mutable_.**
 Collector events are meant to be modified by downstream systems.
-For numerical values the event usualyl extends `AbstractValueModifiableEvent`.
+For numerical values the event usually extends `AbstractValueModifiableEvent`.
 The event handler priority defines the precedence order in which downstream systems receive the event.
 
 > Collector events may hold _immutable_ information as well to inform downstream systems about the context of the action.
@@ -177,7 +177,7 @@ public class BeforeDamage extends AbstractConsumableValueModifiableEvent {
     private final String damageType;
 
     public OnDamagedEvent(float baseDamage, String damageType) {
-        // initialise the ValueModifiableEvent with the base damage value
+        // initialize the ValueModifiableEvent with the base damage value
         super(baseDamage);
         this.damageType = damageType;
     }
@@ -198,7 +198,7 @@ Collector events are often prefixed with `Before…`, `Affect…`, or `Get…`.
 
 --- 
 
-Not that the categorization of events is ambigious and depends on the point of view.
+Note, that the categorization of events is ambiguous and depends on the point of view.
 For instance, an event sent out as notification event by one system may be treated as trigger event by another system.
 Some events may also fulfill the characteristics of several event types at once.
 
