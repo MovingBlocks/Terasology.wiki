@@ -1,7 +1,9 @@
 Components are data objects that define the state of an entity and can optionally provide configuration information. They are used by engine and module systems to determine behaviors to apply. Components can be added and removed statically to prefabs or dynamically to entities in-game.
 
 Components extend the entity component system (ECS) by explicit means of providing state and configuration data.
-You can find components everywhere in the code base - they inform about blocks being damaged, audio files to be played for footsteps, or the contents of the player's starting inventory.
+You can find components everywhere in the code base - they inform, for instance, about blocks being damaged, audio files to be played for footsteps, or the contents of the player's starting inventory.
+
+> :construction: **_Note, this concept page is currently still under construction. This means that the elaborated concepts and their details are still subject to change until further notice._**
 
 We can categorize events by the data they contain.
 
