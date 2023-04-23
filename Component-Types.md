@@ -5,6 +5,10 @@ You can find components everywhere in the code base - they inform, for instance,
 
 > :construction: **_Note, this concept page is currently still under construction. This means that the elaborated concepts and their details are still subject to change until further notice._**
 
+> _**TODO:** Component fields or entire components are "owned" by a module-internal system that is responsible for managing the field or component._
+
+> _**TODO:** Generally, we advise to use topic components to group together related configuration and state information. Separating individual aspects into dedicated components can be useful to allow event receivers to filter which events to process. Before separation, it is advised to consider whether the filtering can also be achieved with a combination of already existing components. For example, ..._
+
 We can categorize events by the data they contain.
 
 - [Marker Components](#marker-components)
