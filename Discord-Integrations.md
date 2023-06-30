@@ -4,7 +4,7 @@
 * GitHub repo is configured to push html post updates to Discord webhook
 * Discord webhook receives data and posts it as a message to the selected channel
 
-![grafik](https://github.com/MovingBlocks/Terasology/assets/29981695/62d59bf6-4bcc-4a47-9001-8094778311b8)
+  ![grafik](https://github.com/MovingBlocks/Terasology/assets/29981695/62d59bf6-4bcc-4a47-9001-8094778311b8)
 
 ## How to set up / update Discord webhook
 
