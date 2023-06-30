@@ -65,3 +65,4 @@
   - [[Build Setup]]
   - [[Maintenance]]
   - [[Play Test Setup]]
+  - [[Discord Integrations]]
