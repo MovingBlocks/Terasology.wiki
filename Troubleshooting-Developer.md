@@ -70,6 +70,11 @@ In these cases, you can try to reset your IntelliJ config in order to get a clea
 1. Click on "Open project" and select the build.gradle at the root of your Terasology workspace (make sure you open it as a project / allow it to import via Gradle)
 1. When it opens it will take some time to index all the files and import everything properly
 
+### Compile Errors relating to Protobuf
+
+IntelliJ sometimes circumvents tasks that generate resources required for compilations, e.g. protobuf sources.
+If you're seeing compilation errors relating to protobuf then you might need to run `gradlew genProto` to generate these sources.
+
 
 ## Java
 
